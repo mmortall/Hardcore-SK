@@ -1,156 +1,178 @@
 # Russian localization review for Hardcore SK 1.7
 
-Review branch **codex/hsk-russian-localization-1.7** is based on HSK Alpha commit [0ca9195199](https://github.com/mmortall/Hardcore-SK/commit/0ca9195199), the revision underlying the in-game tests. The earlier Androids, Childhood Backstories, HSK Autosort and WVC Work Modes fixes already exist in this base. [Russian PDF report](hsk-russian-localization-1.7-dark.pdf)
+Review branch **codex/hsk-russian-localization-1.7** includes [HSK Alpha d3e6faa251](https://github.com/HardcoreSK/Hardcore-SK/commit/d3e6faa251c49eb01b1899fa4203d7c437e8980e). The earlier Androids, Childhood Backstories, HSK Autosort and WVC Work Modes fixes already exist in d3e6faa251. [Russian PDF report](hsk-russian-localization-1.7-dark.pdf)
 
-## Changes available in this branch
+## What changed against Alpha
 
-| Area | Changes to review |
-| --- | --- |
-| [Russian supplement](../../../Mods/Local-HSK-Russian-Supplement) | Russian UI keys, definition fields and generated text across HSK and enabled add-ons. Includes compatibility source, data and tested assembly for late-loaded strings, guarded replacements and definition injection repairs. |
-| Combat Extended | Bulk and weight tooltips, counter-raid messages, recipes, ammunition labels and combat log wording. |
-| Core SK and Deep Storage | Restored the missing measure parameter in storage capacity text. |
-| Dubs Bad Hygiene and Rimefeller | Corrected keyed interface text while preserving argument order. |
-| Rimatomics | Restored research step and test text. Aligned radiation settings and technical wording with the active values. The first radiation setting applies a multiplier of 0.1. |
-| Layered Atmosphere and Orbit and Rename Everything! | Reworded templates that receive pre-rendered labels. Native tests verified the resulting Russian phrases. |
-| Planning Extended and Need Bar Overflow | Corrected help and status templates with named or positional arguments. |
-| [Wooden Weapon Recycling](../../../Mods/HSK-WoodenWeaponRecycling) | Optional HSK add-on by mmortall, with Russian names, work text and descriptions for recycling recipes. Enable one copy. |
-| [Settlement Threats](settlement-threats-reviewed-strings.json) | Three Inquisition strings for review in the separate [Settlement Threats repository](https://github.com/mmortall/settlement-threats-hsk). The JSON records target paths and keys for the maintainers. |
+**9,346 English-to-Russian entries** cover 7,081 distinct source strings. **112 corrections to existing Russian entries** include 34 mod XML templates with 38 restored numbered arguments. These counts describe the branch.
 
-The branch represents 175 of the 189 retained proofreading changes directly in HSK or its bundled optional add-ons. The other results cover three Settlement Threats strings and 11 local Life Lessons strings. The tested Life Lessons build stays local. GhostData authored [Life Lessons v1.2.6](https://gitlab.com/Ghost.Data/life-lessons/-/releases/v1.2.6), and TheLoneTec authored [HSK Alternative Content](https://github.com/TheLoneTec/Life-Lessons-HSK-Alternative-Content). The local package records its provenance and credits. The original package license reserves distribution rights.
+| Mutually exclusive group | Entries | Evidence |
+| --- | ---: | --- |
+| English to Russian | 9,346 | 2,922 keyed and 6,384 definition/list entries in the supplement, 17 late fields, 5 generation rules, 18 Wooden Weapon Recycling entries |
+| Restored numbered arguments | 34 | In direct mod XML, 30 templates regained one argument and 4 regained two |
+| Other direct Russian fixes | 39 | 28 Rimatomics, 8 Need Bar Overflow, 3 object and resource name templates |
+| Guarded Russian replacements | 39 | [KeyedCorrections.json](../../../Mods/Local-HSK-Russian-Supplement/Compatibility/KeyedCorrections.json) |
+| Excluded from the translation count | 197 | 91 missing source values, 105 other results without Cyrillic, one mixed-language late field |
+| **Total** | **9,655** | 9,502 supplement XML entries + 62 compatibility strings + 18 recycling entries + 73 changed values in existing mod XML files |
 
-## Review and validation
+Count one key, field, list element or replacement per entry. Match English source records containing Latin letters and no Russian letters to results containing Russian letters. Include names, units and generation rules. Count distinct inputs by exact source string. This measures translation pairs, not unique sentences or the number of English strings visible in any one save.
 
-- Fable 5.2 reviewed **10,711 rows in 231 files** in the project translation inventory. This includes 9,525 supplement rows, 578 Life Lessons rows, 57 direct HSK rows, 62 guarded compatibility rows, 212 restored Rimatomics overlap rows and 277 local add-on rows.
-- The final isolated run used **RimWorld 1.7.5028 rev893** in Russian and **183 enabled mods**. It loaded Life Lessons and used a diagnostic mod in place of Unified XML Export. The game's localization report returned zero general language errors, zero DefInjected errors and zero missing keyed translations.
-- We reverted 421 of the 610 proofreading edits. A separate comparison with Alpha restored 16 of 57 direct templates and kept 41 corrections. [Reasons and before/after text for each public correction](RATIONALE.ru.md).
-- The game checked 632 rows (610 plus 22 additional template revisions). 585 matched exactly, 41 after line break normalization and six with the recipe product list appended. There were 406 argument-count warnings, including two restored Rename Everything! lookup templates that rendered correctly with the sample noun but are unused by the current menu. The game also flagged 89 keyed values identical to English.
-- On a separate test colony, the game rendered the HSK research tree, Life Lessons skill tree, practical experience tooltip, lesson plans and the proficiency letter. The diagnostic invoked the mod's experience path. The mod issued the letter through its normal notification path.
-- The run verifies the installed profile and sampled UI paths. Dynamically assembled strings outside those paths and unrelated current Alpha revisions remain unverified.
+[Compatibility rules](../../../Mods/Local-HSK-Russian-Supplement/Compatibility/DefInjectionRepairs.json) cover 3,971 translation field entries for inactive definitions, 254 obsolete fields and 27 duplicates. These 4,252 configured cases are separate from translated strings and do not measure runtime hits. The 62 compatibility strings above include 39 guarded Russian fixes, 17 English late fields, 5 English rules and one mixed-language field.
 
-## How to reproduce
+## Direct changes against Alpha
 
-1. Use RimWorld 1.7 with HSK and your existing optional dependencies. Copy your test profile and leave only one copy of each add-on enabled.
-2. Enable local.hsk.russian.supplement after the mods it localizes. Use the Russian / Русский language and restart into the test profile. Life Lessons, if available from your own setup, must load after Core SK and ResearchTree_SK.
-3. Open the localization report. Check the three zero-error categories above. Compare capacity, planning, bulk, rename and orbit tooltips with the diff. Open the research and skills trees on a test map and trigger a proficiency notification.
-4. To rebuild the supplement, run the following command from the repo root with .NET SDK 10. Set RimWorldRoot to an installation with the game and Harmony reference assemblies. Copy only LocalHskRussian.dll into the supplement's Assemblies directory when testing a rebuilt version.
+One obsolete Mosquito.tools.head.label translation was removed in Core SK because the target does not exist in Alpha. The deletion is separate from the 73 modified values and the 9,655 total. The original Work Tab 1.7 translations are used as supplied by Alpha.
 
-```powershell
-dotnet build 'Mods/Local-HSK-Russian-Supplement/Compatibility/LocalHskRussian.csproj' -c Release '-p:RimWorldRoot=C:/Program Files (x86)/Steam/steamapps/common/RimWorld' -o './out/hsk-ru'
-```
+| Mod | Modified Russian entries |
+| --- | ---: |
+| Rimatomics | 30 |
+| Need Bar Overflow | 24 |
+| Combat Extended | 6 |
+| Planning Extended | 5 |
+| Dubs Bad Hygiene | 3 |
+| Layered Atmosphere and Orbit | 2 |
+| Core SK | 1 |
+| Rename Everything! | 1 |
+| Rimefeller | 1 |
 
-## Selected changes by key
+## Examples added by the supplement
 
-[Russian rationale and file paths](RATIONALE.ru.md) cover each retained public correction. The original Vanilla Vehicles Expanded description and Prepare Landing template are unchanged after review. Deep Storage now renders “Нельзя хранить предметы, если масса превышает 12 кг” with the sample arguments.
+| Package | Key | English source | Russian |
+| --- | --- | --- | --- |
+| Vanilla Expanded Framework | VEF_ControlledBlinking.label | controlled blinking | управляемая телепортация |
+| Vanilla Vehicles Expanded | VVE_Acceleration.label | acceleration | ускорение |
+| Vehicle Framework | DisassembleVehicle.label | Disassemble Vehicle | Разобрать транспорт |
+| Prepare Landing (Continued) | PrepareLandingShortcuts.description | Shortcuts for the PrepareLanding Mod. | Горячие клавиши мода PrepareLanding. |
+| Prepare Landing (Continued) | PLCOORDWIN_OriginPoint | Origin Point [0°, 0°] | Начало координат [0°, 0°] |
+| Stratum | SolarWeb-Stratum-BuildCustomRoof.reportString | installing roof. | установка крыши. |
+| Core | Human.hediffGivers.37.letterLabel | Bipolar disorder | Биполярное расстройство |
+| Dubs Bad Hygiene | BladderRateD.tip | How fast bladder need decreases | Как быстро наполняется мочевой пузырь |
+| TD Find Lib - Continued | Category_devmode.label | Dev/Cheat options | Параметры разработчика и читы |
+| TD Find Lib - Continued | Query_CanDesignate.label | can designate | можно отдать приказ |
+| HSK | MalariaBite.deathMessage | {0} has been bitten to death. | {0} был искусан до смерти. |
+| Core SK | HerbalTea.ingestible.ingestCommandString | Take {0} | Принять {0} |
+| Core SK | SK_AlcoholHigh_BadQuality.labelNoun | drunkenness | опьянение |
+| Vanilla Vehicles Expanded | VVE_Nauticals.symbolPacks.0.adjective | nautical | морской |
 
-## Inventory by active package
+## Package breakdown
 
-The table counts inventory rows with a package ID confirmed in the native run. It attributes **8,184 rows to 106 active packages**. The other **2,527 rows** have shared, file-level or standalone labels, including Life Lessons, Settlement Threats, Rimatomics overlaps and generated rules. Counts measure the project's review inventory.
+Of 9,306 English-to-Russian entries in the supplement XML, 8,090 match 105 package IDs. The other 1,216 entries lack a unique package attribution. The 22 late or rule translations and 18 recycling translations are counted separately.
 
-| Active package | Package ID | Rows |
+| Package | ID | English-to-Russian entries |
 | --- | --- | ---: |
-| Core SK | `skyarkhangel.hsk` | 1,262 |
-| HSK more content | `arpomo6.hmc.project` | 1,148 |
-| Vanilla Expanded Framework | `oskarpotocki.vanillafactionsexpanded.core` | 888 |
-| Vanilla Vehicles Expanded | `oskarpotocki.vanillavehiclesexpanded` | 761 |
-| Vehicle Framework | `smashphil.vehicleframework` | 694 |
-| Combat Extended | `ceteam.combatextended` | 656 |
+| Core SK | `skyarkhangel.hsk` | 1262 |
+| HSK more content | `arpomo6.hmc.project` | 1114 |
+| Vanilla Expanded Framework | `oskarpotocki.vanillafactionsexpanded.core` | 887 |
+| Vanilla Vehicles Expanded | `oskarpotocki.vanillavehiclesexpanded` | 760 |
+| Vehicle Framework | `smashphil.vehicleframework` | 693 |
+| Combat Extended | `ceteam.combatextended` | 642 |
 | Vanilla Vehicles Expanded - Tier 3 | `oskarpotocki.vanillavehiclesexpandedtier3` | 464 |
 | Prepare Landing (Continued) | `m00nl1ght.unofficialupdates.preparelanding` | 291 |
 | Stratum | `solarweb.stratum` | 178 |
 | Cybernetic Organism and Neural Network | `doug.conn` | 173 |
-| Core | `ludeon.rimworld` | 165 |
+| Core | `ludeon.rimworld` | 158 |
 | Dubs Bad Hygiene | `dubwise.dubsbadhygiene` | 106 |
 | Anomaly | `ludeon.rimworld.anomaly` | 90 |
-| TD Find Lib - Continued | `memegoddess.tdfindlib` | 89 |
+| TD Find Lib - Continued | `memegoddess.tdfindlib` | 88 |
 | HSK kebab tweaks | `kebabebak.hsk.kebab.tweaks` | 75 |
-| Odyssey | `ludeon.rimworld.odyssey` | 72 |
 | Map Preview | `m00nl1ght.mappreview` | 72 |
-| Rimatomics++ | `nachotoast.rimatomicsplusplus` | 71 |
+| Odyssey | `ludeon.rimworld.odyssey` | 72 |
 | Dubs Mint Menus | `dubwise.dubsmintmenus` | 67 |
+| Rimatomics++ | `nachotoast.rimatomicsplusplus` | 67 |
 | Toggleable Overlays | `owlchemist.toggleableoverlays` | 57 |
 | Character Editor | `void.charactereditor` | 56 |
 | Allow Tool | `unlimitedhugs.allowtool` | 50 |
 | RimThemesLite | `skyarkhangel.rimthemeslite` | 48 |
-| Rimatomics | `dubwise.rimatomics` | 44 |
+| Rimatomics | `dubwise.rimatomics` | 43 |
 | Adaptive Storage Framework | `adaptive.storage.framework` | 40 |
 | Skynet | `skyarkhangel.skynet` | 39 |
 | HMC bizarre materials | `arpomo6.hmc.bizmat` | 35 |
 | HSK Vehicles Bridge | `blakil.hsk.vehiclesbridge` | 29 |
 | Locks | `avius.locks` | 27 |
 | Defensive Positions | `unlimitedhugs.defensivepositions` | 24 |
-| Work Tab 1.5 and 1.6 Temp | `arof.fluffy.worktab.continued` | 23 |
 | Cybranian - Diseases+ | `dimonsever000.diseasesplus.specific` | 22 |
-| Biotech | `ludeon.rimworld.biotech` | 20 |
+| Biotech | `ludeon.rimworld.biotech` | 19 |
 | Androids | `chjees.androids` | 18 |
+| Core SK - Mods Module | `hsk.module.mods` | 16 |
 | Rimefeller | `dubwise.rimefeller` | 16 |
 | Time Bombs | `glucocorticoid.timebombs` | 16 |
-| Core SK - Mods Module | `hsk.module.mods` | 16 |
 | While You Are Nearby | `puremj.mjrimmods.whileyouarenearby` | 16 |
 | HSK More Balance: Economy and Resources | `linya.hskmorebalance.core` | 14 |
 | Follow Me | `fluffy.followme` | 13 |
 | Quarry | `ogliss.thewhitecrayon.quarry` | 13 |
 | Geological Landforms | `m00nl1ght.geologicallandforms` | 11 |
 | WVC - Work Modes | `wvc.sergkart.biotech.moremechanoidsworkmodes` | 11 |
-| Cybranian - Events Lite | `dimonsever000.events.specific` | 10 |
 | Backup Power (Updated) | `mersid.backuppowerupdated` | 10 |
+| Cybranian - Events Lite | `dimonsever000.events.specific` | 10 |
 | Numbers | `mehni.numbers` | 9 |
 | SeedsPlease | `notfood.seedsplease` | 9 |
 | Craftable Serum HSK | `elldar.craftableserum` | 8 |
-| Common Sense | `avilmask.commonsense` | 7 |
 | Colonists Are Not Zergling | `grimoireofalice.colonistsarenotzergling` | 7 |
 | Core SK - DLC Module | `skyarkhangel.hsk.dlc` | 7 |
 | Minerals | `zacharyfoster.minerals` | 7 |
-| Set Up Camp | `alias.setupcamp` | 6 |
-| RT_Fuse_SK | `ratys.rtfuse` | 6 |
 | Raid Extension | `sr.modrimworld.raidextension` | 6 |
+| RT_Fuse_SK | `ratys.rtfuse` | 6 |
+| Set Up Camp | `alias.setupcamp` | 6 |
 | Animal Tab | `fluffy.animaltab` | 5 |
-| Medical Tab | `memegoddess.medicaltab` | 5 |
-| Scattered Flames | `owlchemist.scatteredflames` | 5 |
+| Common Sense | `avilmask.commonsense` | 5 |
 | Factional War | `sr.modrimworld.factionalwarcontinued` | 5 |
+| Scattered Flames | `owlchemist.scatteredflames` | 5 |
 | Snap Out! | `weilbyte.snapout` | 5 |
 | Camera+ | `brrainz.cameraplus` | 4 |
 | Humanoid Alien Races | `erdelf.humanoidalienraces` | 4 |
-| Tech Advancing | `ghxx.techadvancing` | 4 |
-| Simple sidearms | `petetimessix.simplesidearms` | 4 |
 | Settlement Threats (HSK) | `rimmodding.settlementthreats` | 4 |
-| Need Bar Overflow | `amch.needbaroverflow` | 3 |
-| Misc. Training (no Task) | `haplo.miscellaneous.trainingnotask` | 3 |
-| Outfit Stands Plus | `khamenman.outfitstandsplus` | 3 |
-| Ideology | `ludeon.rimworld.ideology` | 3 |
-| Moonlight | `owlchemist.moonlight` | 3 |
+| Simple sidearms | `petetimessix.simplesidearms` | 4 |
+| Tech Advancing | `ghxx.techadvancing` | 4 |
 | AssortedTweaks | `thelonetec.assortedtweaks` | 3 |
 | Dynamic Trade Interface | `zeracronius.dynamictradeinterface` | 3 |
-| Useful Marks | `andromeda.usefulmarks` | 2 |
-| HSK Autosort and Mod Assistant | `dimonsever000.modindicator.specific` | 2 |
+| Ideology | `ludeon.rimworld.ideology` | 3 |
+| Misc. Training (no Task) | `haplo.miscellaneous.trainingnotask` | 3 |
+| Moonlight | `owlchemist.moonlight` | 3 |
+| Need Bar Overflow | `amch.needbaroverflow` | 3 |
+| Outfit Stands Plus | `khamenman.outfitstandsplus` | 3 |
 | Better Workbench Management | `falconne.bwm` | 2 |
-| HSK More Info | `glucocorticoid.hskmoreinfo` | 2 |
-| HSK More Balance: Quests and Events | `linya.hskmorebalance.quests` | 2 |
-| Ctrl F - Continued | `memegoddess.ctrlf` | 2 |
 | Clothing Sorter | `mlie.clothingsorter` | 2 |
+| Darkest night SK | `skyarkhangel.darkestnight` | 2 |
+| HSK Autosort and Mod Assistant | `dimonsever000.modindicator.specific` | 2 |
+| HSK More Balance: Quests and Events | `linya.hskmorebalance.quests` | 2 |
+| HSK More Info | `glucocorticoid.hskmoreinfo` | 2 |
+| HugsLib | `unlimitedhugs.hugslib` | 2 |
 | Layered Atmosphere and Orbit | `mrhydralisk.layeredatmosphereorbit` | 2 |
+| Medical Tab | `memegoddess.medicaltab` | 2 |
 | Research Tree SK | `qwerty19106.researchtreesk` | 2 |
 | RT_SolarFlareShield_SK | `ratys.rtsolarflareshield` | 2 |
-| Darkest night SK | `skyarkhangel.darkestnight` | 2 |
-| HugsLib | `unlimitedhugs.hugslib` | 2 |
-| Non uno Pinata (don't drop items) | `avilmask.nonunopinata` | 1 |
-| Vehicles CE Overhaul | `blakil.vehiclesceoverhaul` | 1 |
+| Useful Marks | `andromeda.usefulmarks` | 2 |
+| [KV] More Trait Slots [1.4] | `moretraitslots.kv.rw` | 1 |
+| [sbz] Fridge | `sbz.neatstoragefridge` | 1 |
 | Animals are fun! | `colossalfossil.animalsarefuncontinued` | 1 |
+| Childhood Backstories | `zylle.childboodbackstories` | 1 |
+| Choose Your Medicine | `kopp.chooseyourmedicine` | 1 |
+| Combat Extended - Extended Loadout | `pirateby.ce.extendedloadout` | 1 |
+| Ctrl F - Continued | `memegoddess.ctrlf` | 1 |
+| Custom Prisoner Interactions | `mlie.customprisonerinteractions` | 1 |
 | Cybranian - Elderhood Backstory | `dimonsever000.elderhoodbackstory` | 1 |
 | Cybranian - Faction Interface | `dimonsever000.factioninterface.specific` | 1 |
 | Cybranian - Ideology Virtues | `dimonsever000.ideologyvirtues` | 1 |
 | Cybranian - Social Interface | `dimonsever000.socialinterface.specific` | 1 |
-| HSK kebab limits | `kebabebak.hsk.kebab.limits` | 1 |
-| Choose Your Medicine | `kopp.chooseyourmedicine` | 1 |
+| Favourites! | `xeonovadan.rimworldfavourites` | 1 |
 | Haul Explicitly Reborn | `likeafox.haulexplicitly` | 1 |
-| Custom Prisoner Interactions | `mlie.customprisonerinteractions` | 1 |
-| Rename Everything! | `mlie.xndrenameeverything` | 1 |
-| [KV] More Trait Slots [1.4] | `moretraitslots.kv.rw` | 1 |
+| HSK kebab limits | `kebabebak.hsk.kebab.limits` | 1 |
 | ModDiff | `name.krypt.rimworld.moddiff` | 1 |
-| Combat Extended - Extended Loadout | `pirateby.ce.extendedloadout` | 1 |
+| Non uno Pinata (don't drop items) | `avilmask.nonunopinata` | 1 |
+| Rename Everything! | `mlie.xndrenameeverything` | 1 |
 | Roo's Painting Expansion | `rooboid.paintings.ex` | 1 |
 | RPG Style Inventory Revamped | `sandy.rpgstyleinventory.avilmask.revamped` | 1 |
-| [sbz] Fridge | `sbz.neatstoragefridge` | 1 |
 | Survival Tools Lite | `skyarkhangel.survivaltoolslite` | 1 |
-| Favourites! | `xeonovadan.rimworldfavourites` | 1 |
+| Vehicles CE Overhaul | `blakil.vehiclesceoverhaul` | 1 |
 | World Map Beautification Project | `zal.wmbp` | 1 |
-| Childhood Backstories | `zylle.childboodbackstories` | 1 |
+
+## Review files
+
+- [All 112 Russian corrections and one removed key](RATIONALE.ru.md)
+- [Russian supplement](../../../Mods/Local-HSK-Russian-Supplement)
+- [Wooden Weapon Recycling](../../../Mods/HSK-WoodenWeaponRecycling)
+- [External Settlement Threats suggestions](settlement-threats-reviewed-strings.json) are excluded from the branch totals.
+
+## Validation on d3e6faa251
+
+RimWorld 1.7.5028 rev893 loaded 183 mods in a separate Russian profile. A diagnostic mod replaced Unified XML Export. The language report showed zero general load errors, zero DefInjected errors and zero missing keyed translations. Of 632 sampled values, 585 matched exactly, 41 matched after newline normalization and six had the expected recipe product list appended. The report still flagged 406 argument-count warnings and 89 keyed entries identical to English. This test sampled the installed profile and does not verify every possible mod combination.

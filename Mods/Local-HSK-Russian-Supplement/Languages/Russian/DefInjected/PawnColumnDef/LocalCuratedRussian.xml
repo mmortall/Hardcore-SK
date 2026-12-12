@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <Numbers_HediffBadList.headerTip>Негативные состояния здоровья</Numbers_HediffBadList.headerTip>
-  <Favourite.headerTip>Избранное</Favourite.headerTip>
   <MedicalTab_MedicalCare.headerTip>Медицинская помощь</MedicalTab_MedicalCare.headerTip>
   <Age.headerTip>Возраст в годах</Age.headerTip>
   <Handler.headerTip>Назначение дрессировщика</Handler.headerTip>

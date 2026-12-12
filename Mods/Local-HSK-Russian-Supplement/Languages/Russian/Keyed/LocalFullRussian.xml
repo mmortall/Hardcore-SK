@@ -268,28 +268,6 @@
   <Fluffy.FollowMe.KeyBinds>Назначение клавиш</Fluffy.FollowMe.KeyBinds>
   <Fluffy.FollowMe.KeyBinds.CinematicCamera>Кинематографическая камера</Fluffy.FollowMe.KeyBinds.CinematicCamera>
   <Fluffy.FollowMe.KeyBinds.FollowMe>Следить за выбранным персонажем</Fluffy.FollowMe.KeyBinds.FollowMe>
-  <Fluffy.WorkTab.ClearFavourite>Очистить профиль</Fluffy.WorkTab.ClearFavourite>
-  <Fluffy.WorkTab.CreateFavourite>Создать профиль</Fluffy.WorkTab.CreateFavourite>
-  <Fluffy.WorkTab.CreateFavouritesDialogTitle>Создать профиль</Fluffy.WorkTab.CreateFavouritesDialogTitle>
-  <Fluffy.WorkTab.DefaultFavouriteLabel>Избранный профиль</Fluffy.WorkTab.DefaultFavouriteLabel>
-  <Fluffy.WorkTab.DeleteFavourite>Выгрузить и удалить</Fluffy.WorkTab.DeleteFavourite>
-  <Fluffy.WorkTab.EditFavouritesDialogTitle>Редактирование профиля «{0}»</Fluffy.WorkTab.EditFavouritesDialogTitle>
-  <Fluffy.WorkTab.FavouriteAlreadyExists>Профиль с таким названием уже существует.</Fluffy.WorkTab.FavouriteAlreadyExists>
-  <Fluffy.WorkTab.FavouriteInvalidFilename>Недопустимое название «{0}». Название профиля должно подходить для имени файла.</Fluffy.WorkTab.FavouriteInvalidFilename>
-  <Fluffy.WorkTab.FavouriteLabelCannotBeEmpty>Укажите название профиля</Fluffy.WorkTab.FavouriteLabelCannotBeEmpty>
-  <Fluffy.WorkTab.LoadFavourite>Загрузить профиль</Fluffy.WorkTab.LoadFavourite>
-  <Fluffy.WorkTab.NoStoredFavourites>Нет сохранённых профилей</Fluffy.WorkTab.NoStoredFavourites>
-  <Fluffy.WorkTab.Priority.AboveNormal>Приоритет выше обычного</Fluffy.WorkTab.Priority.AboveNormal>
-  <Fluffy.WorkTab.Priority.BelowNormal>Приоритет ниже обычного</Fluffy.WorkTab.Priority.BelowNormal>
-  <Fluffy.WorkTab.Priority.High>Высокий приоритет</Fluffy.WorkTab.Priority.High>
-  <Fluffy.WorkTab.Priority.Low>Низкий приоритет</Fluffy.WorkTab.Priority.Low>
-  <Fluffy.WorkTab.Priority.Lowest>Самый низкий приоритет</Fluffy.WorkTab.Priority.Lowest>
-  <Fluffy.WorkTab.Priority.None>Не выполнять</Fluffy.WorkTab.Priority.None>
-  <Fluffy.WorkTab.Priority.Normal>Обычный приоритет</Fluffy.WorkTab.Priority.Normal>
-  <Fluffy.WorkTab.Priority.Top>Высший приоритет</Fluffy.WorkTab.Priority.Top>
-  <Fluffy.WorkTab.Priority.VeryHigh>Очень высокий приоритет</Fluffy.WorkTab.Priority.VeryHigh>
-  <Fluffy.WorkTab.Priority.VeryLow>Очень низкий приоритет</Fluffy.WorkTab.Priority.VeryLow>
-  <Fluffy.WorkTab.UnloadFavourite>Выгрузить</Fluffy.WorkTab.UnloadFavourite>
   <GeologicalLandforms.Integration.PrepareLanding.Title>Формы рельефа</GeologicalLandforms.Integration.PrepareLanding.Title>
   <GeologicalLandforms.Settings.Landform.Id>Идентификатор</GeologicalLandforms.Settings.Landform.Id>
   <GeologicalLandforms.Settings.Landforms.ExclusionToLandform>Включённая форма рельефа «{0}» несовместима с особенностью карты «{1}» из {2}. Эта особенность из {2} автоматически отключена.</GeologicalLandforms.Settings.Landforms.ExclusionToLandform>
