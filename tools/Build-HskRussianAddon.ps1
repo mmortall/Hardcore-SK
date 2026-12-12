@@ -2,13 +2,20 @@
 param(
     [Parameter(Mandatory)][string]$OutputDirectory,
     [string]$RimWorldRoot = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld',
-    [string]$BuildRoot = 'S:\AgentWork\builds\hsk-russian-addon'
+    [string]$BuildRoot = 'S:\AgentWork\builds\hsk-russian-addon',
+    [switch]$UseReferenceAssemblies
 )
 $ErrorActionPreference = 'Stop'
 $repository = Split-Path -Parent $PSScriptRoot
 $modSource = Join-Path $repository 'Mods\Local-HSK-Russian-Supplement'
-foreach ($file in 'Assembly-CSharp.dll','UnityStubs.dll','Mods\Harmony\Assemblies\0Harmony.dll') {
-    if (!(Test-Path -LiteralPath (Join-Path $RimWorldRoot $file))) { throw "Missing game reference: $file" }
+if ($UseReferenceAssemblies) {
+    if (!(Test-Path -LiteralPath (Join-Path $repository 'Mods\Harmony\Assemblies\0Harmony.dll'))) {
+        throw 'Missing repository Harmony reference'
+    }
+} else {
+    foreach ($file in 'Assembly-CSharp.dll','UnityStubs.dll','Mods\Harmony\Assemblies\0Harmony.dll') {
+        if (!(Test-Path -LiteralPath (Join-Path $RimWorldRoot $file))) { throw "Missing game reference: $file" }
+    }
 }
 $revision = (& git -C $repository rev-parse HEAD).Trim()
 if ($LASTEXITCODE) { throw 'Cannot determine source revision' }
@@ -24,7 +31,7 @@ foreach ($file in 'README.md','CREDITS.md') {
 }
 $assemblyDirectory = Join-Path $modStage 'Assemblies'
 $intermediate = (Join-Path $buildDirectory 'obj') + [IO.Path]::DirectorySeparatorChar
-& dotnet build (Join-Path $modSource 'Compatibility\LocalHskRussian.csproj') -c Release -o $assemblyDirectory "-p:RimWorldRoot=$RimWorldRoot" "-p:BaseIntermediateOutputPath=$intermediate"
+& dotnet build (Join-Path $modSource 'Compatibility\LocalHskRussian.csproj') -c Release -o $assemblyDirectory "-p:RimWorldRoot=$RimWorldRoot" "-p:BaseIntermediateOutputPath=$intermediate" "-p:UseReferenceAssemblies=$($UseReferenceAssemblies.IsPresent.ToString().ToLowerInvariant())"
 if ($LASTEXITCODE) { throw 'Addon compilation failed' }
 # Ship only our assembly. Game and Harmony dependencies are supplied by RimWorld.
 Get-ChildItem -LiteralPath $assemblyDirectory -File | Where-Object Name -ne 'LocalHskRussian.dll' | Remove-Item -Force
@@ -37,4 +44,6 @@ $suffix = if ($dirty) { '-working' } else { '' }
 $archive = Join-Path $OutputDirectory ("HSK-Russian-Addon-" + $revision.Substring(0,10) + $suffix + '.zip')
 if (Test-Path -LiteralPath $archive) { throw "Archive already exists: $archive" }
 Compress-Archive -LiteralPath $modStage -DestinationPath $archive -CompressionLevel Optimal
+$checksum = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
+"$checksum  $([IO.Path]::GetFileName($archive))" | Set-Content -LiteralPath "$archive.sha256" -Encoding ascii
 Write-Output $archive

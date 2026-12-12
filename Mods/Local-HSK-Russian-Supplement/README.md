@@ -21,3 +21,13 @@ Pass -RimWorldRoot for another game installation and -BuildRoot for temporary co
 Life Lessons and Settlement Threats remain separate packages. The local Life Lessons distribution and the three external Settlement Threats correction suggestions are not included. Four Settlement Threats strings already in the shared supplement remain available for that optional mod.
 
 Wooden Weapon Recycling gameplay content is separate. Its 18 Russian recipe strings are included in this addon and apply when the recipe mod is enabled.
+
+## Continuous integration
+
+GitHub Actions workflow `HSK Russian addon` builds on addon, Harmony reference, build script or workflow changes in `alpha` and `codex/hsk-russian-localization-1.7`, and on pull requests affecting those paths. It also supports manual **Run workflow** from the Actions tab.
+
+CI uses .NET SDK 10, pinned `Krafs.Rimworld.Ref` 1.7.5028 compile references and the repository Harmony DLL. No game installation, Steam credentials or repository secrets are required. The same build target can run locally without the game:
+
+    ./tools/Build-HskRussianAddon.ps1 -UseReferenceAssemblies -OutputDirectory C:/Projects/RimWorld/Releases
+
+Each successful run uploads `HSK-Russian-Addon-<commit>` in Actions Artifacts (30-day retention). Download and unpack the artifact, then install the enclosed addon ZIP as described above. ZIP and SHA-256 checksum identify the exact source commit. CI recompiles the DLL rather than copying the committed binary. Package verification checks the clean revision, every file hash, XML/JSON validity, translations and exclusion of dependency DLLs. This is build/package validation; gameplay requires a separate RimWorld session. CI does not publish releases or modify the branch.
