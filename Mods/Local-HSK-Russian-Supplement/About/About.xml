@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf8'?>
 <ModMetaData>
-  <name>Локальное дополнение русского перевода HSK</name>
-  <author>Local</author>
+  <name>HSK Russian Localization</name>
+  <author>mmortall and HSK translation contributors</author>
   <packageId>local.hsk.russian.supplement</packageId>
-  <description>Дополнительные русские строки интерфейса для активных модов Hardcore SK.</description>
+  <description>Русский перевод и исправления локализации для HSK Alpha и включённых дополнений. Загружать после переводимых модов. Исходные файлы HSK не изменяются.</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -21,5 +21,21 @@
     <li>nonnonstop.resizecharacterinfo</li>
     <li>syrus.hmschoice</li>
     <li>battlemage64.peoplecanchange</li>
+    <li>ceteam.combatextended</li>
+    <li>skyarkhangel.hsk</li>
+    <li>dubwise.dubsbadhygiene</li>
+    <li>mrhydralisk.layeredatmosphereorbit</li>
+    <li>amch.needbaroverflow</li>
+    <li>scherub.planningextended</li>
+    <li>mlie.xndrenameeverything</li>
+    <li>dubwise.rimatomics</li>
+    <li>dubwise.rimefeller</li>
+    <li>mmortall.hsk.woodenweaponrecycling</li>
   </loadAfter>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+  </modDependencies>
 </ModMetaData>

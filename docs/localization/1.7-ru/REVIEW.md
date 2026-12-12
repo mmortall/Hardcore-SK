@@ -4,24 +4,24 @@ Review branch **codex/hsk-russian-localization-1.7** includes [HSK Alpha d3e6faa
 
 ## What changed against Alpha
 
-**9,346 English-to-Russian entries** cover 7,081 distinct source strings. **112 corrections to existing Russian entries** include 34 mod XML templates with 38 restored numbered arguments. These counts describe the branch.
+**9,346 English-to-Russian entries** cover 7,081 distinct source strings. **112 corrections to existing Russian entries** include 34 templates from mod XML with 38 restored numbered arguments. These counts describe the branch.
 
 | Mutually exclusive group | Entries | Evidence |
 | --- | ---: | --- |
 | English to Russian | 9,346 | 2,922 keyed and 6,384 definition/list entries in the supplement, 17 late fields, 5 generation rules, 18 Wooden Weapon Recycling entries |
-| Restored numbered arguments | 34 | In direct mod XML, 30 templates regained one argument and 4 regained two |
-| Other direct Russian fixes | 39 | 28 Rimatomics, 8 Need Bar Overflow, 3 object and resource name templates |
+| Restored numbered arguments | 34 | Among migrated mod strings, 30 templates regained one argument and 4 regained two |
+| Other mod Russian corrections | 39 | 28 Rimatomics, 8 Need Bar Overflow, 3 object and resource name templates |
 | Guarded Russian replacements | 39 | [KeyedCorrections.json](../../../Mods/Local-HSK-Russian-Supplement/Compatibility/KeyedCorrections.json) |
 | Excluded from the translation count | 197 | 91 missing source values, 105 other results without Cyrillic, one mixed-language late field |
-| **Total** | **9,655** | 9,502 supplement XML entries + 62 compatibility strings + 18 recycling entries + 73 changed values in existing mod XML files |
+| **Total** | **9,655** | 9,520 addon XML entries + 135 compatibility strings |
 
 Count one key, field, list element or replacement per entry. Match English source records containing Latin letters and no Russian letters to results containing Russian letters. Include names, units and generation rules. Count distinct inputs by exact source string. This measures translation pairs, not unique sentences or the number of English strings visible in any one save.
 
-[Compatibility rules](../../../Mods/Local-HSK-Russian-Supplement/Compatibility/DefInjectionRepairs.json) cover 3,971 translation field entries for inactive definitions, 254 obsolete fields and 27 duplicates. These 4,252 configured cases are separate from translated strings and do not measure runtime hits. The 62 compatibility strings above include 39 guarded Russian fixes, 17 English late fields, 5 English rules and one mixed-language field.
+[Compatibility rules](../../../Mods/Local-HSK-Russian-Supplement/Compatibility/DefInjectionRepairs.json) cover 3,989 translation field entries for inactive definitions, 255 obsolete fields and 27 duplicates. These 4,271 configured cases are separate from translated strings and do not measure runtime hits. The 135 compatibility strings include 112 guarded Russian fixes, 17 English late fields, 5 English rules and one mixed-language field.
 
-## Direct changes against Alpha
+## Runtime corrections against Alpha
 
-One obsolete Mosquito.tools.head.label translation was removed in Core SK because the target does not exist in Alpha. The deletion is separate from the 73 modified values and the 9,655 total. The original Work Tab 1.7 translations are used as supplied by Alpha.
+The addon applies all 73 mod corrections in memory. All 19 original mod files now match Alpha byte for byte. It also suppresses the obsolete Mosquito.tools.head.label binding without changing Core SK. The new Work Tab translations are used as supplied by Alpha.
 
 | Mod | Modified Russian entries |
 | --- | ---: |
@@ -56,7 +56,7 @@ One obsolete Mosquito.tools.head.label translation was removed in Core SK becaus
 
 ## Package breakdown
 
-Of 9,306 English-to-Russian entries in the supplement XML, 8,090 match 105 package IDs. The other 1,216 entries lack a unique package attribution. The 22 late or rule translations and 18 recycling translations are counted separately.
+The addon XML contains 9,324 English-to-Russian entries including 18 Wooden translations. Of the remaining 9,306, 8,090 match 105 package IDs. The other 1,216 entries lack a unique package attribution. The 22 late or rule translations and 18 recycling translations are counted separately.
 
 | Package | ID | English-to-Russian entries |
 | --- | --- | ---: |
@@ -168,11 +168,11 @@ Of 9,306 English-to-Russian entries in the supplement XML, 8,090 match 105 packa
 
 ## Review files
 
-- [All 112 Russian corrections and one removed key](RATIONALE.ru.md)
+- [All 112 Russian corrections and one suppressed binding](RATIONALE.ru.md)
 - [Russian supplement](../../../Mods/Local-HSK-Russian-Supplement)
 - [Wooden Weapon Recycling](../../../Mods/HSK-WoodenWeaponRecycling)
 - [External Settlement Threats suggestions](settlement-threats-reviewed-strings.json) are excluded from the branch totals.
 
-## Validation on d3e6faa251
+## Addon validation on d3e6faa251
 
-RimWorld 1.7.5028 rev893 loaded 183 mods in a separate Russian profile. A diagnostic mod replaced Unified XML Export. The language report showed zero general load errors, zero DefInjected errors and zero missing keyed translations. Of 632 sampled values, 585 matched exactly, 41 matched after newline normalization and six had the expected recipe product list appended. The report still flagged 406 argument-count warnings and 89 keyed entries identical to English. This test sampled the installed profile and does not verify every possible mod combination.
+Validation results for the standalone package are recorded in ADDON-VALIDATION.md. The test uses original Alpha files and enables the addon in a copied Russian profile. The installed game profile and existing saves are not used for gameplay validation.

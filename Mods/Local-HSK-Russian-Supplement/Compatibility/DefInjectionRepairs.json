@@ -23825,6 +23825,114 @@
       "Path": "Query_MarketValue.label",
       "File": "Queries.xml",
       "DefName": "Query_MarketValue"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_SimpleFirewood.label",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_SimpleFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_SimpleFirewood.description",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_SimpleFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_SimpleFirewood.jobString",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_SimpleFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_SimpleCharcoal.label",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_SimpleCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_SimpleCharcoal.description",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_SimpleCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_SimpleCharcoal.jobString",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_SimpleCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_GreatbowFirewood.label",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_GreatbowFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_GreatbowFirewood.description",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_GreatbowFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_GreatbowFirewood.jobString",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_GreatbowFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_GreatbowCharcoal.label",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_GreatbowCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_GreatbowCharcoal.description",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_GreatbowCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_GreatbowCharcoal.jobString",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_GreatbowCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_CrossbowFirewood.label",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_CrossbowFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_CrossbowFirewood.description",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_CrossbowFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_CrossbowFirewood.jobString",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_CrossbowFirewood"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_CrossbowCharcoal.label",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_CrossbowCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_CrossbowCharcoal.description",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_CrossbowCharcoal"
+    },
+    {
+      "Type": "Verse.RecipeDef",
+      "Path": "HSKWWR_CrossbowCharcoal.jobString",
+      "File": "LocalWoodenWeaponRecycling.xml",
+      "DefName": "HSKWWR_CrossbowCharcoal"
     }
   ],
   "Duplicates": [
@@ -25288,6 +25396,11 @@
       "Type": "ZCB.ZCBackstoryDef",
       "Path": "ZCB_TribeOrphan2.mother",
       "File": "Tribal Orphan_ZCBackstoryDef.xml"
+    },
+    {
+      "Type": "Verse.ThingDef",
+      "Path": "Mosquito.tools.head.label",
+      "File": "Races_Animal_Enviro.xml"
     }
   ]
 }

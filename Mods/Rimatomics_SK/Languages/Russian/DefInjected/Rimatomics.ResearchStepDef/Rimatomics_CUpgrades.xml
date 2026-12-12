@@ -2,9 +2,9 @@
 <LanguageData>
 
   <ControlRodActuators1.label>Исследовать ядерные реакторы</ControlRodActuators1.label>
-  <ControlRodActuators1.description>Проведите эксперименты с исследовательским реактором и спланируйте испытания, которые могут быть выполнены на работающей активной зоне реактора.</ControlRodActuators1.description>
+  <ControlRodActuators1.description>Проведите эксперимент с исследовательским реактором, которые могут быть выполнены на активной зоне реактора.</ControlRodActuators1.description>
 
-  <ControlRodActuators2.label>Выполните 2 аварийные остановки реактора</ControlRodActuators2.label>
+  <ControlRodActuators2.label>Выполните остановку двух реакторов</ControlRodActuators2.label>
   <ControlRodActuators2.description>Испытайте систему управления стержнем, выполнив остановку реактора, пока он полностью заправлен топливом и установлен на 100% нейтронный поток.</ControlRodActuators2.description>
 
   <ControlRodActuators3.label>Исследовать ядерные реакторы</ControlRodActuators3.label>
@@ -15,11 +15,11 @@
   <ThreatDetection1.label>Исследовать детектор угроз</ThreatDetection1.label>
   <ThreatDetection1.description>Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены для системы определения цели и связи (СОЦИС), для сбора данных для анализа.</ThreatDetection1.description>
 
-  <ThreatDetection2.label>Собрать данные о рейдах</ThreatDetection2.label>
+  <ThreatDetection2.label>Собрать данные</ThreatDetection2.label>
   <ThreatDetection2.description>Собирайте данные о рейдах, каждый раз, когда вас будут атаковать, размер и способ прибытия врагов будут анализироваться и сравниваться с данными датчиков для создания модели прогнозирования.</ThreatDetection2.description>
 
   <ThreatDetection3.label>Исследовать детектор угроз</ThreatDetection3.label>
-  <ThreatDetection3.description>Проанализируйте собранные данные и доработайте проект ATOM.</ThreatDetection3.description>
+  <ThreatDetection3.description>Проанализировать собранные данные и доработать проект.</ThreatDetection3.description>
 
 
 
@@ -75,16 +75,16 @@
   <DriveActuator1.label>Исследовать приводы управления</DriveActuator1.label>
   <DriveActuator1.description>Квалифицированный исследователь должен проанализировать данные, сформулировать гипотезу и эксперимент с помощью верстака исследования оружия</DriveActuator1.description>
 
-  <DriveActuator2.label>Исследовать приводы управления</DriveActuator2.label>
+  <DriveActuator2.label>Оценка компонентов</DriveActuator2.label>
   <DriveActuator2.description>Проанализируйте собранные данные и доработайте проект приводов управления.</DriveActuator2.description>
 
-  <Railgun_TargetingChip1.label>Исследовать чипы наведения</Railgun_TargetingChip1.label>
+  <Railgun_TargetingChip1.label>Исследовать чипа наведения</Railgun_TargetingChip1.label>
   <Railgun_TargetingChip1.description>Квалифицированный исследователь должен спланировать серию тестов, которые могут быть выполнены на рельсотроне для сбора данных и анализа</Railgun_TargetingChip1.description>
 
   <Railgun_TargetingChip2.label>Сбор данных об оружии.</Railgun_TargetingChip2.label>
   <Railgun_TargetingChip2.description>Используйте рельсотрон по любым целям для сбора данных</Railgun_TargetingChip2.description>
 
-  <Railgun_TargetingChip3.label>Исследовать чипы наведения</Railgun_TargetingChip3.label>
+  <Railgun_TargetingChip3.label>Исследовать чипа наведения</Railgun_TargetingChip3.label>
   <Railgun_TargetingChip3.description>Проанализируйте собранные данные и доработайте дизайн чипа наведения</Railgun_TargetingChip3.description>
 
  
@@ -93,7 +93,7 @@
   <LenseModule1.description>Квалифицированный исследователь должен спланировать серию тестов, которые могут быть выполнены на обелиске для сбора данных и анализа</LenseModule1.description>
 
   <LenseModule2.label>Сбор данных об оружии.</LenseModule2.label>
-  <LenseModule2.description>Используйте обелиск на любых целях для сбора данных, количество полученных данных зависит от процента урона, используемого для каждого выстрела</LenseModule2.description>
+  <LenseModule2.description>Используйте обелиск на любых живых объектах для сбора данных, количество полученных данных зависит от процента урона, используемого для каждого выстрела</LenseModule2.description>
 
   <LenseModule3.label>Исследовать модули линзы</LenseModule3.label>
   <LenseModule3.description>Проанализируйте собранные данные и доработайте дизайн модуля линзы.</LenseModule3.description>
@@ -104,7 +104,7 @@
   <BeamSplitter1.description>Квалифицированный исследователь должен спланировать серию тестов, которые могут быть выполнены на обелиске для сбора данных и анализа</BeamSplitter1.description>
 
   <BeamSplitter2.label>Сбор данных об оружии.</BeamSplitter2.label>
-  <BeamSplitter2.description>Используйте обелиск на любых целях для сбора данных, количество полученных данных зависит от процента урона, используемого для каждой вспышки.</BeamSplitter2.description>
+  <BeamSplitter2.description>Используйте обелиск на любых живых объектах для сбора данных, количество полученных данных зависит от процента урона, используемого для каждой вспышки.</BeamSplitter2.description>
 
   <BeamSplitter3.label>Исследовать делитель луча</BeamSplitter3.label>
   <BeamSplitter3.description>Проанализируйте собранные данные и доработайте дизайн модуля делителя луча.</BeamSplitter3.description>

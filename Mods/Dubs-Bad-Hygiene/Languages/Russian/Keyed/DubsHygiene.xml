@@ -75,8 +75,8 @@
 
   <!--Heating-->
   <WaterTemp>Температура воды: {0}</WaterTemp>
-  <ConnectedHeatingCapacity>Нагрузка / мощность системы отопления: {0} / {1} ед. ({2})</ConnectedHeatingCapacity>
-  <ConnectedCoolingCapacity>Нагрузка / мощность системы охлаждения: {0} / {1} ед. ({2})</ConnectedCoolingCapacity>
+  <ConnectedHeatingCapacity>Предоставляемый нагрев: {0} U ({1})</ConnectedHeatingCapacity>
+  <ConnectedCoolingCapacity>Предоставляемое охлаждение: {0} U ({1})</ConnectedCoolingCapacity>
   <HeatingUnits>Использование нагрева: {0} U</HeatingUnits>
   <CoolingUnits>Использование охлаждения: {0} U</CoolingUnits>
   <HeatingMode>Единицы нагрева/Мощность: {0} U / {1} Вт</HeatingMode>
@@ -93,7 +93,7 @@
   <OverrideThermostatDesc>Держать бойлер непрерывно работающим вне зависмости от термостата</OverrideThermostatDesc>
   <MustPlaceFreezerWithFreeSpaces>Вытяжные клапаны не должны быть перегорежены!</MustPlaceFreezerWithFreeSpaces>
   <SolarEfficiencyBad>Эффективность: {0} Слишком холодно</SolarEfficiencyBad>
-  <SolarEfficiencyGood>Тепловая мощность: {0} ед. ({1} от номинала)</SolarEfficiencyGood>
+  <SolarEfficiencyGood>Эффективность: {0}</SolarEfficiencyGood>
   <RadCurrentCap>Температура радиатора: {0}</RadCurrentCap>
 
   <HotWaterTankUseThermostat>Управление с помощью термостата</HotWaterTankUseThermostat>

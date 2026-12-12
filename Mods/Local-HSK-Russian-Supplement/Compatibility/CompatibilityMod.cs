@@ -17,6 +17,7 @@ public sealed class CompatibilityMod : Mod
     private static LateString[] lateStrings;
     private static KeyedCorrection[] keyedCorrections;
     private static ExistingRuleCorrection[] existingRuleCorrections;
+    private static DefCorrection[] defCorrections;
 
     public CompatibilityMod(ModContentPack content) : base(content)
     {
@@ -36,6 +37,10 @@ public sealed class CompatibilityMod : Mod
             File.ReadAllText(Path.Combine(content.RootDir, "Compatibility", "ExistingRuleCorrections.json")))
             ?? throw new InvalidDataException("Local HSK Russian rule corrections are empty.");
 
+        defCorrections = JsonSerializer.Deserialize<DefCorrection[]>(
+            File.ReadAllText(Path.Combine(content.RootDir, "Compatibility", "DefCorrections.json")))
+            ?? throw new InvalidDataException("HSK Russian definition corrections are empty.");
+
         var harmony = new Harmony("local.hsk.russian.supplement.def-injections");
         harmony.Patch(
             AccessTools.Method(typeof(LoadedLanguage), nameof(LoadedLanguage.InjectIntoData_BeforeImpliedDefs)),
@@ -54,6 +59,20 @@ public sealed class CompatibilityMod : Mod
         }
 
         __instance.LoadData();
+        int correctedDefinitions = 0;
+        foreach (DefCorrection correction in defCorrections)
+        {
+            var package = __instance.defInjections.FirstOrDefault(item => item.defType.FullName == correction.Type);
+            if (package != null &&
+                package.injections.TryGetValue(correction.Path, out var entry) &&
+                !entry.injected && entry.fileSource == correction.File &&
+                entry.injection == NormalizeTranslation(correction.Previous))
+            {
+                entry.injection = NormalizeTranslation(correction.Russian);
+                correctedDefinitions++;
+            }
+        }
+        Log.Message($"[Local HSK Russian] Applied {correctedDefinitions} guarded definition corrections.");
         foreach (ExistingRuleCorrection correction in existingRuleCorrections)
         {
             var package = __instance.defInjections.FirstOrDefault(item => item.defType.FullName == correction.Type);
@@ -73,6 +92,12 @@ public sealed class CompatibilityMod : Mod
         }
     }
 
+    // XML translation loading unescapes line breaks before these guards run.
+    private static string NormalizeTranslation(string value) =>
+        value?.Replace("\\n", "\n");
+
+    private sealed record DefCorrection(string Type, string Path, string File, string Previous, string Russian);
+
     private sealed record ExistingRuleCorrection(string Type, string Path, string File, string Previous, string Russian);
 
     private static void RepairAfterImpliedDefs(LoadedLanguage __instance)
@@ -84,15 +109,18 @@ public sealed class CompatibilityMod : Mod
 
         // Implied defs, including recipes, must exist before testing stale bindings.
         __instance.LoadData();
+        int correctedKeys = 0;
         foreach (KeyedCorrection correction in keyedCorrections)
         {
             if (__instance.keyedReplacements.TryGetValue(correction.Key, out var item) &&
-                item.value == correction.Previous &&
+                item.value == NormalizeTranslation(correction.Previous) &&
                 item.fileSourceFullPath.EndsWith(correction.ArchiveSuffix, StringComparison.Ordinal))
             {
-                item.value = correction.Russian;
+                item.value = NormalizeTranslation(correction.Russian);
+                correctedKeys++;
             }
         }
+        Log.Message($"[Local HSK Russian] Applied {correctedKeys} guarded keyed corrections.");
         var packages = __instance.defInjections.ToDictionary(package => package.defType.FullName);
         int inactive = 0;
         foreach (InactiveBinding rule in rules.Inactive)
