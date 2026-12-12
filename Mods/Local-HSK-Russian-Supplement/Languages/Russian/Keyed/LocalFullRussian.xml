@@ -368,13 +368,13 @@
   <IP_InsertVariableThird>Загрузить {0} в третью ячейку</IP_InsertVariableThird>
   <IP_IsEmpty>{0}: пусто</IP_IsEmpty>
   <IP_ItRains>Обработка прервана из-за непогоды. Продукт скоро испортится.</IP_ItRains>
-  <IP_LightDestroysWarning>{0}: для запуска нужен подходящий уровень освещённости</IP_LightDestroysWarning>
+  <IP_LightDestroysWarning>Для запуска {0} нужен подходящий уровень освещённости</IP_LightDestroysWarning>
   <IP_NoCombination>Для этих ингредиентов нет подходящего рецепта</IP_NoCombination>
-  <IP_NoFuelDestroysWarning>{0}: для запуска требуется топливо</IP_NoFuelDestroysWarning>
+  <IP_NoFuelDestroysWarning>Для запуска {0} требуется топливо</IP_NoFuelDestroysWarning>
   <IP_NoIngredientFound>На карте нет нужных ингредиентов</IP_NoIngredientFound>
   <IP_NoPowerDestroysInitialWarning>Из-за отключения питания продукт в устройстве портится</IP_NoPowerDestroysInitialWarning>
   <IP_NoPowerDestroysMessage>Из-за отключения питания продукт в устройстве испортился</IP_NoPowerDestroysMessage>
-  <IP_NoPowerDestroysWarning>{0}: для запуска требуется электричество</IP_NoPowerDestroysWarning>
+  <IP_NoPowerDestroysWarning>Для запуска {0} требуется электричество</IP_NoPowerDestroysWarning>
   <IP_NoRecipesHere>Для этой фабрики нет рецептов из модов</IP_NoRecipesHere>
   <IP_Output>Получить {0}</IP_Output>
   <IP_OutputDesc>Готовый продукт — {0}. Для производства требуется {1}.</IP_OutputDesc>
@@ -389,7 +389,7 @@
   <IP_QualityAutoEstablished>Продукт заберут автоматически, когда его качество достигнет уровня «{0}».</IP_QualityAutoEstablished>
   <IP_QualityAutoIs>Автовыдача при качестве: {0}</IP_QualityAutoIs>
   <IP_QualityAutoNot>Отключить автовыдачу</IP_QualityAutoNot>
-  <IP_RainDestroysWarning>{0}: запуск возможен только в отсутствие дождя</IP_RainDestroysWarning>
+  <IP_RainDestroysWarning>Запустить {0} можно только в отсутствие дождя</IP_RainDestroysWarning>
   <IP_RemoveProduct>Забрать {0} ({1})</IP_RemoveProduct>
   <IP_RemoveProductDesc>Забрать {0} из {1}. Продукт сохранит текущее качество ({2}).</IP_RemoveProductDesc>
   <IP_ResetFullAuto>Сбросить устройство</IP_ResetFullAuto>
@@ -401,7 +401,7 @@
   <IP_SpoiledDueToRain>Продукт испортился из-за непогоды.</IP_SpoiledDueToRain>
   <IP_SpoiledDueToWrongTemp>Продукт испортился из-за неподходящей температуры. Требуется от {0} до {1} °C.</IP_SpoiledDueToWrongTemp>
   <IP_TempRangeInThisMachine>Для текущего процесса требуется температура от {0} до {1} °C.</IP_TempRangeInThisMachine>
-  <IP_TemperatureDestroysWarning>{0}: для запуска нужна температура от {1} до {2}</IP_TemperatureDestroysWarning>
+  <IP_TemperatureDestroysWarning>Для запуска {0} нужна температура от {1} до {2}</IP_TemperatureDestroysWarning>
   <IP_ToggleAuto>Автозагрузка ингредиентов</IP_ToggleAuto>
   <IP_ToggleAutoDesc>Устройство будет брать ингредиенты из соседних загрузочных воронок и возобновлять работу, когда заберут продукт. Иначе ингредиенты доставляют колонисты, а после заполнения устройство нужно запускать вручную.</IP_ToggleAutoDesc>
   <IP_TogglePause>Пауза / возобновление</IP_TogglePause>
@@ -559,7 +559,7 @@
   <KebabTweaks.Patch.ParanoidPerfectionist>Изменить черту «Параноидальный перфекционист»</KebabTweaks.Patch.ParanoidPerfectionist>
   <KebabTweaks.Patch.PrisonerCaravanWeaponFix>Исправить обращение с оружием пленников в караване</KebabTweaks.Patch.PrisonerCaravanWeaponFix>
   <KebabTweaks.Patch.PtgMedicalCare>Исправление уровня медпомощи PTG</KebabTweaks.Patch.PtgMedicalCare>
-  <KebabTweaks.Patch.RatkinMercenaryAgeFix>Исправить возраст наёмников-раткинов</KebabTweaks.Patch.RatkinMercenaryAgeFix>
+  <KebabTweaks.Patch.RatkinMercenaryAgeFix>Исправить возраст наёмников раткинов</KebabTweaks.Patch.RatkinMercenaryAgeFix>
   <KebabTweaks.Patch.RawFungusBillFix>Исправить задание для сырых грибов</KebabTweaks.Patch.RawFungusBillFix>
   <KebabTweaks.Patch.RimatomicsGuidancePanelFix>Rimatomics — исправить панель наведения</KebabTweaks.Patch.RimatomicsGuidancePanelFix>
   <KebabTweaks.Patch.RimatomicsHelFpsFix>Исправить падение частоты кадров из-за высокоэнергетического лазера</KebabTweaks.Patch.RimatomicsHelFpsFix>
@@ -626,7 +626,7 @@
   <LWM_DS_userInterface>Интерфейс</LWM_DS_userInterface>
   <LaunchCounterSetting>Счётчик запусков</LaunchCounterSetting>
   <LayeredAtmosphereOrbit.Settings.Title>Слои атмосферы и орбита</LayeredAtmosphereOrbit.Settings.Title>
-  <LayeredAtmosphereOrbit.Settings.isOpenDebugFloatingIslandMapGen>Генератор карт парящих островов (отладка)</LayeredAtmosphereOrbit.Settings.isOpenDebugFloatingIslandMapGen>
+  <LayeredAtmosphereOrbit.Settings.isOpenDebugFloatingIslandMapGen>[Debug] Открыть генератор карт парящих островов.</LayeredAtmosphereOrbit.Settings.isOpenDebugFloatingIslandMapGen>
   <LiteRequiresRestart>Для включения упрощённого режима перезапустите игру.\n\nЕсли в сохранении уже есть санитарные постройки, для устранения ошибок может понадобиться ещё раз сохранить и загрузить игру.</LiteRequiresRestart>
   <Locks_AddPensDoor>Назначить дверью загона</Locks_AddPensDoor>
   <Locks_AddPetDoor>Добавить лаз для питомцев</Locks_AddPetDoor>
@@ -707,7 +707,7 @@
   <MapPreview.Settings.SkipRiverFlowCalc>Оптимизировать генерацию рек (быстрее, но результат немного отличается от стандартного)</MapPreview.Settings.SkipRiverFlowCalc>
   <MapPreview.Settings.Tab.Preview>Предпросмотр</MapPreview.Settings.Tab.Preview>
   <MapPreview.Settings.Tab.Toolbar>Панель инструментов</MapPreview.Settings.Tab.Toolbar>
-  <MapPreview.Settings.TriggerPreviewOnWorldObjects>Показывать предпросмотр карты при выборе поселения или места задания</MapPreview.Settings.TriggerPreviewOnWorldObjects>
+  <MapPreview.Settings.TriggerPreviewOnWorldObjects>Показывать карту при выборе поселения или места задания</MapPreview.Settings.TriggerPreviewOnWorldObjects>
   <MapPreview.Title>Предпросмотр карты</MapPreview.Title>
   <MapPreview.World.OpenSettings>Открыть настройки Map Preview.</MapPreview.World.OpenSettings>
   <MapPreview.World.RerollMapSeed>Подобрать новое зерно для этой карты.</MapPreview.World.RerollMapSeed>
@@ -820,13 +820,13 @@
   <Opportunistic>При возможности</Opportunistic>
   <OutfitStandsPlus_ModName>Улучшенные стойки для одежды</OutfitStandsPlus_ModName>
   <Outposts.Abandoned>Аванпост покинут</Outposts.Abandoned>
-  <Outposts.Abandoned.Desc>На аванпосте «{0}» никого не осталось, и он был покинут. Вскоре всё разграбят, а природа скроет последние следы построек.</Outposts.Abandoned.Desc>
+  <Outposts.Abandoned.Desc>На аванпосте «{0}» некому было остаться, и его пришлось покинуть. Вскоре всё разграбят, а природа скроет последние следы построек.</Outposts.Abandoned.Desc>
   <Outposts.AddTo>Добавить к аванпосту</Outposts.AddTo>
   <Outposts.AddedFromTransportPods>Ваши транспортные капсулы прибыли. В состав «{1}» добавлено: {0}.</Outposts.AddedFromTransportPods>
   <Outposts.AllowedBiomes>Допустимы только следующие биомы:</Outposts.AllowedBiomes>
   <Outposts.AlreadyPacking>Сборы уже идут</Outposts.AlreadyPacking>
   <Outposts.CannotBeMade>Нельзя создать в {0}</Outposts.CannotBeMade>
-  <Outposts.Command.Remove.Only1>Нельзя вывести персонажа: на аванпосте остался один житель. Чтобы покинуть аванпост, выберите «Свернуть аванпост».</Outposts.Command.Remove.Only1>
+  <Outposts.Command.Remove.Only1>На аванпосте остался один житель. Чтобы покинуть аванпост, выберите «Свернуть аванпост».</Outposts.Command.Remove.Only1>
   <Outposts.Commands.AddPawn.Desc>Перевести участника каравана на аванпост</Outposts.Commands.AddPawn.Desc>
   <Outposts.Commands.AddPawn.Label>Добавить персонажа</Outposts.Commands.AddPawn.Label>
   <Outposts.Commands.Create.Desc>Основать новый аванпост силами этого каравана.</Outposts.Commands.Create.Desc>
@@ -948,7 +948,7 @@
   <PLFILT_VerifyMinIsLessOrEqualMax>убедитесь, что минимум не превышает максимум (сейчас сравниваются:</PLFILT_VerifyMinIsLessOrEqualMax>
   <PLFILT_ZeroMatchingTiles>После этого фильтра не осталось подходящих участков{0}. Возможно, условия слишком строгие?</PLFILT_ZeroMatchingTiles>
   <PLFILT_xTilesMatchAllFilters>До проверки пригодности найдено участков, отвечающих всем условиям: {0}.</PLFILT_xTilesMatchAllFilters>
-  <PLGOPT_DisableWorldDataDescription>Отключить сбор данных о мире.&#13;PrepareLanding использует эти данные для отображения сведений о мире. Отключение уменьшает расход памяти и нагрузку на процессор.&#13;При этом будет доступно меньше информации.</PLGOPT_DisableWorldDataDescription>
+  <PLGOPT_DisableWorldDataDescription>Отключить сбор данных о мире.&#13;Prepare Landing использует эти данные для отображения сведений о мире. Отключение уменьшает расход памяти и нагрузку на процессор.&#13;При этом будет доступно меньше информации.</PLGOPT_DisableWorldDataDescription>
   <PLGOPT_DisableWorldDataTitle>Отключить данные о мире</PLGOPT_DisableWorldDataTitle>
   <PLINT_MinMaxFromRestrictedListItemSelect>Выбрать</PLINT_MinMaxFromRestrictedListItemSelect>
   <PLINT_UsableMinMaxNumFieldMax>Макс.</PLINT_UsableMinMaxNumFieldMax>
@@ -1035,13 +1035,13 @@
   <PLMWT2T_MostLeastResult>Результат</PLMWT2T_MostLeastResult>
   <PLMWT2T_MostLeastSelectCharacteristic>Выберите характеристику</PLMWT2T_MostLeastSelectCharacteristic>
   <PLMWT2T_MostLeastSelectCharacteristicType>Выберите тип характеристики</PLMWT2T_MostLeastSelectCharacteristicType>
-  <PLMWT2T_MostLeastSelectingTiles>{1} — {0}. Показатель «{3}» — {2}.</PLMWT2T_MostLeastSelectingTiles>
+  <PLMWT2T_MostLeastSelectingTiles>выбор {0} {1} с {2} {3}</PLMWT2T_MostLeastSelectingTiles>
   <PLMWT2T_OpenCoordinatesWindow>Открыть окно координат</PLMWT2T_OpenCoordinatesWindow>
   <PLMWT2T_QuadrumDay>День квадрума</PLMWT2T_QuadrumDay>
   <PLMWT2T_RainfallMillimeters>мм</PLMWT2T_RainfallMillimeters>
   <PLMWT2T_SelectQuadrum>Выбрать квадрум</PLMWT2T_SelectQuadrum>
   <PLMWT2T_SelectWorldFeature>Выбрать особенность мира</PLMWT2T_SelectWorldFeature>
-  <PLMWT2T_TabName>Местность II и температура</PLMWT2T_TabName>
+  <PLMWT2T_TabName>Рельеф II и температура</PLMWT2T_TabName>
   <PLMWT2T_TabName_1_6>Климат</PLMWT2T_TabName_1_6>
   <PLMWT2T_TempPickTileOnWorldMap>Выберите участок на карте мира!</PLMWT2T_TempPickTileOnWorldMap>
   <PLMWT2T_TempSelectedTile>Выбранный участок</PLMWT2T_TempSelectedTile>
@@ -1050,7 +1050,7 @@
   <PLMWT2T_WorldFeature>Особенность мира</PLMWT2T_WorldFeature>
   <PLMWT2T_WorldFeatureSelection>Выбор особенности мира</PLMWT2T_WorldFeatureSelection>
   <PLMWTF_AdjBiomes>Смежные биомы</PLMWTF_AdjBiomes>
-  <PLMWTF_Features>Особенности карты</PLMWTF_Features>
+  <PLMWTF_Features>Формы рельефа</PLMWTF_Features>
   <PLMWTF_TabName>Особенности</PLMWTF_TabName>
   <PLMWTT_AnyBiome>Любой биом</PLMWTT_AnyBiome>
   <PLMWTT_BiomeTypes>Типы биомов</PLMWTT_BiomeTypes>
@@ -1166,7 +1166,7 @@
   <PLTILFILT_Biomes>Биомы</PLTILFILT_Biomes>
   <PLTILFILT_CantSelectMoreThan3Stones>Можно выбрать не более трёх пород (выбрано:</PLTILFILT_CantSelectMoreThan3Stones>
   <PLTILFILT_CoastalLakeTiles>Участки на берегу озера</PLTILFILT_CoastalLakeTiles>
-  <PLTILFILT_CoastalRotation>Направление побережья</PLTILFILT_CoastalRotation>
+  <PLTILFILT_CoastalRotation>Ориентация побережья</PLTILFILT_CoastalRotation>
   <PLTILFILT_CoastalTiles>Участки морского побережья</PLTILFILT_CoastalTiles>
   <PLTILFILT_CurrentMovementTimes>Текущее время перемещения</PLTILFILT_CurrentMovementTimes>
   <PLTILFILT_Elevations>Высота над уровнем моря</PLTILFILT_Elevations>
@@ -1205,7 +1205,7 @@
   <PipeSystem_CantPlaceHere>{0} можно разместить только на месторождении ресурса «{1}». Для поиска месторождений используйте геосканер.</PipeSystem_CantPlaceHere>
   <PipeSystem_ChooseResult>Выбрать продукт</PipeSystem_ChooseResult>
   <PipeSystem_ChooseResultDesc>Выбрать продукт переработки.</PipeSystem_ChooseResultDesc>
-  <PipeSystem_Consumption>Потребление — {0}</PipeSystem_Consumption>
+  <PipeSystem_Consumption>Потребление {0}</PipeSystem_Consumption>
   <PipeSystem_ConsumptionExplained>Сколько ресурса «{0}» постройка расходует из сети «{1}» за сутки.</PipeSystem_ConsumptionExplained>
   <PipeSystem_ContentWillRot>Из-за отсутствия электричества содержимое сгниёт через {0}.</PipeSystem_ContentWillRot>
   <PipeSystem_CopyProcesses>Копировать процессы</PipeSystem_CopyProcesses>
@@ -1258,7 +1258,7 @@
   <PipeSystem_ResourceNeeded>{0}, требуется:</PipeSystem_ResourceNeeded>
   <PipeSystem_ResourceOutput>{0}, выработка:</PipeSystem_ResourceOutput>
   <PipeSystem_ResourceStored>{0}, в запасе:</PipeSystem_ResourceStored>
-  <PipeSystem_StorageContentRotted>{0}: содержимое сгнило из-за отсутствия электричества.</PipeSystem_StorageContentRotted>
+  <PipeSystem_StorageContentRotted>Содержимое {0} сгнило из-за отсутствия электричества.</PipeSystem_StorageContentRotted>
   <PipeSystem_Stored>{0}, запас в сети:</PipeSystem_Stored>
   <PipeSystem_TransferContent>Переместить содержимое хранилища</PipeSystem_TransferContent>
   <PipeSystem_TransferContentDesc>Переместить содержимое в другие доступные хранилища.</PipeSystem_TransferContentDesc>
@@ -1353,16 +1353,16 @@
   <RimatomicsPlusPlus.FatalRad.Label>Смертельное радиационное облучение (XML)</RimatomicsPlusPlus.FatalRad.Label>
   <RimatomicsPlusPlus.FuelRodUI.Description>Исправляет перенос строк при отображении мощности топливных стержней на пульте реактора.</RimatomicsPlusPlus.FuelRodUI.Description>
   <RimatomicsPlusPlus.FuelRodUI.Label>Интерфейс топливного стержня (Dialog_ReactorConsole.drawSlot)</RimatomicsPlusPlus.FuelRodUI.Label>
-  <RimatomicsPlusPlus.LaunchPadTargeting.Description>Меняет логику и интерфейс выбора участков карты мира для запуска стратегических ракет.\n\nЕсли отключить:\n- Выбирать участки на других слоях будет нельзя.\n- При просмотре отдалённых участков будет заметно падать частота кадров даже после открытия улучшения системы наведения.\n- Настройка «Ядерные ракеты игнорируют системы тяжёлого вооружения» не будет действовать.</RimatomicsPlusPlus.LaunchPadTargeting.Description>
-  <RimatomicsPlusPlus.LaunchPadTargeting.Label>Выбор цели для «Освободителя» (Building_LaunchPad.StartChoosingDestination)</RimatomicsPlusPlus.LaunchPadTargeting.Label>
+  <RimatomicsPlusPlus.LaunchPadTargeting.Description>Меняет логику и интерфейс выбора участков карты мира для запуска стратегических ракет.\n\nЕсли отключить:\n- Выбирать участки на других слоях будет нельзя.\n- При просмотре отдалённых участков будет заметно падать частота кадров даже после открытия улучшения системы наведения.\n- Настройка игнорирования тяжёлых вооружений ядерными ракетами не будет действовать.</RimatomicsPlusPlus.LaunchPadTargeting.Description>
+  <RimatomicsPlusPlus.LaunchPadTargeting.Label>Выбор цели для Liberator (Building_LaunchPad.StartChoosingDestination)</RimatomicsPlusPlus.LaunchPadTargeting.Label>
   <RimatomicsPlusPlus.NukeCellFlash.Description>Исправляет ошибки при попытке обновить поверхность за пределами карты во время ядерного взрыва.</RimatomicsPlusPlus.NukeCellFlash.Description>
   <RimatomicsPlusPlus.NukeCellFlash.Label>Вспышки в клетках при ядерном взрыве (NuclearStrike.Flash)</RimatomicsPlusPlus.NukeCellFlash.Label>
   <RimatomicsPlusPlus.NukeFalloutMultiplayer.Description>Устраняет возможную рассинхронизацию из-за случайного выбора длительности осадков после мощных ядерных взрывов.</RimatomicsPlusPlus.NukeFalloutMultiplayer.Description>
   <RimatomicsPlusPlus.NukeFalloutMultiplayer.Label>[MP] Случайная длительность осадков (NuclearStrike.StartStrike)</RimatomicsPlusPlus.NukeFalloutMultiplayer.Label>
-  <RimatomicsPlusPlus.NukeWorldObject.Description>Заменяет объект стратегической ракеты на карте мира собственной версией мода.\n\nЕсли отключить:\n- Выбирать участки на других слоях будет нельзя.\n- Улучшение форсажных ускорителей не будет действовать.\n- Настройки «Бонус к отношениям за уничтожение поселения» и «Ядерные осадки в космосе» не будут действовать.</RimatomicsPlusPlus.NukeWorldObject.Description>
+  <RimatomicsPlusPlus.NukeWorldObject.Description>Заменяет объект стратегической ракеты на карте мира собственной версией мода.\n\nЕсли отключить:\n- Выбирать участки на других слоях будет нельзя.\n- Улучшение форсажных камер не будет действовать.\n- Настройки «Бонус к отношениям за уничтожение поселения» и «Ядерные осадки в космосе» не будут действовать.</RimatomicsPlusPlus.NukeWorldObject.Description>
   <RimatomicsPlusPlus.NukeWorldObject.Label>МБР на карте мира (BaseMissile.Tick)</RimatomicsPlusPlus.NukeWorldObject.Label>
   <RimatomicsPlusPlus.NukesIgnoreHeavyWeaponsSystems.Description>Транспортные капсулы нельзя запускать в места с системами тяжёлого вооружения.\nМБР тоже будет сбита, верно?</RimatomicsPlusPlus.NukesIgnoreHeavyWeaponsSystems.Description>
-  <RimatomicsPlusPlus.NukesIgnoreHeavyWeaponsSystems.Label>Ядерные ракеты игнорируют системы тяжёлого вооружения</RimatomicsPlusPlus.NukesIgnoreHeavyWeaponsSystems.Label>
+  <RimatomicsPlusPlus.NukesIgnoreHeavyWeaponsSystems.Label>Ядерные бомбы игнорируют системы тяжелого вооружения</RimatomicsPlusPlus.NukesIgnoreHeavyWeaponsSystems.Label>
   <RimatomicsPlusPlus.Ordering.Description>Меняет порядок построек на вкладке Rimatomics в меню «Архитектор».</RimatomicsPlusPlus.Ordering.Description>
   <RimatomicsPlusPlus.Ordering.Label>Порядок элементов интерфейса (XML)</RimatomicsPlusPlus.Ordering.Label>
   <RimatomicsPlusPlus.Patches.Description>Изменение любого из этих параметров потребует перезапуска. Наведите курсор на параметр, чтобы узнать подробности.</RimatomicsPlusPlus.Patches.Description>
@@ -1372,11 +1372,11 @@
   <RimatomicsPlusPlus.RadiationWarnings.Description>Убирает повторяющиеся предупреждения в консоли при облучении персонажа.</RimatomicsPlusPlus.RadiationWarnings.Description>
   <RimatomicsPlusPlus.RadiationWarnings.Label>Предупреждения об облучении (DubUtils.applyRads)</RimatomicsPlusPlus.RadiationWarnings.Label>
   <RimatomicsPlusPlus.RailgunLOS.Description>Позволяет вести огонь без прямой видимости после установки улучшения ABOS.</RimatomicsPlusPlus.RailgunLOS.Description>
-  <RimatomicsPlusPlus.RailgunLOS.Label>Прямая видимость для «Карателя» (Verb_Railgun.CanHitCellFromCellIgnoringRange)</RimatomicsPlusPlus.RailgunLOS.Label>
-  <RimatomicsPlusPlus.RailgunSpread.Description>Добавляет кнопки настройки разброса при обстреле для установок «Каратель» с чипом наведения.</RimatomicsPlusPlus.RailgunSpread.Description>
-  <RimatomicsPlusPlus.RailgunSpread.Label>Разброс «Карателя» (Building_Railgun.spread)</RimatomicsPlusPlus.RailgunSpread.Label>
-  <RimatomicsPlusPlus.RailgunTargeting.Description>Меняет логику и интерфейс выбора участков карты мира для обстрела.\n\nЕсли отключить:\n- Выбирать участки на других слоях будет нельзя.\n- Улучшение ABOS не позволит «Карателю» обстреливать собственную карту.\n- Улучшение EEPA не повлияет на максимальную дальность обстрела.\n- Улучшения ABOS и EEPA не повлияют на величину импульса.</RimatomicsPlusPlus.RailgunTargeting.Description>
-  <RimatomicsPlusPlus.RailgunTargeting.Label>Выбор цели для «Карателя» (Building_Railgun.StartChoosingDestination)</RimatomicsPlusPlus.RailgunTargeting.Label>
+  <RimatomicsPlusPlus.RailgunLOS.Label>Прямая видимость для Punisher (Verb_Railgun.CanHitCellFromCellIgnoringRange)</RimatomicsPlusPlus.RailgunLOS.Label>
+  <RimatomicsPlusPlus.RailgunSpread.Description>Добавляет кнопки настройки разброса при обстреле для установок Punisher с чипом наведения.</RimatomicsPlusPlus.RailgunSpread.Description>
+  <RimatomicsPlusPlus.RailgunSpread.Label>Разброс Punisher (Building_Railgun.spread)</RimatomicsPlusPlus.RailgunSpread.Label>
+  <RimatomicsPlusPlus.RailgunTargeting.Description>Меняет логику и интерфейс выбора участков карты мира для обстрела.\n\nЕсли отключить:\n- Выбирать участки на других слоях будет нельзя.\n- Улучшение ABOS не позволит Punisher обстреливать собственную карту.\n- Улучшение EEPA не повлияет на максимальную дальность обстрела.\n- Улучшения ABOS и EEPA не повлияют на размер импульса.</RimatomicsPlusPlus.RailgunTargeting.Description>
+  <RimatomicsPlusPlus.RailgunTargeting.Label>Выбор цели для Punisher (Building_Railgun.StartChoosingDestination)</RimatomicsPlusPlus.RailgunTargeting.Label>
   <RimatomicsPlusPlus.ReactorManMultiplayer.Description>Исправляет рассинхронизацию при открытии интерфейса реактора через персонажа вместо прямого открытия. Также меняет соответствующую настройку Rimatomics.</RimatomicsPlusPlus.ReactorManMultiplayer.Description>
   <RimatomicsPlusPlus.ReactorManMultiplayer.Label>[MP] Реакторные пульты с оператором (ReactorControl.GetFloatMenuOptions)</RimatomicsPlusPlus.ReactorManMultiplayer.Label>
   <RimatomicsPlusPlus.Research.Description>Переносит исследование Rimatomics на основную вкладку и устанавливает стоимость в 1000 очков.</RimatomicsPlusPlus.Research.Description>
@@ -1389,7 +1389,7 @@
   <RimatomicsPlusPlus.SettlementDestructionGoodwill.Description>Уничтожение поселения даёт +20 к отношениям со всеми врагами его фракции.\nВ игре уничтожать поселения ядерным ударом обычно проще, поэтому и бонус должен быть меньше.</RimatomicsPlusPlus.SettlementDestructionGoodwill.Description>
   <RimatomicsPlusPlus.SettlementDestructionGoodwill.Label>Бонус к отношениям за уничтожение поселения</RimatomicsPlusPlus.SettlementDestructionGoodwill.Label>
   <RimatomicsPlusPlus.SiloYieldMultiplayer.Description>Исправляет рассинхронизацию при изменении мощности ядерных зарядов.</RimatomicsPlusPlus.SiloYieldMultiplayer.Description>
-  <RimatomicsPlusPlus.SiloYieldMultiplayer.Label>[MP] Кнопки мощности заряда «Освободителя» (MissileSilo.GetGizmos)</RimatomicsPlusPlus.SiloYieldMultiplayer.Label>
+  <RimatomicsPlusPlus.SiloYieldMultiplayer.Label>[MP] Кнопки мощности заряда Liberator (MissileSilo.GetGizmos)</RimatomicsPlusPlus.SiloYieldMultiplayer.Label>
   <RimatomicsPlusPlus.WeaponsBenchMultiplayer.Description>Устраняет возможную рассинхронизацию из-за случайного расположения визуальных эффектов лазера на оружейных верстаках.</RimatomicsPlusPlus.WeaponsBenchMultiplayer.Description>
   <RimatomicsPlusPlus.WeaponsBenchMultiplayer.Label>[MP] Генератор случайных чисел оружейного верстака (Building_WeaponsBench.Tick)</RimatomicsPlusPlus.WeaponsBenchMultiplayer.Label>
   <Rimtheme_SettingsButtonRandomize>Менять фон случайным образом</Rimtheme_SettingsButtonRandomize>
@@ -1492,12 +1492,12 @@
   <SkyAI.CaravansPickUpCargoLabel>Торговые караваны подбирают свой груз</SkyAI.CaravansPickUpCargoLabel>
   <SkyAI.CatCrazyIconDesc>Показывать значок над кошкой, когда она носится без остановки.</SkyAI.CatCrazyIconDesc>
   <SkyAI.CatCrazyIconLabel>Значки кошачьих забегов</SkyAI.CatCrazyIconLabel>
-  <SkyAI.Cells>кл.</SkyAI.Cells>
+  <SkyAI.Cells>клетки</SkyAI.Cells>
   <SkyAI.ChanceMissFriendlyFireDesc>С какой вероятностью персонаж пропустит проверку риска огня по своим.</SkyAI.ChanceMissFriendlyFireDesc>
   <SkyAI.ChanceMissFriendlyFireLabel>Вероятность пропуска проверки</SkyAI.ChanceMissFriendlyFireLabel>
   <SkyAI.ClearDataDesc>Очистить данные мода</SkyAI.ClearDataDesc>
   <SkyAI.ClearDataLabel>Очистить все словари и списки, удалить персонажей с карты, как при обновлении мода до новой версии.</SkyAI.ClearDataLabel>
-  <SkyAI.CombatEnemyKeepRangeDesc>Базовая дальность обнаружения противника.</SkyAI.CombatEnemyKeepRangeDesc>
+  <SkyAI.CombatEnemyKeepRangeDesc>Базовая дальность обнаружения противника</SkyAI.CombatEnemyKeepRangeDesc>
   <SkyAI.CommonExitSpotsDesc>При уходе с карты персонажи стараются двигаться в одном направлении.</SkyAI.CommonExitSpotsDesc>
   <SkyAI.CommonExitSpotsLabel>Общие точки выхода</SkyAI.CommonExitSpotsLabel>
   <SkyAI.ConsiderAlliesChoosingTargetLabel>Учитывать союзников при выборе цели</SkyAI.ConsiderAlliesChoosingTargetLabel>
@@ -1649,11 +1649,11 @@
   <SolarWeb_Stratum_DesignatorSmoothRoof>Сгладить каменную крышу</SolarWeb_Stratum_DesignatorSmoothRoof>
   <SolarWeb_Stratum_DesignatorSmoothRoofDesc>Сгладить неровный каменный свод, чтобы сделать его красивее.</SolarWeb_Stratum_DesignatorSmoothRoofDesc>
   <SolarWeb_Stratum_Dust>Пыль</SolarWeb_Stratum_Dust>
-  <SolarWeb_Stratum_DustCoating_Description>Сильный ветер покрыл окна в крыше слоем пыли и перекрыл свет. Помещение — {0}. Чтобы восстановить освещённость, очистите стекло.</SolarWeb_Stratum_DustCoating_Description>
+  <SolarWeb_Stratum_DustCoating_Description>Сильный ветер покрыл световые люки в помещении «{0}» толстым слоем пыли. Чтобы восстановить освещённость, нужно очистить стекло.</SolarWeb_Stratum_DustCoating_Description>
   <SolarWeb_Stratum_DustCoating_Label>Пыль на световых люках</SolarWeb_Stratum_DustCoating_Label>
   <SolarWeb_Stratum_MessageMustDesignateNaturalRoof>Выберите неровный свод из природного камня.</SolarWeb_Stratum_MessageMustDesignateNaturalRoof>
   <SolarWeb_Stratum_Pollen>Пыльца</SolarWeb_Stratum_Pollen>
-  <SolarWeb_Stratum_PollenCoating_Description>Пыльца покрыла окна в крыше липкой жёлтой плёнкой и перекрыла свет. Помещение — {0}. Чтобы восстановить освещённость, очистите стекло.</SolarWeb_Stratum_PollenCoating_Description>
+  <SolarWeb_Stratum_PollenCoating_Description>В помещении «{0}» сезонная пыльца покрыла все световые люки липкой жёлтой плёнкой. Чтобы восстановить освещённость, нужно очистить стекло.</SolarWeb_Stratum_PollenCoating_Description>
   <SolarWeb_Stratum_PollenCoating_Label>Пыльца на световых люках</SolarWeb_Stratum_PollenCoating_Label>
   <SolarWeb_Stratum_Program_Analytical>Аналитическая</SolarWeb_Stratum_Program_Analytical>
   <SolarWeb_Stratum_Program_Calming>Успокаивающая</SolarWeb_Stratum_Program_Calming>
@@ -1681,7 +1681,7 @@
   <Stratum_Alert_RoofOnFire>Пожар на крыше</Stratum_Alert_RoofOnFire>
   <Stratum_Alert_RoofOnFireDesc>Крыша горит!</Stratum_Alert_RoofOnFireDesc>
   <Stratum_AlreadyRemoving>Эту крышу уже разбирают.</Stratum_AlreadyRemoving>
-  <Stratum_BuildRoofDesc>Построить: {0}.</Stratum_BuildRoofDesc>
+  <Stratum_BuildRoofDesc>Постройте {0}.</Stratum_BuildRoofDesc>
   <Stratum_CancelRoofRemoval>Отменить разбор крыши</Stratum_CancelRoofRemoval>
   <Stratum_CancelRoofRemovalDesc>Отменить приказ разобрать эту крышу.</Stratum_CancelRoofRemovalDesc>
   <Stratum_CancelTransition>Остановить движение</Stratum_CancelTransition>
@@ -1739,7 +1739,7 @@
   <Stratum_ModSettings_RoofFiresDisabled_Description>Крыши не загораются, и огонь на них не перекидывается.</Stratum_ModSettings_RoofFiresDisabled_Description>
   <Stratum_ModSettings_RoofFiresEnabled_Description>Огонь может перекинуться на крышу, а с неё — на соседние крыши.</Stratum_ModSettings_RoofFiresEnabled_Description>
   <Stratum_ModSettings_RoofLightningExplosionsDisabled_Desc>Молния не вызывает взрыва и пожара на крыше.</Stratum_ModSettings_RoofLightningExplosionsDisabled_Desc>
-  <Stratum_ModSettings_RoofLightningExplosionsEnabled_Desc>Удар молнии в крышу вызывает на ней взрыв и пожар.</Stratum_ModSettings_RoofLightningExplosionsEnabled_Desc>
+  <Stratum_ModSettings_RoofLightningExplosionsEnabled_Desc>Удар молнии вызывает взрыв и пожар на крыше.</Stratum_ModSettings_RoofLightningExplosionsEnabled_Desc>
   <Stratum_ModSettings_SkylightCoatingDisabled_Desc>Световые люки всегда остаются чистыми и пропускают максимум света.</Stratum_ModSettings_SkylightCoatingDisabled_Desc>
   <Stratum_ModSettings_SkylightCoatingEnabled_Desc>Со временем грязь, пыльца и снег на световых люках уменьшают количество проходящего света.</Stratum_ModSettings_SkylightCoatingEnabled_Desc>
   <Stratum_ModSettings_SkylightCoatingLightPenalty>Потеря света из-за загрязнения: {0}</Stratum_ModSettings_SkylightCoatingLightPenalty>
@@ -1868,7 +1868,7 @@
   <ToggleableOverlays.Settings.HidePower>Электропитание</ToggleableOverlays.Settings.HidePower>
   <ToggleableOverlays.Settings.HidePower.Desc>Скрывать значки электропитания (нет питания или подключения)</ToggleableOverlays.Settings.HidePower.Desc>
   <ToggleableOverlays.Settings.HidePrisonerPawn>Заключённые</ToggleableOverlays.Settings.HidePrisonerPawn>
-  <ToggleableOverlays.Settings.HidePrisonerPawn.Desc>Скрывать имена заключённых</ToggleableOverlays.Settings.HidePrisonerPawn.Desc>
+  <ToggleableOverlays.Settings.HidePrisonerPawn.Desc>Скрывать имена пленников</ToggleableOverlays.Settings.HidePrisonerPawn.Desc>
   <ToggleableOverlays.Settings.HideSlavePawn>Рабы</ToggleableOverlays.Settings.HideSlavePawn>
   <ToggleableOverlays.Settings.HideSlavePawn.Desc>Скрывать имена рабов</ToggleableOverlays.Settings.HideSlavePawn.Desc>
   <ToggleableOverlays.Settings.HideStorage>Хранилища</ToggleableOverlays.Settings.HideStorage>
@@ -1964,7 +1964,7 @@
   <VEF.Factions.Contraband_Booze_RelationInfo>Отношения с фракцией «{FACTION_name}» теперь составляют {1} (изменение на {2}).</VEF.Factions.Contraband_Booze_RelationInfo>
   <VEF.Factions.Contraband_Booze_SellIllegalWarning>Законы фракции «{FACTION_name}» запрещают продавать {ILLEGALTHING_label} фракции «{ILLEGALFACTION_name}». Нарушение может повлиять на ваши отношения.</VEF.Factions.Contraband_Booze_SellIllegalWarning>
   <VEF.Factions.Contraband_Booze_SellWarning>Законы фракции «{FACTION_name}» запрещают продавать {ILLEGALTHING_label}. Нарушение может повлиять на ваши отношения.</VEF.Factions.Contraband_Booze_SellWarning>
-  <VEF.Factions.FactionDef_Description_Contraband>Особенности торговли</VEF.Factions.FactionDef_Description_Contraband>
+  <VEF.Factions.FactionDef_Description_Contraband>Подробности сделки</VEF.Factions.FactionDef_Description_Contraband>
   <VEF.Factions.FactionDef_Description_Negatives>Ухудшение отношений от торговли: {0}</VEF.Factions.FactionDef_Description_Negatives>
   <VEF.Factions.FactionDef_Description_Positives>Улучшение отношений от торговли: {0}</VEF.Factions.FactionDef_Description_Positives>
   <VEF.Hire>Нанять {0}</VEF.Hire>
@@ -1983,7 +1983,7 @@
   <VEF.RiskMult>Множитель риска</VEF.RiskMult>
   <VEF.Shields.ExplanationTitle>Укажите, какое оружие можно использовать со щитом.</VEF.Shields.ExplanationTitle>
   <VEF.Shields.ResetModSettingsToDefault>Сбросить настройки мода</VEF.Shields.ResetModSettingsToDefault>
-  <VEF.Shields.Search>Поиск: </VEF.Shields.Search>
+  <VEF.Shields.Search>Поиск:</VEF.Shields.Search>
   <VEF.Shields.ShowMeleeWeapons>Показать оружие ближнего боя</VEF.Shields.ShowMeleeWeapons>
   <VEF.Shields.ShowRangeWeapons>Показать дальнобойное оружие</VEF.Shields.ShowRangeWeapons>
   <VEF.Spent>Потрачено серебра:</VEF.Spent>
@@ -2066,7 +2066,7 @@
   <VFECore.StatsReport_Powered>Есть питание</VFECore.StatsReport_Powered>
   <VFECore.StatsReport_Unpowered>Нет питания</VFECore.StatsReport_Unpowered>
   <VFEM.CaravanMachineRanOutPower>У {MACHINE_nameDef} закончился заряд. Пришлось оставить машину.</VFEM.CaravanMachineRanOutPower>
-  <VFEM.DroneGainsName>Теперь этот дрон называется {0}.</VFEM.DroneGainsName>
+  <VFEM.DroneGainsName>Сейчас этот дрон называется {0}.</VFEM.DroneGainsName>
   <VFEMRideableMachineTip>На этом дроиде можно ездить верхом. Участники каравана выбирают самых быстрых доступных животных и дроидов, повышая скорость всего каравана.</VFEMRideableMachineTip>
   <VFEMechAttachTurret>Установить турель</VFEMechAttachTurret>
   <VFEMechAttachTurretDesc>Установить турель на мобильную платформу. Колонисту нужно будет доставить столько же ресурсов, сколько требуется для постройки обычной турели этого типа.</VFEMechAttachTurretDesc>
@@ -2161,7 +2161,7 @@
   <VF_CannotLaunchWhileMoving>Взлёт невозможен, пока {0} движется.</VF_CannotLaunchWhileMoving>
   <VF_CannotMoveToCell>{0} не может достичь этой области.</VF_CannotMoveToCell>
   <VF_CantAssignVehicle>Не хватает участников для {0}.</VF_CantAssignVehicle>
-  <VF_CantEnterVehicle_IdeoligionForbids>Идеолигия запрещает садиться в транспорт.</VF_CantEnterVehicle_IdeoligionForbids>
+  <VF_CantEnterVehicle_IdeoligionForbids>Идеология запрещает садиться в транспорт.</VF_CantEnterVehicle_IdeoligionForbids>
   <VF_CantLoadInVehicle>Невозможно загрузить {0_labelShort} в {1_labelShort}</VF_CantLoadInVehicle>
   <VF_CantMergeAerialVehicle>Воздушный транспорт нельзя объединять в группы.</VF_CantMergeAerialVehicle>
   <VF_CantRefuelWhileFlying>Нельзя заправить {0} в полёте.</VF_CantRefuelWhileFlying>
@@ -2427,7 +2427,7 @@
   <VF_OutOfFuel>Движение невозможно. Для {0} недостаточно топлива.</VF_OutOfFuel>
   <VF_OverrideDrawColor>Заменять окраску</VF_OverrideDrawColor>
   <VF_OverrideDrawColorTooltip>Если улучшение задаёт узор или цвет, оно заменяет прежнюю окраску транспорта.</VF_OverrideDrawColorTooltip>
-  <VF_PackingSpotNotFound>Для каравана с транспортом не найдено место привязи каравана. Рекомендуется установить его в разделе «Разное».</VF_PackingSpotNotFound>
+  <VF_PackingSpotNotFound>Не найдено место привязи каравана с транспортом. Рекомендуется установить его в разделе «Разное».</VF_PackingSpotNotFound>
   <VF_PaintableDesc>Окраску транспорта можно изменить в меню цветов.</VF_PaintableDesc>
   <VF_PassiveWaterWaves>Волны на стоянке</VF_PassiveWaterWaves>
   <VF_PassiveWaterWavesTooltip>Создавать волны вокруг неподвижной лодки.</VF_PassiveWaterWavesTooltip>
@@ -2438,7 +2438,7 @@
   <VF_PatternZoom>Масштаб</VF_PatternZoom>
   <VF_PatternZoomTooltip>Увеличить или уменьшить узор.</VF_PatternZoomTooltip>
   <VF_Patterns>Узоры</VF_Patterns>
-  <VF_PawnBoardedFormingCaravan>{0} на борту {1} и ждёт отправления.</VF_PawnBoardedFormingCaravan>
+  <VF_PawnBoardedFormingCaravan>{0} на борту {1}. Всё готово к отправлению.</VF_PawnBoardedFormingCaravan>
   <VF_PawnsLeftBehindConfirm>Недостаточно мест</VF_PawnsLeftBehindConfirm>
   <VF_PawnsLeftBehindConfirmDesc>Оставить</VF_PawnsLeftBehindConfirmDesc>
   <VF_PerDay>/ день</VF_PerDay>
@@ -2601,7 +2601,7 @@
   <VGE_EggLaidLabel>У {0} появилось яйцо!</VGE_EggLaidLabel>
   <VGE_EggPregnancy>Яйца {0} оплодотворены! Процесс продолжится до откладки оплодотворённого яйца.</VGE_EggPregnancy>
   <VGE_EggPregnancyLabel>Яйца {0} оплодотворены!</VGE_EggPregnancyLabel>
-  <VGE_ForGenderOnly>Ограничение по полу для этого гена — {0}.</VGE_ForGenderOnly>
+  <VGE_ForGenderOnly>Ген только для {0}.</VGE_ForGenderOnly>
   <VGE_Male_Egg>Самцы не откладывают яйца</VGE_Male_Egg>
   <VGE_PregnancyFactor>Ген беременности меняет скорость вынашивания: {0}</VGE_PregnancyFactor>
   <VGE_StatsReport_AnyLightSensitivity>светочувствительность</VGE_StatsReport_AnyLightSensitivity>
@@ -2626,7 +2626,7 @@
   <VGE_StatsReport_OutsideColonyMap>за пределами карты колонии</VGE_StatsReport_OutsideColonyMap>
   <VGE_StatsReport_Over40>выше 40 °C</VGE_StatsReport_Over40>
   <VGE_StatsReport_Water>на воде</VGE_StatsReport_Water>
-  <VME_MessageNeedsThePairedMeme>Для работы «{0}» также нужно выбрать одну из следующих черт: {1}</VME_MessageNeedsThePairedMeme>
+  <VME_MessageNeedsThePairedMeme>Для работы «{0}» также нужно выбрать одну из следующих идей: {1}</VME_MessageNeedsThePairedMeme>
   <VPE_AgeBeautyModifier>Бонус к красоте за возраст</VPE_AgeBeautyModifier>
   <VPE_AgeBeautyModifier_Desc>Каждый год красота этого растения увеличивается на указанное значение. Максимальный бонус — +{0}.</VPE_AgeBeautyModifier_Desc>
   <VPE_BeautyByAge>Красота за возраст: +{0}</VPE_BeautyByAge>
@@ -2718,12 +2718,12 @@
   <VVE_AccelerationSundayDriver>Ускорение — предписание «Неторопливая езда»</VVE_AccelerationSundayDriver>
   <VVE_CannotBeResearched>Для исследования «{0}» сначала найдите и восстановите разбитую машину этой модели.</VVE_CannotBeResearched>
   <VVE_CannotReloadFullAmmo>Нельзя перезарядить {0} боеприпасами «{1}» (боезапас полон)</VVE_CannotReloadFullAmmo>
-  <VVE_CannotReloadNotEnoughAmmo>Нельзя перезарядить {0} боеприпасами «{1}» (не хватает: {1})</VVE_CannotReloadNotEnoughAmmo>
+  <VVE_CannotReloadNotEnoughAmmo>Нельзя перезарядить {0} боеприпасами «{1}» (не хватает {1})</VVE_CannotReloadNotEnoughAmmo>
   <VVE_Close>Закрыть</VVE_Close>
   <VVE_CloseDescription>Приказать закрыть гаражные ворота.</VVE_CloseDescription>
   <VVE_CloseDescription_AutoDoor>Закрыть автоматические гаражные ворота.</VVE_CloseDescription_AutoDoor>
   <VVE_HandbrakeDealsDamage>Ручной тормоз повреждает шины</VVE_HandbrakeDealsDamage>
-  <VVE_HandbrakeWarning>{VEHICLE_nameDef}: не хватит места для плавного торможения. Придётся применить ручной тормоз, что повредит шины.</VVE_HandbrakeWarning>
+  <VVE_HandbrakeWarning>У {VEHICLE_nameDef} не хватит места для плавного торможения. Придётся применить ручной тормоз, что повредит шины.</VVE_HandbrakeWarning>
   <VVE_MaxSpeed_Increased>Максимальная скорость — предписание «Повышенная скорость»</VVE_MaxSpeed_Increased>
   <VVE_Open>Открыть</VVE_Open>
   <VVE_OpenDescription>Приказать открыть гаражные ворота.</VVE_OpenDescription>
@@ -2778,8 +2778,8 @@
   <VanillaFactionsExpanded.FactionMessageSuccess>Добавлена фракция «{FactionName}».</VanillaFactionsExpanded.FactionMessageSuccess>
   <VanillaFactionsExpanded.FactionMessageSuccessFull>Добавлена фракция «{FactionName}». Поселений: {Amount}.</VanillaFactionsExpanded.FactionMessageSuccessFull>
   <VanillaFactionsExpanded.FactionMinDistance>Минимальное расстояние до баз игрока (рекомендуется {0}): {1}</VanillaFactionsExpanded.FactionMinDistance>
-  <VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? Рекомендуемое число фракций типа «{FACTION}» — не менее {REQUIRED}. Сейчас их только {COUNT}. : Рекомендуется включить фракцию «{FACTION}».}</VanillaFactionsExpanded.FactionRecommended>
-  <VanillaFactionsExpanded.FactionRequired>Фракцию «{FACTION}» нельзя отключить{REQUIRED_multiple ? , поскольку требуемое число фракций этого типа — не менее {REQUIRED}. : .}</VanillaFactionsExpanded.FactionRequired>
+  <VanillaFactionsExpanded.FactionRecommended>{REQUIRED_multiple ? Рекомендуется включить хотя бы {REQUIRED} фракций типа «{FACTION}». Сейчас включено только {COUNT}. : Рекомендуется включить фракцию «{FACTION}».}</VanillaFactionsExpanded.FactionRecommended>
+  <VanillaFactionsExpanded.FactionRequired>Фракцию «{FACTION}» нельзя отключить{REQUIRED_multiple ? , поскольку требуется как минимум {REQUIRED} фракций этого типа. : .}</VanillaFactionsExpanded.FactionRequired>
   <VanillaFactionsExpanded.FactionSelectOption>Выберите действие:</VanillaFactionsExpanded.FactionSelectOption>
   <VanillaFactionsExpanded.FactionSettlementsToSpawn>Создать поселений (рекомендуется {0}): {1}</VanillaFactionsExpanded.FactionSettlementsToSpawn>
   <VanillaFactionsExpanded.FactionTitle>Новая фракция: {FactionName}</VanillaFactionsExpanded.FactionTitle>
@@ -2789,7 +2789,7 @@
   <VanillaFactionsExpanded.NonSpawningFactionInfo>Эта фракция не должна появляться в игре. Вероятно, её лучше пропустить.</VanillaFactionsExpanded.NonSpawningFactionInfo>
   <VanillaFactionsExpanded.NumberRange>От {0} до {1}</VanillaFactionsExpanded.NumberRange>
   <VanillaFactionsExpanded.Protects>Защищает</VanillaFactionsExpanded.Protects>
-  <VanillaFactionsExpanded.Protects_Desc>Какие части тела защищает щит.</VanillaFactionsExpanded.Protects_Desc>
+  <VanillaFactionsExpanded.Protects_Desc>Какие части тела защищает щит</VanillaFactionsExpanded.Protects_Desc>
   <VanillaFactionsExpanded.RequiredFactionInfo>Мод «{ModName}» помечает эту фракцию как обязательную.</VanillaFactionsExpanded.RequiredFactionInfo>
   <VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>Модификаторы отношений между фракциями</VanillaFactionsExpanded.ScenPart_ForcedFactionRelations>
   <VanillaFactionsExpanded.StartingGoodwill>Начальные</VanillaFactionsExpanded.StartingGoodwill>
@@ -2798,18 +2798,18 @@
   <VehicleFramework>Vehicle Framework</VehicleFramework>
   <WMBP_ModName>Улучшение вида карты мира</WMBP_ModName>
   <WVC_Label_RechargeAndShutdown>Зарядиться и отключиться</WVC_Label_RechargeAndShutdown>
-  <WVC_Label_enable_GoToShutdownRoomJob>Включить ангары для механоидов (бета)</WVC_Label_enable_GoToShutdownRoomJob>
-  <WVC_ToolTip_enable_GoToShutdownRoomJob>Зарядные станции механоидов задают помещению новый тип «Ангар для механоидов». Если зоны не заданы, механоиды будут спать там.
+  <WVC_Label_enable_GoToShutdownRoomJob>Включить ангары механоидов (бета)</WVC_Label_enable_GoToShutdownRoomJob>
+  <WVC_ToolTip_enable_GoToShutdownRoomJob>Зарядные станции механоидов задают помещению новый тип «Ангар механоидов». Если зоны не заданы, механоиды будут спать там.
 
 Рекомендуется для игры с гравилётами (дополнение Odyssey), поскольку при перелёте зоны сбрасываются.
 
-(Бета) Планируется особый маяк для тонкой настройки по аналогии с зонами.
+В бета-версии планируется особый маяк для тонкой настройки по аналогии с зонами.
 
 Требуется перезапуск игры!</WVC_ToolTip_enable_GoToShutdownRoomJob>
   <WVC_WM_Label_enableAutoRepairByDefault>Авторемонт по умолчанию</WVC_WM_Label_enableAutoRepairByDefault>
   <WVC_WM_ShutdownGroup>отключение</WVC_WM_ShutdownGroup>
   <WVC_WM_ToolTip_enableAutoRepairByDefault>Автоматически включать авторемонт у новых механоидов.</WVC_WM_ToolTip_enableAutoRepairByDefault>
-  <WVC_WorkModes_GroupIsChosen>Назначение группы {0} → {1}.</WVC_WorkModes_GroupIsChosen>
+  <WVC_WorkModes_GroupIsChosen>Группа {0} назначена для {1}.</WVC_WorkModes_GroupIsChosen>
   <WaterFillRate>Скорость наполнения: {0} л/ч</WaterFillRate>
   <WorkshopId>ID в Мастерской</WorkshopId>
   <WorkshopUploadStagingFailed>Не удалось подготовить {0} к публикации. Мод не опубликован:</WorkshopUploadStagingFailed>

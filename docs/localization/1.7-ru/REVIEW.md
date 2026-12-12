@@ -14,15 +14,16 @@ Review branch **codex/hsk-russian-localization-1.7** is based on HSK Alpha commi
 | Layered Atmosphere and Orbit and Rename Everything! | Reworded templates that receive pre-rendered labels. Native tests verified the resulting Russian phrases. |
 | Planning Extended and Need Bar Overflow | Corrected help and status templates with named or positional arguments. |
 | [Wooden Weapon Recycling](../../../Mods/HSK-WoodenWeaponRecycling) | Optional HSK add-on by mmortall, with Russian names, work text and descriptions for recycling recipes. Enable one copy. |
-| [Settlement Threats](settlement-threats-reviewed-strings.json) | Ten verified follow-up strings for review in the separate [Settlement Threats repository](https://github.com/mmortall/settlement-threats-hsk). The JSON records target paths and keys for the maintainers. |
+| [Settlement Threats](settlement-threats-reviewed-strings.json) | Three Inquisition strings for review in the separate [Settlement Threats repository](https://github.com/mmortall/settlement-threats-hsk). The JSON records target paths and keys for the maintainers. |
 
-The branch represents 578 of the 610 runtime-verified edits directly in HSK or its bundled optional add-ons. The other results cover ten Settlement Threats strings and 22 local Life Lessons strings. The tested Life Lessons build stays local. GhostData authored [Life Lessons v1.2.6](https://gitlab.com/Ghost.Data/life-lessons/-/releases/v1.2.6), and TheLoneTec authored [HSK Alternative Content](https://github.com/TheLoneTec/Life-Lessons-HSK-Alternative-Content). The local package records its provenance and credits. The original package license reserves distribution rights.
+The branch represents 175 of the 189 retained proofreading changes directly in HSK or its bundled optional add-ons. The other results cover three Settlement Threats strings and 11 local Life Lessons strings. The tested Life Lessons build stays local. GhostData authored [Life Lessons v1.2.6](https://gitlab.com/Ghost.Data/life-lessons/-/releases/v1.2.6), and TheLoneTec authored [HSK Alternative Content](https://github.com/TheLoneTec/Life-Lessons-HSK-Alternative-Content). The local package records its provenance and credits. The original package license reserves distribution rights.
 
 ## Review and validation
 
-- Fable 5.2 reviewed **10,711 rows in 231 files** in the project translation inventory. This includes 9,525 supplement rows, 578 Life Lessons rows, 57 direct HSK edits, 62 guarded compatibility rows, 212 restored Rimatomics overlap rows and 277 local add-on rows.
+- Fable 5.2 reviewed **10,711 rows in 231 files** in the project translation inventory. This includes 9,525 supplement rows, 578 Life Lessons rows, 57 direct HSK rows, 62 guarded compatibility rows, 212 restored Rimatomics overlap rows and 277 local add-on rows.
 - The final isolated run used **RimWorld 1.7.5028 rev893** in Russian and **183 enabled mods**. It loaded Life Lessons and used a diagnostic mod in place of Unified XML Export. The game's localization report returned zero general language errors, zero DefInjected errors and zero missing keyed translations.
-- The game verified 610 revised rows. There were 566 exact matches, 38 matches with line breaks normalized and six recipe descriptions with the expected product list appended by the game. The 404 argument-count warnings came from 388 official Russian templates and 16 guarded corrections. The audit retained 89 keyed values identical to English, including technical tokens, placeholders and official names.
+- We reverted 421 of the 610 proofreading edits. A separate comparison with Alpha restored 16 of 57 direct templates and kept 41 corrections. [Reasons and before/after text for each public correction](RATIONALE.ru.md).
+- The game checked 632 rows (610 plus 22 additional template revisions). 585 matched exactly, 41 after line break normalization and six with the recipe product list appended. There were 406 argument-count warnings, including two restored Rename Everything! lookup templates that rendered correctly with the sample noun but are unused by the current menu. The game also flagged 89 keyed values identical to English.
 - On a separate test colony, the game rendered the HSK research tree, Life Lessons skill tree, practical experience tooltip, lesson plans and the proficiency letter. The diagnostic invoked the mod's experience path. The mod issued the letter through its normal notification path.
 - The run verifies the installed profile and sampled UI paths. Dynamically assembled strings outside those paths and unrelated current Alpha revisions remain unverified.
 
@@ -39,35 +40,7 @@ dotnet build 'Mods/Local-HSK-Russian-Supplement/Compatibility/LocalHskRussian.cs
 
 ## Selected changes by key
 
-These are the identifiers for the before-and-after examples in the PDF. For file-level review, their links point to the files in this branch.
-
-| Package | Key | Review focus |
-| --- | --- | --- |
-| TD Find Lib | [`Query_CanDesignate.label`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryDef/LocalFullRussian.xml) | можно отдать приказ |
-| Vanilla Expanded Framework | [`VFE_Loot.gerund`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/WorkGiverDef/LocalFullRussian.xml) | разграбить |
-| Factional War | [`SrNeedOptimization`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/Keyed/LocalFullRussian.xml) | Сохранять персонажей за пределами базы |
-| SkyAI | [`SkyAI.Cells`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/Keyed/LocalFullRussian.xml) | кл. |
-| RimWorld | [`BossWithApparel`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/Keyed/LocalFullRussian.xml) | {BOSS} ({APPAREL}) |
-| Rename Everything! | [`RenameEverything.RenameGizmo_Description`](../../../Mods/Rename%20Everything%21/Languages/Russian/Keyed/Keys.xml) | Задать имя для объекта типа «{0}». |
-| Rename Everything! | [`RenameEverything.RecolourLabel_Description`](../../../Mods/Rename%20Everything%21/Languages/Russian/Keyed/Keys.xml) | Выбрать цвет имени объекта типа «{0}». |
-| Rename Everything! | [`RenameEverything.RemoveName_Description`](../../../Mods/Rename%20Everything%21/Languages/Russian/Keyed/Keys.xml) | Убрать имя объекта типа «{0}». |
-| Layered Atmosphere and Orbit | [`LayeredAtmosphereOrbit.WorldGrid.Gizmo.SelectPlanerLayer.Desc`](../../../Mods/Layered%20Atmosphere%20and%20Orbit/Languages/Russian/Keyed/WorldGrid.xml) | Сменить текущий слой «{0}».\n{1} |
-| Rimatomics | [`RadiationStrength.options.0.label`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/Rimatomics.DubsModOptions/LocalShortRussian.xml) | 10 % (минимум) |
-| Combat Extended | [`MakeAmmo_ChargedRocket_BB.label`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/RecipeDef/LocalFullRussian.xml) | изготовить противобункерную ракету (BB) x1 |
-| HSK | [`Feenix.lifeStages.0.label`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/PawnKindDef/LocalCuratedRussian.xml) | Птенец феникса |
-| HSK | [`OxidizedChemfuel.stuffProps.stuffAdjective`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/ThingDef/LocalCuratedRussian.xml) | окисленного химтоплива |
-| Vanilla Vehicles Expanded | [`VVE_Nauticals.symbolPacks.0.adjective`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/MemeDef/LocalCuratedRussian.xml) | морской |
-| Vanilla Vehicles Expanded | [`VVE_Nauticals.description`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/DefInjected/MemeDef/LocalFullRussian.xml) | Принимая безбрежность вод, мы обретаем глубокую связь с тайнами жизни. |
-| Core SK / Deep Storage | [`LWM.ContentsHeaderMaxSize`](../../../Mods/Core_SK/Languages/Russian/Keyed/LWM.DeepStorage.Keys.xml) | (Предельный показатель для предмета: {0} — {1} кг) |
-| Prepare Landing | [`PLMWT2T_MostLeastSelectingTiles`](../../../Mods/Local-HSK-Russian-Supplement/Languages/Russian/Keyed/LocalFullRussian.xml) | {1} — {0}. Показатель «{3}» — {2}. |
-
-| Combat Extended | [`CE_DetailedBulkTip`](../../../Mods/CombatExtended/Languages/Russian/Keyed/BulkAndWeight.xml) | Shows capacity and the three modifiers passed by the game. |
-| Dubs Bad Hygiene | [`ConnectedHeatingCapacity`](../../../Mods/Dubs-Bad-Hygiene/Languages/Russian/Keyed/DubsHygiene.xml) | Displays heating load, capacity and state. |
-| Need Bar Overflow | [`NBO.Need_Food.OverfPerc`](../../../Mods/Need%20Bar%20Overflow/Languages/Russian/Keyed/NeedBarOverflow_Keyed_NeedBarOverflow.xml) | Displays the configured fullness multiplier. |
-| Planning Extended | [`PlanningExtended.Designator.PlanDoors.Desc`](../../../Mods/Planning%20Extended/1.6/Languages/Russian/Keyed/Translations.xml) | Restores the shortcut for resizing a selected shape. |
-| Rimefeller | [`TotalOilStorage`](../../../Mods/Rimefeller_SK/Languages/Russian/Keyed/Rimefeller.xml) | Takes the second argument after the oil volume. |
-
-The Rename Everything! recolour and remove descriptions were rendered with diagnostic arguments. The tested implementation uses separate labels for those actions.
+[Russian rationale and file paths](RATIONALE.ru.md) cover each retained public correction. The original Vanilla Vehicles Expanded description and Prepare Landing template are unchanged after review. Deep Storage now renders “Нельзя хранить предметы, если масса превышает 12 кг” with the sample arguments.
 
 ## Inventory by active package
 

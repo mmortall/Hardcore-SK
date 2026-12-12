@@ -26,7 +26,7 @@
   <Query_Mineable.label>добываемый</Query_Mineable.label>
   <Query_Mod.label>Из мода</Query_Mod.label>
   <Query_Precept.label>в идеолигии есть заповедь</Query_Precept.label>
-  <Query_RecordTime.label>статистика (время)</Query_RecordTime.label>
+  <Query_RecordTime.label>рекорд (время)</Query_RecordTime.label>
   <Query_Role.label>роль в идеолигии</Query_Role.label>
   <Query_Royalty_Entropy.label>нейронный перегрев</Query_Royalty_Entropy.label>
   <Query_Royalty_Honor.label>честь</Query_Royalty_Honor.label>
@@ -35,7 +35,7 @@
   <Query_Royalty_Psyfocus.label>пси-концентрация</Query_Royalty_Psyfocus.label>
   <Query_Royalty_Title.label>есть дворянский титул</Query_Royalty_Title.label>
   <Query_Royalty_TitleRange.label>диапазон дворянских титулов</Query_Royalty_TitleRange.label>
-  <Query_Royalty_TitleRequirement.label>неудовлетворённое требование дворянского титула</Query_Royalty_TitleRequirement.label>
+  <Query_Royalty_TitleRequirement.label>неудовлетворенное королевское требование</Query_Royalty_TitleRequirement.label>
   <Query_Selectable.label>выбираемый</Query_Selectable.label>
   <Query_WeaponDisposition.label>предпочтения в оружии</Query_WeaponDisposition.label>
   <Query_Xenotype.label>ксенотип</Query_Xenotype.label>

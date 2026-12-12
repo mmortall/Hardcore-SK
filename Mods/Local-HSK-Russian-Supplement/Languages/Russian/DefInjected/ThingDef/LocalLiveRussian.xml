@@ -96,7 +96,7 @@
   <Gun_AN94A.tools.0.label>приклад</Gun_AN94A.tools.0.label>
   <Gun_AN94A.tools.1.label>ствол</Gun_AN94A.tools.1.label>
   <Gun_AN94A.tools.2.label>дуло</Gun_AN94A.tools.2.label>
-  <Gun_AN94A.verbs.0.label>АН-94</Gun_AN94A.verbs.0.label>
+  <Gun_AN94A.verbs.0.label>Ан-94</Gun_AN94A.verbs.0.label>
   <Gun_ATML.verbs.0.label>Орудие FGM-148 "Javelin"</Gun_ATML.verbs.0.label>
   <Gun_ATR.verbs.0.label>КСВ Barrett M205A2</Gun_ATR.verbs.0.label>
   <Gun_AUG.verbs.0.label>Винтовка Steyr AUG A3</Gun_AUG.verbs.0.label>
@@ -109,7 +109,7 @@
   <Gun_Autopistol.verbs.0.label>Пистолет Para-Ordnance P14-45</Gun_Autopistol.verbs.0.label>
   <Gun_Avenger.verbs.0.label>Орудие 30mm GAU-8 "Мститель"</Gun_Avenger.verbs.0.label>
   <Gun_AvengerA.verbs.0.label>Бластер A-10 Avenger</Gun_AvengerA.verbs.0.label>
-  <Gun_BeamRepeater.verbs.0.label>лучевой репитер</Gun_BeamRepeater.verbs.0.label>
+  <Gun_BeamRepeater.verbs.0.label>повторитель луча</Gun_BeamRepeater.verbs.0.label>
   <Gun_BeamRepeater_Unique.verbs.0.label>уникальный лучевой репитер</Gun_BeamRepeater_Unique.verbs.0.label>
   <Gun_BinocularsRadio.verbs.0.label>бинокль</Gun_BinocularsRadio.verbs.0.label>
   <Gun_BlackWidow.verbs.0.label>Бластер A-1BW Black Widow</Gun_BlackWidow.verbs.0.label>
@@ -133,16 +133,16 @@
   <Gun_DVL10M1Saboteur.tools.0.label>приклад</Gun_DVL10M1Saboteur.tools.0.label>
   <Gun_DVL10M1Saboteur.tools.1.label>ствол</Gun_DVL10M1Saboteur.tools.1.label>
   <Gun_DVL10M1Saboteur.tools.2.label>дуло</Gun_DVL10M1Saboteur.tools.2.label>
-  <Gun_DVL10M1Saboteur.verbs.0.label>Снайперская винтовка DVL-10 M1 «Диверсант»</Gun_DVL10M1Saboteur.verbs.0.label>
+  <Gun_DVL10M1Saboteur.verbs.0.label>DVL-10 M1 «Саботажник» Снайперская винтовка</Gun_DVL10M1Saboteur.verbs.0.label>
   <Gun_DoomsDayLauncher_HMC.tools.0.label>ствол</Gun_DoomsDayLauncher_HMC.tools.0.label>
-  <Gun_DoomsDayLauncher_HMC.verbs.0.label>Установка механоидов «Судный день» — «Бабаха»</Gun_DoomsDayLauncher_HMC.verbs.0.label>
+  <Gun_DoomsDayLauncher_HMC.verbs.0.label>Механизированная установка «Судный день» — «Бабаха»</Gun_DoomsDayLauncher_HMC.verbs.0.label>
   <Gun_DoomsdayRocket.verbs.0.label>ракетница судного дня</Gun_DoomsdayRocket.verbs.0.label>
   <Gun_Dvustvolka.tools.0.label>приклад</Gun_Dvustvolka.tools.0.label>
   <Gun_Dvustvolka.tools.1.label>ствол</Gun_Dvustvolka.tools.1.label>
   <Gun_Dvustvolka.tools.2.label>дуло</Gun_Dvustvolka.tools.2.label>
   <Gun_Dvustvolka.verbs.0.label>Двустволка</Gun_Dvustvolka.verbs.0.label>
   <Gun_EnergyGPMG_HMC.verbs.0.label>Энергетический пулемёт</Gun_EnergyGPMG_HMC.verbs.0.label>
-  <Gun_FAMAS.verbs.0.label>Винтовка FAMAS G2</Gun_FAMAS.verbs.0.label>
+  <Gun_FAMAS.verbs.0.label>Винтовка Famas G2</Gun_FAMAS.verbs.0.label>
   <Gun_FireExtinguisher.verbs.0.label>Огнетушитель</Gun_FireExtinguisher.verbs.0.label>
   <Gun_FlakTurret.verbs.0.label>Орудие 90-мм FLAK</Gun_FlakTurret.verbs.0.label>
   <Gun_GreaterDesertEagle.tools.0.label>рукоять</Gun_GreaterDesertEagle.tools.0.label>
@@ -164,7 +164,7 @@
   <Gun_HandCannon_HMC.verbs.0.label>ручная пушка</Gun_HandCannon_HMC.verbs.0.label>
   <Gun_Harrier.verbs.0.label>Бластер A-6 Cerberus Harrier</Gun_Harrier.verbs.0.label>
   <Gun_HeavyCombatRifle.verbs.0.label>Пулемёт MA39X ICWS</Gun_HeavyCombatRifle.verbs.0.label>
-  <Gun_HeavySMG.verbs.0.label>ПП Spectre M4</Gun_HeavySMG.verbs.0.label>
+  <Gun_HeavySMG.verbs.0.label>ПП Spectre М4</Gun_HeavySMG.verbs.0.label>
   <Gun_HeavySMG_Unique.verbs.0.label>уникальный тяжелый ПП</Gun_HeavySMG_Unique.verbs.0.label>
   <Gun_HeavyTurret.verbs.0.label>орудие тяжёлой турели</Gun_HeavyTurret.verbs.0.label>
   <Gun_HellcatRifle.verbs.0.label>винтовка «Адская фурия»</Gun_HellcatRifle.verbs.0.label>
@@ -179,7 +179,7 @@
   <Gun_Item62_HMC.tools.1.label>ствол</Gun_Item62_HMC.tools.1.label>
   <Gun_Item62_HMC.tools.2.label>дуло</Gun_Item62_HMC.tools.2.label>
   <Gun_Item62_HMC.verbs.0.label>Изделие 62</Gun_Item62_HMC.verbs.0.label>
-  <Gun_LAW.verbs.0.label>гранатомёт M72 LAW</Gun_LAW.verbs.0.label>
+  <Gun_LAW.verbs.0.label>ПТРК M72 LAW</Gun_LAW.verbs.0.label>
   <Gun_LMG.verbs.0.label>Пулемёт L-15</Gun_LMG.verbs.0.label>
   <Gun_LMG_Unique.verbs.0.label>уникальный ручной пулемет</Gun_LMG_Unique.verbs.0.label>
   <Gun_LWMMG_HMC.tools.0.label>ствол</Gun_LWMMG_HMC.tools.0.label>
@@ -188,7 +188,7 @@
   <Gun_M200_HMC.tools.0.label>приклад</Gun_M200_HMC.tools.0.label>
   <Gun_M200_HMC.tools.1.label>ствол</Gun_M200_HMC.tools.1.label>
   <Gun_M200_HMC.tools.2.label>дуло</Gun_M200_HMC.tools.2.label>
-  <Gun_M200_HMC.verbs.0.label>Снайперская винтовка M200 «Интервенция»</Gun_M200_HMC.verbs.0.label>
+  <Gun_M200_HMC.verbs.0.label>M200 «Интервенция» Снайперская винтовка</Gun_M200_HMC.verbs.0.label>
   <Gun_M240B.verbs.0.label>Орудие 7.62x51mm M240B MG</Gun_M240B.verbs.0.label>
   <Gun_M24SR.tools.0.label>приклад</Gun_M24SR.tools.0.label>
   <Gun_M24SR.tools.1.label>ствол</Gun_M24SR.tools.1.label>
@@ -218,7 +218,7 @@
   <Gun_MiniLauncher_HMC.verbs.0.label>мини-пусковая установка</Gun_MiniLauncher_HMC.verbs.0.label>
   <Gun_MiniShotgun.verbs.0.label>мини-дробовик</Gun_MiniShotgun.verbs.0.label>
   <Gun_MiniTurret.verbs.0.label>пушка мини-турели</Gun_MiniTurret.verbs.0.label>
-  <Gun_MiniTurretMech.verbs.0.label>мини-турель</Gun_MiniTurretMech.verbs.0.label>
+  <Gun_MiniTurretMech.verbs.0.label>снайперская мини-турель</Gun_MiniTurretMech.verbs.0.label>
   <Gun_Minigun.verbs.0.label>Микроган XM214</Gun_Minigun.verbs.0.label>
   <Gun_Minigun_Unique.verbs.0.label>уникальный миниган</Gun_Minigun_Unique.verbs.0.label>
   <Gun_MissileSystem.verbs.0.label>Орудие RGM-3 "Вихрь"</Gun_MissileSystem.verbs.0.label>
@@ -283,7 +283,7 @@
   <Gun_SVLK14C_HMC.tools.0.label>приклад</Gun_SVLK14C_HMC.tools.0.label>
   <Gun_SVLK14C_HMC.tools.1.label>ствол</Gun_SVLK14C_HMC.tools.1.label>
   <Gun_SVLK14C_HMC.tools.2.label>дуло</Gun_SVLK14C_HMC.tools.2.label>
-  <Gun_SVLK14C_HMC.verbs.0.label>Снайперская винтовка СВЛК-14С «Сумрак»</Gun_SVLK14C_HMC.verbs.0.label>
+  <Gun_SVLK14C_HMC.verbs.0.label>СВЛК-14С «Сумерки» Снайперская винтовка</Gun_SVLK14C_HMC.verbs.0.label>
   <Gun_Saiga12k.tools.0.label>приклад</Gun_Saiga12k.tools.0.label>
   <Gun_Saiga12k.tools.1.label>ствол</Gun_Saiga12k.tools.1.label>
   <Gun_Saiga12k.tools.2.label>дуло</Gun_Saiga12k.tools.2.label>
@@ -321,7 +321,7 @@
   <Gun_VTC9_HMC.tools.0.label>приклад</Gun_VTC9_HMC.tools.0.label>
   <Gun_VTC9_HMC.tools.1.label>ствол</Gun_VTC9_HMC.tools.1.label>
   <Gun_VTC9_HMC.tools.2.label>дуло</Gun_VTC9_HMC.tools.2.label>
-  <Gun_VTC9_HMC.verbs.0.label>карабин VTC-9m</Gun_VTC9_HMC.verbs.0.label>
+  <Gun_VTC9_HMC.verbs.0.label>VTC-9m карабин</Gun_VTC9_HMC.verbs.0.label>
   <Gun_VersatileCarbine_HMC.tools.0.label>приклад</Gun_VersatileCarbine_HMC.tools.0.label>
   <Gun_VersatileCarbine_HMC.tools.1.label>ствол</Gun_VersatileCarbine_HMC.tools.1.label>
   <Gun_VersatileCarbine_HMC.tools.2.label>дуло</Gun_VersatileCarbine_HMC.tools.2.label>
@@ -332,7 +332,7 @@
   <Gun_Vintorez.verbs.0.label>ВСС «Винторез»</Gun_Vintorez.verbs.0.label>
   <Gun_VulcanCannon.verbs.0.label>Орудие 20mm "Вулкан"</Gun_VulcanCannon.verbs.0.label>
   <Gun_XM25_HMC.tools.0.label>ствол</Gun_XM25_HMC.tools.0.label>
-  <Gun_XM25_HMC.verbs.0.label>XM-25 CDTE</Gun_XM25_HMC.verbs.0.label>
+  <Gun_XM25_HMC.verbs.0.label>ХМ-25 CDTE</Gun_XM25_HMC.verbs.0.label>
   <Gun_ZeonBlaster.tools.0.label>ствол</Gun_ZeonBlaster.tools.0.label>
   <Gun_lightmechblaster.verbs.0.label>Энерговинтовка Unc-P6</Gun_lightmechblaster.verbs.0.label>
   <Gun_mechheavylaser.verbs.0.label>Лазерный пульсар Unc-L9</Gun_mechheavylaser.verbs.0.label>
@@ -488,7 +488,7 @@
   <Moose.tools.3.label>правое копыто</Moose.tools.3.label>
   <Muskox.tools.2.label>левое копыто</Muskox.tools.2.label>
   <Muskox.tools.4.label>правое копыто</Muskox.tools.4.label>
-  <NerveSpiker.verbs.0.label>биотоксиновый шипомёт</NerveSpiker.verbs.0.label>
+  <NerveSpiker.verbs.0.label>Биотоксиновый шипомёт</NerveSpiker.verbs.0.label>
   <Noctol.tools.2.label>левый коготь</Noctol.tools.2.label>
   <Noctol.tools.2.labelNoLocation>коготь</Noctol.tools.2.labelNoLocation>
   <Noctol.tools.3.label>правый коготь</Noctol.tools.3.label>
@@ -498,7 +498,7 @@
   <OZ14G.tools.0.label>приклад</OZ14G.tools.0.label>
   <OZ14G.tools.1.label>ствол</OZ14G.tools.1.label>
   <OZ14G.tools.2.label>дуло</OZ14G.tools.2.label>
-  <OZ14G.verbs.0.label>ОЦ-14 Гроза-4</OZ14G.verbs.0.label>
+  <OZ14G.verbs.0.label>Оз-14 Гроза-4</OZ14G.verbs.0.label>
   <PandaBear.tools.0.label>левый коготь</PandaBear.tools.0.label>
   <PandaBear.tools.1.label>правый коготь</PandaBear.tools.1.label>
   <RF_Gun_93R.verbs.0.label>Пистолет Beretta 93R</RF_Gun_93R.verbs.0.label>
@@ -543,7 +543,7 @@
   <SHAK12ASH.tools.0.label>приклад</SHAK12ASH.tools.0.label>
   <SHAK12ASH.tools.1.label>ствол</SHAK12ASH.tools.1.label>
   <SHAK12ASH.tools.2.label>дуло</SHAK12ASH.tools.2.label>
-  <SHAK12ASH.verbs.0.label>АШ-12</SHAK12ASH.verbs.0.label>
+  <SHAK12ASH.verbs.0.label>Эш-12</SHAK12ASH.verbs.0.label>
   <SchoolDeskTribal.comps.1.inspectString>Бонус к скорости обучения</SchoolDeskTribal.comps.1.inspectString>
   <Sheep.tools.1.label>левое копыто</Sheep.tools.1.label>
   <Sheep.tools.3.label>правое копыто</Sheep.tools.3.label>
@@ -559,7 +559,7 @@
   <Spas12_HMC.tools.0.label>приклад</Spas12_HMC.tools.0.label>
   <Spas12_HMC.tools.1.label>ствол</Spas12_HMC.tools.1.label>
   <Spas12_HMC.tools.2.label>дуло</Spas12_HMC.tools.2.label>
-  <Spas12_HMC.verbs.0.label>Дробовик Sps-14</Spas12_HMC.verbs.0.label>
+  <Spas12_HMC.verbs.0.label>Сп-14 Дробовик</Spas12_HMC.verbs.0.label>
   <Thrumbo.tools.1.label>рог</Thrumbo.tools.1.label>
   <Tiger.tools.4.label>левый коготь</Tiger.tools.4.label>
   <Tiger.tools.5.label>правый коготь</Tiger.tools.5.label>
@@ -571,7 +571,7 @@
   <WasteRat.tools.5.label>правый коготь</WasteRat.tools.5.label>
   <WasteRat.tools.7.label>голова</WasteRat.tools.7.label>
   <Weapon_GrenadeEdritThor.tools.0.label>корпус</Weapon_GrenadeEdritThor.tools.0.label>
-  <WildBoar.tools.1.label>клык</WildBoar.tools.1.label>
+  <WildBoar.tools.1.label>бивень</WildBoar.tools.1.label>
   <Wolf_Great.tools.4.label>левый коготь</Wolf_Great.tools.4.label>
   <Wolf_Great.tools.5.label>правый коготь</Wolf_Great.tools.5.label>
   <Wolf_Great.tools.7.label>голова</Wolf_Great.tools.7.label>

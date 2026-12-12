@@ -76,7 +76,7 @@
   <SolarWeb-Stratum-RepairCustomRoof.gerund>ремонт крыши</SolarWeb-Stratum-RepairCustomRoof.gerund>
   <SolarWeb-Stratum-RepairCustomRoof.verb>отремонтировать крышу</SolarWeb-Stratum-RepairCustomRoof.verb>
   <SolarWeb-Stratum-SmoothRoof.gerund>сглаживание крыши</SolarWeb-Stratum-SmoothRoof.gerund>
-  <SolarWeb-Stratum-SmoothRoof.verb>сгладить крышу</SolarWeb-Stratum-SmoothRoof.verb>
+  <SolarWeb-Stratum-SmoothRoof.verb>выровнять крышу</SolarWeb-Stratum-SmoothRoof.verb>
   <VEF_AnimalResource.gerund>сбор продукции у</VEF_AnimalResource.gerund>
   <VEF_AnimalResource.label>собрать продукцию животного</VEF_AnimalResource.label>
   <VEF_AnimalResource.verb>собрать продукцию у</VEF_AnimalResource.verb>
@@ -104,9 +104,9 @@
   <VEF_RemoveWeeds.gerund>удаление сорняков</VEF_RemoveWeeds.gerund>
   <VEF_RemoveWeeds.label>удалять сорняки</VEF_RemoveWeeds.label>
   <VEF_RemoveWeeds.verb>удалять сорняки</VEF_RemoveWeeds.verb>
-  <VFE_Loot.gerund>разграбить</VFE_Loot.gerund>
-  <VFE_Loot.label>разграбить объекты</VFE_Loot.label>
-  <VFE_Loot.verb>разграбить</VFE_Loot.verb>
+  <VFE_Loot.gerund>сбор добычи</VFE_Loot.gerund>
+  <VFE_Loot.label>собрать добычу</VFE_Loot.label>
+  <VFE_Loot.verb>собрать добычу</VFE_Loot.verb>
   <VFE_StudyBuilding.gerund>изучение</VFE_StudyBuilding.gerund>
   <VFE_StudyBuilding.label>изучить постройку</VFE_StudyBuilding.label>
   <VFE_StudyBuilding.verb>изучить</VFE_StudyBuilding.verb>

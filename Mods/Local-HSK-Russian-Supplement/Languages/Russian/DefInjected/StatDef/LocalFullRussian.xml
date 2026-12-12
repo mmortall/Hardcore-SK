@@ -6,7 +6,7 @@
   <ArmorRating_Toxin.label>Защита от токсинов</ArmorRating_Toxin.label>
   <BipodStats.description>Характеристики со сложенными и разложенными сошками.</BipodStats.description>
   <BipodStats.label>Характеристики сошек</BipodStats.label>
-  <BurnDurationHours.description>Сколько часов нужно, чтобы сжечь одну единицу.</BurnDurationHours.description>
+  <BurnDurationHours.description>Сколько часов нужно, чтобы сжечь одну единицу?</BurnDurationHours.description>
   <BurnDurationHours.label>длительность горения одной единицы</BurnDurationHours.label>
   <CE_RangedWeapon_RecoilMultiplier.description>Отдача этого оружия умножается на это значение.</CE_RangedWeapon_RecoilMultiplier.description>
   <CE_RangedWeapon_RecoilMultiplier.label>множитель отдачи</CE_RangedWeapon_RecoilMultiplier.label>
@@ -24,16 +24,16 @@
   <MaxBurningTempCelsius.label>максимальная температура горения</MaxBurningTempCelsius.label>
   <MuzzleFlash.description>Яркость вспышки при выстреле.\n\nВ темноте вспышка ненадолго освещает позицию стреляющего персонажа, повышая точность ответного огня. Чем ярче вспышка, тем легче попасть в стрелка.\n\nПерсонажи помнят место вспышки в течение 5–10 секунд.</MuzzleFlash.description>
   <MuzzleFlash.label>вспышка выстрела</MuzzleFlash.label>
-  <OpticEvasion.description>Показывает, насколько сильно экипировка искажает видимость вблизи носителя.</OpticEvasion.description>
+  <OpticEvasion.description>Эта статистика показывает способность искажать близлежащее зрение.</OpticEvasion.description>
   <OpticEvasion.label>оптические искажения</OpticEvasion.label>
   <OutdoorWorkRateFactor.description>Скорость, с которой это здание работает снаружи.</OutdoorWorkRateFactor.description>
   <OutdoorWorkRateFactor.label>скорость работы под открытым небом</OutdoorWorkRateFactor.label>
-  <ReloadTime.description>Время, необходимое для перезарядки этого оружия.</ReloadTime.description>
+  <ReloadTime.description>Сколько времени нужно, чтобы это оружие перезарядилось?</ReloadTime.description>
   <ReloadTime.label>время перезарядки</ReloadTime.label>
   <SchoolLearningRateFactor.description>насколько сильно это здание влияет на скорость обучения.</SchoolLearningRateFactor.description>
   <SchoolLearningRateFactor.label>множитель скорости обучения</SchoolLearningRateFactor.label>
   <ShieldEmitterDecayRate.description>Скорость, с которой щит теряет энергию.</ShieldEmitterDecayRate.description>
-  <ShieldEmitterDecayRate.label>Скорость потери энергии щита</ShieldEmitterDecayRate.label>
+  <ShieldEmitterDecayRate.label>Скорость разрушения щита</ShieldEmitterDecayRate.label>
   <ShieldEmitterRadius.description>Область, которую накрывает щит при детонации щитового излучателя.</ShieldEmitterRadius.description>
   <ShieldEmitterRadius.formatString>{0} кл.</ShieldEmitterRadius.formatString>
   <ShieldEmitterRadius.label>радиус щитового излучателя</ShieldEmitterRadius.label>
@@ -45,7 +45,7 @@
   <StuffEffectMultiplierToughness.label>Прочность — множитель влияния материала</StuffEffectMultiplierToughness.label>
   <TailoringSpeed.description>Скорость пошива одежды.\n\nЭтот показатель влияет только на скорость работы. Качество одежды зависит от ремесленного навыка портного.</TailoringSpeed.description>
   <TailoringSpeed.label>скорость пошива</TailoringSpeed.label>
-  <ToughnessRating.description>Снижение урона, который получает оружие при парировании удара.\n\nПротив дробящих атак показатель умножается на 1,5 и считается защитой от дробящего урона. В остальных случаях он без изменений считается защитой от острых атак. Показатель сравнивается с бронепробиваемостью атаки. Урон умножается на отношение остаточной бронепробиваемости к исходной и дополнительно снижается на 50%. Например, при парировании дробящего удара силой 15 МПа оружие с прочностью 8 мм RHA получит 10% урона.\n\nНа этот показатель влияет навык персонажа.\n\nПодробнее о расчёте урона см. в описаниях защиты от острых и дробящих атак.</ToughnessRating.description>
+  <ToughnessRating.description>Снижение урона, который получает оружие при парировании удара.\n\nДля тупого урона показатель умножается на 1,5 и считается защитой от дробящего урона. В остальных случаях он без изменений считается защитой от острых атак. Показатель сравнивается с бронепробиваемостью атаки. Урон умножается на отношение остаточной бронепробиваемости к исходной и дополнительно снижается на 50%. Например, при парировании дробящего удара силой 15 МПа оружие с прочностью 8 мм RHA получит 10% урона.\n\nНа этот показатель влияет навык персонажа.\n\nПодробнее о расчёте урона см. в описаниях защиты от острых и дробящих атак.</ToughnessRating.description>
   <ToughnessRating.formatString>{0} мм RHA</ToughnessRating.formatString>
   <ToughnessRating.label>Прочность</ToughnessRating.label>
   <UBGLInfo.description>Сведения о подствольном, надствольном и другом навесном оружии</UBGLInfo.description>
@@ -118,6 +118,6 @@
   <VEF_RangedDodgeChance.label>шанс уклониться от дальней атаки</VEF_RangedDodgeChance.label>
   <VEF_VerbRangeFactor.description>Дальность оружия умножается на это значение.</VEF_VerbRangeFactor.description>
   <VEF_VerbRangeFactor.label>множитель дальности оружия</VEF_VerbRangeFactor.label>
-  <VRE_HealthFromGenesScale.description>Базовый множитель здоровья этого животного, обусловленный его генами и атрибутами.</VRE_HealthFromGenesScale.description>
+  <VRE_HealthFromGenesScale.description>Базовый множитель здоровья этого животного благодаря своим генам и атрибутам.</VRE_HealthFromGenesScale.description>
   <VRE_HealthFromGenesScale.label>множитель базового здоровья</VRE_HealthFromGenesScale.label>
 </LanguageData>

@@ -1,46 +1,46 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <ArmorPiercing.labelShort>AP</ArmorPiercing.labelShort>
-  <ArmorPiercing303HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing303HMC.description>
+  <ArmorPiercing303HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing303HMC.description>
   <ArmorPiercing303HMC.label>бронебойный (.303)</ArmorPiercing303HMC.label>
   <ArmorPiercing303HMC.labelShort>AP (.303)</ArmorPiercing303HMC.labelShort>
-  <ArmorPiercing408CTHMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing408CTHMC.description>
+  <ArmorPiercing408CTHMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing408CTHMC.description>
   <ArmorPiercing408CTHMC.label>бронебойный (.408 Chey Tac)</ArmorPiercing408CTHMC.label>
-  <ArmorPiercing408CTHMC.labelShort>AP (.408 Chey Tac)</ArmorPiercing408CTHMC.labelShort>
-  <ArmorPiercing45HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing45HMC.description>
+  <ArmorPiercing408CTHMC.labelShort>АР (408 Chey Tac)</ArmorPiercing408CTHMC.labelShort>
+  <ArmorPiercing45HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing45HMC.description>
   <ArmorPiercing45HMC.label>бронебойный (.45)</ArmorPiercing45HMC.label>
-  <ArmorPiercing45HMC.labelShort>AP (.45)</ArmorPiercing45HMC.labelShort>
-  <ArmorPiercing54539HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing54539HMC.description>
+  <ArmorPiercing45HMC.labelShort>АП (.45)</ArmorPiercing45HMC.labelShort>
+  <ArmorPiercing54539HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing54539HMC.description>
   <ArmorPiercing54539HMC.label>бронебойный (5.45x39 мм)</ArmorPiercing54539HMC.label>
-  <ArmorPiercing54539HMC.labelShort>AP (5.45x39 мм)</ArmorPiercing54539HMC.labelShort>
-  <ArmorPiercing55645HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing55645HMC.description>
+  <ArmorPiercing54539HMC.labelShort>AP (5.45x39mm)</ArmorPiercing54539HMC.labelShort>
+  <ArmorPiercing55645HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing55645HMC.description>
   <ArmorPiercing55645HMC.label>бронебойный (5.56x45 мм)</ArmorPiercing55645HMC.label>
   <ArmorPiercing55645HMC.labelShort>AP (5.56x45 мм)</ArmorPiercing55645HMC.labelShort>
-  <ArmorPiercing76225HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing76225HMC.description>
+  <ArmorPiercing76225HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76225HMC.description>
   <ArmorPiercing76225HMC.label>бронебойный (7.62x25)</ArmorPiercing76225HMC.label>
   <ArmorPiercing76225HMC.labelShort>AP (7.62x25)</ArmorPiercing76225HMC.labelShort>
-  <ArmorPiercing76239HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing76239HMC.description>
+  <ArmorPiercing76239HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76239HMC.description>
   <ArmorPiercing76239HMC.label>бронебойный (7.62x39 мм)</ArmorPiercing76239HMC.label>
-  <ArmorPiercing76239HMC.labelShort>AP (7.62x39 мм)</ArmorPiercing76239HMC.labelShort>
-  <ArmorPiercing76251HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing76251HMC.description>
+  <ArmorPiercing76239HMC.labelShort>AP (7.62x39mm)</ArmorPiercing76239HMC.labelShort>
+  <ArmorPiercing76251HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76251HMC.description>
   <ArmorPiercing76251HMC.label>бронебойный (7.62x51)</ArmorPiercing76251HMC.label>
   <ArmorPiercing76251HMC.labelShort>AP (7.62x51)</ArmorPiercing76251HMC.labelShort>
-  <ArmorPiercing76254HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing76254HMC.description>
+  <ArmorPiercing76254HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76254HMC.description>
   <ArmorPiercing76254HMC.label>бронебойный (7.62x54)</ArmorPiercing76254HMC.label>
   <ArmorPiercing76254HMC.labelShort>AP (7.62x54)</ArmorPiercing76254HMC.labelShort>
-  <ArmorPiercing919HMC.description>Имеет закалённый стальной сердечник для увеличения бронепробиваемости.</ArmorPiercing919HMC.description>
+  <ArmorPiercing919HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing919HMC.description>
   <ArmorPiercing919HMC.label>бронебойный (9x19)</ArmorPiercing919HMC.label>
   <ArmorPiercing919HMC.labelShort>AP (9x19)</ArmorPiercing919HMC.labelShort>
-  <BallExplosive_HMC.description>Металлическое пушечное ядро с большим количеством пороха.</BallExplosive_HMC.description>
+  <BallExplosive_HMC.description>Металлический пушечный шар с большим количеством пороха.</BallExplosive_HMC.description>
   <BallExplosive_HMC.label>разрывное ядро</BallExplosive_HMC.label>
-  <BallExplosive_HMC.labelShort>разрывное</BallExplosive_HMC.labelShort>
+  <BallExplosive_HMC.labelShort>взрывчатый</BallExplosive_HMC.labelShort>
   <BallGrape_HMC.description>Маленькие металлические шарики с порохом.</BallGrape_HMC.description>
   <BallGrape_HMC.label>пушечная картечь</BallGrape_HMC.label>
   <BallGrape_HMC.labelShort>картечь</BallGrape_HMC.labelShort>
-  <BallIncendiary_HMC.description>Металлическое пушечное ядро с горючей жидкостью.</BallIncendiary_HMC.description>
+  <BallIncendiary_HMC.description>Металлический пушечный шарик с горючей жидкостью.</BallIncendiary_HMC.description>
   <BallIncendiary_HMC.label>зажигательное ядро</BallIncendiary_HMC.label>
-  <BallIncendiary_HMC.labelShort>зажигательное</BallIncendiary_HMC.labelShort>
-  <BallSolid_HMC.description>Простое металлическое пушечное ядро с порохом.</BallSolid_HMC.description>
+  <BallIncendiary_HMC.labelShort>зажигательный</BallIncendiary_HMC.labelShort>
+  <BallSolid_HMC.description>Простой металлический пушечный шарик с порохом.</BallSolid_HMC.description>
   <BallSolid_HMC.label>сплошное ядро</BallSolid_HMC.label>
   <BallSolid_HMC.labelShort>сплошное</BallSolid_HMC.labelShort>
   <Bioferrite.description>Кристаллический биоферрит воздействует на органику на клеточном уровне, нарушая регенерацию и ослабляя ткани.</Bioferrite.description>
@@ -63,8 +63,8 @@
   <ChargedRocketBB.label>противобункерный</ChargedRocketBB.label>
   <ChargedRocketBB.labelShort>BB</ChargedRocketBB.labelShort>
   <ChargedRocketHEC.description>Взрывная боеголовка с дополнительной зарядно-ионной полезной нагрузкой.</ChargedRocketHEC.description>
-  <ChargedRocketHEC.label>ионный фугасный</ChargedRocketHEC.label>
-  <ChargedRocketHEC.labelShort>HE-C</ChargedRocketHEC.labelShort>
+  <ChargedRocketHEC.label>фугасный заряженный</ChargedRocketHEC.label>
+  <ChargedRocketHEC.labelShort>ХЕ-С</ChargedRocketHEC.labelShort>
   <ChargedRocketICP.description>Зажигательный заряд покрывает большую площадь горящим прометеем. При попадании магниевая боеголовка взрывается, разбрасывая во все стороны расплавленный шлак и горящую жидкость.</ChargedRocketICP.description>
   <ChargedRocketICP.label>зажигательный прометей</ChargedRocketICP.label>
   <ChargedRocketICP.labelShort>ICP</ChargedRocketICP.labelShort>
@@ -72,12 +72,12 @@
   <CompositeRigidAP.label>бронебойный подкалиберный</CompositeRigidAP.label>
   <CompositeRigidAP.labelShort>APCR</CompositeRigidAP.labelShort>
   <Deadlife.description>При взрыве образует облако пыли, оживляющей трупы поблизости.</Deadlife.description>
-  <Deadlife.label>Мёртвая жизнь</Deadlife.label>
-  <Demolition.description>Специальный снаряд с зарядом низкобризантного взрывчатого вещества. Используется для разрушения сооружений и укреплений.</Demolition.description>
+  <Deadlife.label>Мертвая жизнь</Deadlife.label>
+  <Demolition.description>Специальный снаряд, основанный на низком взрывном элементе, используется для разрушения сооружений и укреплений.</Demolition.description>
   <Demolition.label>снос</Demolition.label>
   <DisruptorFlare.description>Капсула биоферрита в ружейном патроне создаёт локальные пси-помехи. Они оглушают психочувствительных существ и делают видимыми невидимок.</DisruptorFlare.description>
   <DisruptorFlare.label>Сигнальная ракета подавления</DisruptorFlare.label>
-  <DragonsBreath.description>Начинён множеством крошечных осколков прометия, которые разлетаются широким веером и поджигают всё на своём пути!</DragonsBreath.description>
+  <DragonsBreath.description>Наполненный множеством крошечных осколков прометея, которые распространяются по широкому узору, поджигая все на своем Пути!</DragonsBreath.description>
   <DragonsBreath.label>дыхание дракона</DragonsBreath.label>
   <DragonsBreath.labelShort>дыхание дракона</DragonsBreath.labelShort>
   <EMP408CTHMC.description>Создает электромагнитный взрыв при ударе, временно нарушая работу электронных систем и механоидов.</EMP408CTHMC.description>
@@ -115,7 +115,7 @@
   <FullMetalJacket50BMGHMC.labelShort>FMJ (.50 BMG)</FullMetalJacket50BMGHMC.labelShort>
   <FullMetalJacket54539HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket54539HMC.description>
   <FullMetalJacket54539HMC.label>оболочечный (5.45x39 мм)</FullMetalJacket54539HMC.label>
-  <FullMetalJacket54539HMC.labelShort>FMJ (5.45x39 мм)</FullMetalJacket54539HMC.labelShort>
+  <FullMetalJacket54539HMC.labelShort>FMJ (5.45x39mm)</FullMetalJacket54539HMC.labelShort>
   <FullMetalJacket55645HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket55645HMC.description>
   <FullMetalJacket55645HMC.label>оболочечный (5.56x45 мм)</FullMetalJacket55645HMC.label>
   <FullMetalJacket55645HMC.labelShort>FMJ (5.56x45 мм)</FullMetalJacket55645HMC.labelShort>
@@ -124,7 +124,7 @@
   <FullMetalJacket76225HMC.labelShort>FMJ (7.62x25)</FullMetalJacket76225HMC.labelShort>
   <FullMetalJacket76239HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket76239HMC.description>
   <FullMetalJacket76239HMC.label>оболочечный (7.62x39 мм)</FullMetalJacket76239HMC.label>
-  <FullMetalJacket76239HMC.labelShort>FMJ (7.62x39 мм)</FullMetalJacket76239HMC.labelShort>
+  <FullMetalJacket76239HMC.labelShort>FMJ (7.62x39mm)</FullMetalJacket76239HMC.labelShort>
   <FullMetalJacket76251HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket76251HMC.description>
   <FullMetalJacket76251HMC.label>оболочечный (7.62x51)</FullMetalJacket76251HMC.label>
   <FullMetalJacket76251HMC.labelShort>FMJ (7.62x51)</FullMetalJacket76251HMC.labelShort>
@@ -141,13 +141,13 @@
   <GrenadeHETF.label>Фугасный с воздушным подрывом</GrenadeHETF.label>
   <GrenadeHETF.labelShort>Воздушный подрыв</GrenadeHETF.labelShort>
   <HollowPoint.labelShort>HP</HollowPoint.labelShort>
-  <HollowPoint303HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint303HMC.description>
+  <HollowPoint303HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей за счет проникновения брони.</HollowPoint303HMC.description>
   <HollowPoint303HMC.label>экспансивный (.303)</HollowPoint303HMC.label>
   <HollowPoint303HMC.labelShort>HP (.303)</HollowPoint303HMC.labelShort>
-  <HollowPoint408CTHMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint408CTHMC.description>
+  <HollowPoint408CTHMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей за счет проникновения брони.</HollowPoint408CTHMC.description>
   <HollowPoint408CTHMC.label>экспансивный (.408 Chey Tac)</HollowPoint408CTHMC.label>
   <HollowPoint408CTHMC.labelShort>HP (.408 Chey Tac)</HollowPoint408CTHMC.labelShort>
-  <HollowPoint45HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint45HMC.description>
+  <HollowPoint45HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей за счет проникновения брони.</HollowPoint45HMC.description>
   <HollowPoint45HMC.label>экспансивный (.45)</HollowPoint45HMC.label>
   <HollowPoint45HMC.labelShort>HP (.45)</HollowPoint45HMC.labelShort>
   <HollowPoint54539HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint54539HMC.description>
@@ -244,14 +244,14 @@
   <Sabot127HMC.labelShort>Sabot (12.7x108 мм)</Sabot127HMC.labelShort>
   <Sabot50BMGHMC.description>Подкалиберный снаряд с отделяемым поддоном. Повышенная начальная скорость значительно увеличивает бронепробиваемость.</Sabot50BMGHMC.description>
   <Sabot50BMGHMC.label>бронебойный подкалиберный (.50 BMG)</Sabot50BMGHMC.label>
-  <Sabot50BMGHMC.labelShort>Sabot (.50 BMG)</Sabot50BMGHMC.labelShort>
+  <Sabot50BMGHMC.labelShort>Сабот (.50 BMG)</Sabot50BMGHMC.labelShort>
   <Shrapnel.description>Цельный снаряд, до отказа набитый шрапнелью и порохом.</Shrapnel.description>
-  <Shrapnel.label>шрапнель</Shrapnel.label>
-  <Shrapnel.labelShort>шрапнель</Shrapnel.labelShort>
+  <Shrapnel.label>осколки</Shrapnel.label>
+  <Shrapnel.labelShort>осколки</Shrapnel.labelShort>
   <SilverBullet.description>Тело этого снаряда — серебро, которое, как полагают некоторые, придает ему сверхъестественные свойства.</SilverBullet.description>
   <SilverBullet.label>серебро</SilverBullet.label>
   <SilverBullet.labelShort>Серебро</SilverBullet.labelShort>
-  <Standard.description>Гиростабилизированный снаряд с закалённым наконечником для пробития брони и небольшим разрывным зарядом.</Standard.description>
+  <Standard.description>Гиростабилизированный снаряд, снабженный затвердевшим наконечником для проникновения брони и нагруженный небольшим взрывным зарядом.</Standard.description>
   <Standard.label>Стандартный</Standard.label>
   <Standard.labelShort>Стандартный</Standard.labelShort>
   <StoneSlingBall_HMC.description>Простой каменный снаряд для пращи.</StoneSlingBall_HMC.description>

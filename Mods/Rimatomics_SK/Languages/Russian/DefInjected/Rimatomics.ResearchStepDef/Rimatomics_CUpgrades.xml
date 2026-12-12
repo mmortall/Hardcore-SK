@@ -5,7 +5,7 @@
   <ControlRodActuators1.description>Проведите эксперименты с исследовательским реактором и спланируйте испытания, которые могут быть выполнены на работающей активной зоне реактора.</ControlRodActuators1.description>
 
   <ControlRodActuators2.label>Выполните 2 аварийные остановки реактора</ControlRodActuators2.label>
-  <ControlRodActuators2.description>Испытайте систему управляющих стержней, выполнив аварийную остановку реактора, пока он полностью заправлен топливом и работает на 100% мощности.</ControlRodActuators2.description>
+  <ControlRodActuators2.description>Испытайте систему управления стержнем, выполнив остановку реактора, пока он полностью заправлен топливом и установлен на 100% нейтронный поток.</ControlRodActuators2.description>
 
   <ControlRodActuators3.label>Исследовать ядерные реакторы</ControlRodActuators3.label>
   <ControlRodActuators3.description>Проанализируйте собранные данные и доработайте конструкции для новых приводов управляющих стержней.</ControlRodActuators3.description>
@@ -37,7 +37,7 @@
   <MEPS1.label>Исследовать MEPS</MEPS1.label>
   <MEPS1.description>Квалифицированный исследователь должен спланировать серию испытаний, которые могут быть выполнены на энергетическом оружии для сбора данных для анализа</MEPS1.description>
 
-  <MEPS2.label>Сбор данных об оружии</MEPS2.label>
+  <MEPS2.label>Сбор данных об оружии.</MEPS2.label>
   <MEPS2.description>Стреляйте из любого энергетического оружия на полную мощность для сбора данных.</MEPS2.description>
 
   <MEPS3.label>Исследовать MEPS</MEPS3.label>
@@ -46,7 +46,7 @@
   <ALC1.label>Исследовать ALC</ALC1.label>
   <ALC1.description>Квалифицированный исследователь должен спланировать серию испытаний, которые могут быть выполнены на энергетическом оружии для сбора данных для анализа</ALC1.description>
 
-  <ALC2.label>Сбор данных об оружии</ALC2.label>
+  <ALC2.label>Сбор данных об оружии.</ALC2.label>
   <ALC2.description>Стреляйте из любого энергетического оружия на полную мощность для сбора данных.</ALC2.description>
 
   <ALC3.label>Исследовать ALC</ALC3.label>
@@ -55,7 +55,7 @@
   <ERS1.label>Исследовать ERS</ERS1.label>
   <ERS1.description>Квалифицированный исследователь должен спланировать серию испытаний, которые могут быть выполнены на энергетическом оружии для сбора данных для анализа</ERS1.description>
 
-  <ERS2.label>Сбор данных об оружии</ERS2.label>
+  <ERS2.label>Сбор данных об оружии.</ERS2.label>
   <ERS2.description>Стреляйте из любого энергетического оружия на полную мощность для сбора данных.</ERS2.description>
 
   <ERS3.label>Исследовать ERS</ERS3.label>
@@ -64,7 +64,7 @@
   <SCAD1.label>Исследовать SCAD</SCAD1.label>
   <SCAD1.description>Квалифицированный исследователь должен спланировать серию испытаний, которые могут быть выполнены на энергетическом оружии для сбора данных для анализа</SCAD1.description>
 
-  <SCAD2.label>Сбор данных об оружии</SCAD2.label>
+  <SCAD2.label>Сбор данных об оружии.</SCAD2.label>
   <SCAD2.description>Стреляйте из любого энергетического оружия на полную мощность для сбора данных.</SCAD2.description>
 
   <SCAD3.label>Исследовать SCAD</SCAD3.label>
@@ -81,7 +81,7 @@
   <Railgun_TargetingChip1.label>Исследовать чипы наведения</Railgun_TargetingChip1.label>
   <Railgun_TargetingChip1.description>Квалифицированный исследователь должен спланировать серию тестов, которые могут быть выполнены на рельсотроне для сбора данных и анализа</Railgun_TargetingChip1.description>
 
-  <Railgun_TargetingChip2.label>Сбор данных об оружии</Railgun_TargetingChip2.label>
+  <Railgun_TargetingChip2.label>Сбор данных об оружии.</Railgun_TargetingChip2.label>
   <Railgun_TargetingChip2.description>Используйте рельсотрон по любым целям для сбора данных</Railgun_TargetingChip2.description>
 
   <Railgun_TargetingChip3.label>Исследовать чипы наведения</Railgun_TargetingChip3.label>
@@ -92,7 +92,7 @@
   <LenseModule1.label>Исследовать модули линзы</LenseModule1.label>
   <LenseModule1.description>Квалифицированный исследователь должен спланировать серию тестов, которые могут быть выполнены на обелиске для сбора данных и анализа</LenseModule1.description>
 
-  <LenseModule2.label>Сбор данных об оружии</LenseModule2.label>
+  <LenseModule2.label>Сбор данных об оружии.</LenseModule2.label>
   <LenseModule2.description>Используйте обелиск на любых целях для сбора данных, количество полученных данных зависит от процента урона, используемого для каждого выстрела</LenseModule2.description>
 
   <LenseModule3.label>Исследовать модули линзы</LenseModule3.label>
@@ -103,7 +103,7 @@
   <BeamSplitter1.label>Исследовать делитель луча</BeamSplitter1.label>
   <BeamSplitter1.description>Квалифицированный исследователь должен спланировать серию тестов, которые могут быть выполнены на обелиске для сбора данных и анализа</BeamSplitter1.description>
 
-  <BeamSplitter2.label>Сбор данных об оружии</BeamSplitter2.label>
+  <BeamSplitter2.label>Сбор данных об оружии.</BeamSplitter2.label>
   <BeamSplitter2.description>Используйте обелиск на любых целях для сбора данных, количество полученных данных зависит от процента урона, используемого для каждой вспышки.</BeamSplitter2.description>
 
   <BeamSplitter3.label>Исследовать делитель луча</BeamSplitter3.label>

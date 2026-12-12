@@ -164,7 +164,7 @@
   {
     "Key": "LoadIntoCaravanCount",
     "Previous": "Взять {lookup: {1_label}; Case; 3} ({{0}} шт) в дорогу",
-    "Russian": "Взять {lookup: {1_labelShort}; Case; 3} ({{0}} шт.) в дорогу",
+    "Russian": "Взять {lookup: {1_labelShort}; Case; 3} ({{0}} шт) в дорогу",
     "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
   },
   {

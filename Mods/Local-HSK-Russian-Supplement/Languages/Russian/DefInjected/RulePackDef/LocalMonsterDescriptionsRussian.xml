@@ -15,7 +15,7 @@
     <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;По имеющимся свидетельствам, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;При внимательном наблюдении видно, что [AttributeAdjective] [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Судя по всему, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
-    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Очевидцы запомнили следующее — [AttributeAdjective] [MonsterName] предстаёт как [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Очевидцы запомнили следующее — [AttributeAdjective] [MonsterName] предстает как [AttributeState]</li>
     <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Наблюдатели сходятся во мнении, что [AttributeAdjective] [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Как отмечено в отчётах, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;При ближайшем рассмотрении [AttributeAdjective] [MonsterName] — [AttributeState]</li>
@@ -27,7 +27,7 @@
     <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;По имеющимся свидетельствам, [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;При внимательном наблюдении видно, что [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Судя по всему, [MonsterName] — [AttributeState]</li>
-    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Очевидцы запомнили следующее — [MonsterName] предстаёт как [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Очевидцы запомнили следующее — [MonsterName] предстает как [AttributeState]</li>
     <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Наблюдатели сходятся во мнении, что [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Как отмечено в отчётах, [MonsterName] — [AttributeState]</li>
     <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;При ближайшем рассмотрении [MonsterName] — [AttributeState]</li>

@@ -4,9 +4,9 @@
     <li>creation(tag=meme_Skyseekers)        -&gt;По воле божества [deity0_name] все [deity0_possessive] последователи обратили взор к бескрайнему небу.</li>
     <li>episode(uses=1,tag=meme_Skyseekers)  -&gt;Божество [deity0_name] обратилось к верующим: «Лишь покорив небо, вы достигнете истинного просветления».</li>
     <li>intro(tag=meme_Skyseekers)           -&gt;[place_summary] В краю «[place_name]» никогда не утихали распри. Враги постоянно осаждали общину «[memberNamePlural]», и это глубоко печалило божество [deity0_name].</li>
-    <li>conflict(tag=meme_Skyseekers)        -&gt;Божество [deity0_name] видело, как грозный враг — [foeLeader] — раз за разом нападал. И тогда [deity0_pronoun] передаёт [deity0_possessive] последователям крылатые корабли, чтобы те могли подняться над врагами.</li>
-    <li>founderJoin(tag=meme_Skyseekers)     -&gt;Божество [deity0_name] предупредило лучшего из наших авиаторов, [founderName], о вражеском замысле. Его автор — [foeLeader]. Когда [foeLeader_pronoun] начинает наступление, [foeLeader_objective] уже ждала целая эскадрилья истребителей.</li>
-    <li>victory(tag=meme_Skyseekers)         -&gt;Во имя [deity0_name] был нанесён внезапный удар с неба. Его цель — [foeLeader].</li>
+    <li>conflict(tag=meme_Skyseekers)        -&gt;Божество [deity0_name] видело, как грозный предводитель [foeLeader] раз за разом нападал. И тогда [deity0_pronoun] передаёт [deity0_possessive] последователям крылатые корабли, чтобы те могли подняться над врагами.</li>
+    <li>founderJoin(tag=meme_Skyseekers)     -&gt;Божество [deity0_name] раскрыло замысел вождя [foeLeader] лучшему из наших авиаторов, чьё имя — [founderName]. Когда [foeLeader_pronoun] начинает наступление, [foeLeader_objective] уже ждала целая эскадрилья истребителей.</li>
+    <li>victory(tag=meme_Skyseekers)         -&gt;Вождя по имени [foeLeader] разбомбили с неба во имя [deity0_name].</li>
     <li>setup(tag=meme_Skyseekers)           -&gt;Имя лучшего лётчика среди [founder_possessive] товарищей — [founderName]. Десятилетиями [founder_pronoun] поднимается в небо на самых разных машинах, гражданских и военных. Полёты стали делом всей [founder_possessive] жизни.</li>
     <li>story(uses=1,tag=meme_Skyseekers)    -&gt;Лётчику по имени [founderName] лучше всех было известно, что настоящая свобода ждёт в бескрайнем небе, высоко над земными заботами.</li>
     <li>lessonIntro(tag=meme_Skyseekers)         -&gt;Древние лётчики Земли были правы. Они учили нас, что</li>
@@ -31,9 +31,9 @@
     <li>creation(tag=meme_Nauticals)        -&gt;По воле божества [deity0_name] все [deity0_possessive] последователи обратили взор к бескрайнему морю.</li>
     <li>episode(uses=1,tag=meme_Nauticals)  -&gt;Божество [deity0_name] обратилось к верующим: «Лишь покорив моря, вы достигнете истинного просветления».</li>
     <li>intro(tag=meme_Nauticals)           -&gt;[place_summary] В краю «[place_name]» никогда не утихали распри. Враги постоянно осаждали общину «[memberNamePlural]», и это глубоко печалило божество [deity0_name].</li>
-    <li>conflict(tag=meme_Nauticals)        -&gt;Божество [deity0_name] видело, как грозный враг — [foeLeader] — раз за разом нападал. И тогда [deity0_pronoun] дарует [deity0_possessive] последователям паруса, чтобы те могли уйти от врагов по морю и устроить засаду.</li>
-    <li>founderJoin(tag=meme_Nauticals)     -&gt;Божество [deity0_name] предупредило лучшего из наших мореходов, [founderName], о вражеском замысле. Его автор — [foeLeader]. Когда [foeLeader_pronoun] пошёл в наступление, [foeLeader_objective] уже ждал огромный флот.</li>
-    <li>victory(tag=meme_Nauticals)         -&gt;Во имя [deity0_name] был нанесён внезапный удар с моря. Его цель — [foeLeader].</li>
+    <li>conflict(tag=meme_Nauticals)        -&gt;Божество [deity0_name] видело, как грозный предводитель [foeLeader] раз за разом нападал. И тогда [deity0_pronoun] дарует [deity0_possessive] последователям паруса, чтобы те могли уйти от врагов по морю и устроить засаду.</li>
+    <li>founderJoin(tag=meme_Nauticals)     -&gt;Божество [deity0_name] раскрыло замысел вождя [foeLeader] лучшему из наших мореходов, чьё имя — [founderName]. Когда [foeLeader_pronoun] пошёл в наступление, [foeLeader_objective] уже ждал огромный флот.</li>
+    <li>victory(tag=meme_Nauticals)         -&gt;Вождя по имени [foeLeader] внезапно атаковали с моря во имя [deity0_name].</li>
     <li>setup(tag=meme_Nauticals)           -&gt;Имя лучшего морехода среди [founder_possessive] товарищей — [founderName]. Десятилетиями [founder_pronoun] ходит на самых разных судах, гражданских и военных. Море стало делом всей [founder_possessive] жизни.</li>
     <li>story(uses=1,tag=meme_Nauticals)    -&gt;Мореходу по имени [founderName] лучше всех было известно, что настоящая свобода ждёт в море. Моря переменчивы, но справедливы.</li>
     <li>lessonIntro(tag=meme_Nauticals)         -&gt;Древние мореходы Земли были правы. Они учили нас, что</li>
@@ -55,7 +55,7 @@
     <li>memeConcept-&gt;мореплавание</li>
   </VVE_Nauticals.generalRules.rulesStrings>
   <VVE_Travelers.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Traveler)        -&gt;Божество [deity0_name] начертало свои заповеди на одиннадцати пласталевых табличках. Пятая гласила: «Я не откажусь познавать мир».</li>
+    <li>creation(tag=meme_Traveler)        -&gt;Божество [deity0_name] начертало [deity0_possessive] заповеди на одиннадцати пласталевых табличках. Пятая гласила: «Я не откажусь познавать мир».</li>
     <li>episode(uses=1,tag=meme_Traveler)  -&gt;Следуя заветам божества [deity0_name], мы с радостью отправились далеко от родных поселений, чтобы увидеть всё, что может предложить нам мир.</li>
     <li>intro(tag=meme_Traveler)           -&gt;Община «[memberNamePlural]» жила в тревоге. Божество [deity0_name] велело изучать окрестные земли, но всем уже наскучило скитаться и жить подножным кормом.</li>
     <li>conflict(tag=meme_Traveler)        -&gt;Один старейшина захотел нарушить заветы божества [deity0_name] и закрыть поселения для дальнейших исследований.</li>
@@ -83,12 +83,12 @@
   </VVE_Travelers.generalRules.rulesStrings>
   <VVE_Roadragers.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Roadragers)        -&gt;Божество [deity0_name] почитало лишь рёв моторов. [deity0_pronoun] велит всем верным выехать на дорогу.</li>
-    <li>episode(uses=1,tag=meme_Roadragers)  -&gt;Обращаясь к своим верным, божество [deity0_name] сказало: «Я проведу вас через врата Вальхаллы. Вы будете мчаться вечно, сверкая хромом!»</li>
-    <li>intro(tag=meme_Roadragers)           -&gt;[place_summary] В краю «[place_name]» блестело свежее масло, стёкшее с наших священных машин. Так являлась слава божества [deity0_name].</li>
-    <li>conflict(tag=meme_Roadragers)        -&gt;Разъярённый враг — [foeLeader] — хотел, чтобы наши машины оказались в [foeLeader_possessive] руках. В атаку пошли [foeLeader_possessive] многочисленные [foeSoldiers].</li>
+    <li>episode(uses=1,tag=meme_Roadragers)  -&gt;Обращаясь к [deity0_possessive] верным, божество [deity0_name] сказало: «Я проведу вас через врата Вальхаллы. Вы будете мчаться вечно, сверкая хромом!»</li>
+    <li>intro(tag=meme_Roadragers)           -&gt;[place_summary] В краю «[place_name]» блестело свежее масло, стекшее с наших священных машин. Так являлась слава божества [deity0_name].</li>
+    <li>conflict(tag=meme_Roadragers)        -&gt;Бешеный предводитель [foeLeader] хотел прибрать наши машины к [foeLeader_possessive] рукам. В атаку пошли [foeLeader_possessive] многочисленные [foeSoldiers].</li>
     <li>founderJoin(tag=meme_Roadragers)     -&gt;Божество [deity0_name] передало дар «[relic0_name]» нашему основателю по имени [founderName]. [founder_pronoun] освящает и усиливает этим даром двигатель V8 лично собранной машины и отбивает натиск.</li>
     <li>victory(tag=meme_Roadragers)         -&gt;Бойня вышла великолепная. Рука вождя [founderName] сразила несметное число врагов. В честь победы вся наша колонна выехала на дорогу.</li>
-    <li>setup(tag=meme_Roadragers)           -&gt;Вождю [founderName] было ясно, что единственная истинная мера силы — рёв двигателя.</li>
+    <li>setup(tag=meme_Roadragers)           -&gt;Вождю [founderName] было ясно, что одна лишь мера силы — рёв двигателя.</li>
     <li>story(uses=1,tag=meme_Roadragers)    -&gt;Вождь [founderName] повторял один и тот же урок: «Я проведу вас через врата Вальхаллы. Вы будете мчаться вечно, сверкая хромом!»</li>
     <li>lessonIntro(tag=meme_Roadragers)         -&gt;Только рёв моторов дарует истинное наслаждение. Помните, что</li>
     <li>lesson(tag=meme_Roadragers)              -&gt;я ваш спаситель. Моей рукой вы восстанете из пепла этого мира</li>

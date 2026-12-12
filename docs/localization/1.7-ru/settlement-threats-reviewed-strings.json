@@ -1,30 +1,5 @@
 [
   {
-    "path": "Languages/Russian/Keyed/RaidMotives.xml",
-    "key": "HSK_RaidMotive_GeothermalVent",
-    "russian": "Под вашей базой проходит геотермальный разлом. {0} давно искали такой источник энергии и не собираются договариваться, ведь договор — это скучно и требует подписи."
-  },
-  {
-    "path": "Languages/Russian/Keyed/RaidMotives.xml",
-    "key": "HSK_RaidMotive_RichAndWeak",
-    "russian": "Колония {1} богата, но почти не защищена. Для {0} такое сочетание — приглашение, а для вас — повод пересмотреть смету на охрану."
-  },
-  {
-    "path": "Languages/Russian/Keyed/RaidMotives.xml",
-    "key": "HSK_RaidMotive_CivilWar",
-    "russian": "{0} проиграли междоусобицу и ищут место, где можно спрятаться и собраться с силами. Ваша колония подходит, хотя вы за это не голосовали."
-  },
-  {
-    "path": "Languages/Russian/Keyed/RaidMotives.xml",
-    "key": "HSK_RaidMotive_Fame",
-    "russian": "О {1} слагают рассказы по всему сектору. {0} хотят добавить к ним свою главу, желательно со своим именем на обложке и вашими припасами в приложении."
-  },
-  {
-    "path": "Languages/Russian/Keyed/RaidMotives.xml",
-    "key": "HSK_RaidMotive_TreasureMap",
-    "russian": "{0} купили карту сокровищ, и крестик стоит прямо на вашей земле. Копать они будут, как бы вы ни мешали, потому что карта дороже ваших доводов."
-  },
-  {
     "path": "Languages/Russian/Keyed/SettlementThreats.xml",
     "key": "ST_CrusadeMinFactions",
     "russian": "Для инквизиции нужно не менее {0} враждебных фракций, которые не воюют друг с другом."
@@ -38,15 +13,5 @@
     "path": "Languages/Russian/Keyed/SettlementThreats.xml",
     "key": "ST_CrusadeFactors",
     "russian": "Очки атаки инквизиции × {0}. Время марша: путь каравана × {1}"
-  },
-  {
-    "path": "Languages/Russian/Keyed/SettlementThreats.xml",
-    "key": "ST_VictimTaken",
-    "russian": "Фракция «{0}» увела с собой: {1}."
-  },
-  {
-    "path": "Languages/Russian/Keyed/SettlementThreats.xml",
-    "key": "ST_ContrabandPoliceBody",
-    "russian": "Фракция {0} выследила украденный груз ({1}) до вашей колонии и требует его выдать.\n\nВыдадите — уйдут с миром и благодарностью, а фракция {3} потеряет след груза. Оставите себе — отношения с {0} упадут на {2}; если это сделает их врагами, они придут забрать груз силой. К тому же, если груз останется у вас, за ним придёт и фракция {3}.\n\nОтвета ждут полдня; молчание считается отказом."
   }
 ]

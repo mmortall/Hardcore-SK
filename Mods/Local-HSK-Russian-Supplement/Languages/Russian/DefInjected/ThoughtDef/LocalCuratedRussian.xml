@@ -53,7 +53,7 @@
   <Crashed.stages.2.label>начальный спад действия психо</Crashed.stages.2.label>
   <SolarWeb-Stratum-SkylightMood.stages.1.label>немного света через крышу</SolarWeb-Stratum-SkylightMood.stages.1.label>
   <SolarWeb-Stratum-SkylightMood.stages.3.label>стеклянный купол</SolarWeb-Stratum-SkylightMood.stages.3.label>
-  <SolarWeb-Stratum-SkylightMood.stages.4.label>на виду под окном в крыше</SolarWeb-Stratum-SkylightMood.stages.4.label>
+  <SolarWeb-Stratum-SkylightMood.stages.4.label>на виду под световым окном</SolarWeb-Stratum-SkylightMood.stages.4.label>
   <SolarWeb-Stratum-SkylightMood.stages.5.label>не выносит световых окон</SolarWeb-Stratum-SkylightMood.stages.5.label>
   <SolarWeb-Stratum-SkylightMood.stages.6.label>в ужасе под стеклянным куполом</SolarWeb-Stratum-SkylightMood.stages.6.label>
   <SolarWeb-Stratum-PA_Calming_Thought.stages.0.label>успокаивающая передача</SolarWeb-Stratum-PA_Calming_Thought.stages.0.label>
@@ -68,12 +68,12 @@
   <VVE_Driving_Required.stages.1.label>тяга к вождению (больше 5 дней)</VVE_Driving_Required.stages.1.label>
   <VVE_Driving_Required.stages.2.label>тяга к вождению (больше 10 дней)</VVE_Driving_Required.stages.2.label>
   <VVE_Driving_Required.stages.3.label>тяга к вождению (больше 20 дней)</VVE_Driving_Required.stages.3.label>
-  <VVE_Flying_Horrible.stages.0.label>полёт на воздушном судне</VVE_Flying_Horrible.stages.0.label>
-  <VVE_Flying_Approved.stages.0.label>полёт на воздушном судне</VVE_Flying_Approved.stages.0.label>
-  <VVE_Flying_Required.stages.0.label>аэрофилия (более 1 дня)</VVE_Flying_Required.stages.0.label>
-  <VVE_Flying_Required.stages.1.label>аэрофилия (более 5 дней)</VVE_Flying_Required.stages.1.label>
-  <VVE_Flying_Required.stages.2.label>аэрофилия (более 10 дней)</VVE_Flying_Required.stages.2.label>
-  <VVE_Flying_Required.stages.3.label>аэрофилия (более 20 дней)</VVE_Flying_Required.stages.3.label>
+  <VVE_Flying_Horrible.stages.0.label>полетел на воздушном судне</VVE_Flying_Horrible.stages.0.label>
+  <VVE_Flying_Approved.stages.0.label>полетел на воздушном судне</VVE_Flying_Approved.stages.0.label>
+  <VVE_Flying_Required.stages.0.label>Аэрофилия (более 1 дня)</VVE_Flying_Required.stages.0.label>
+  <VVE_Flying_Required.stages.1.label>Аэрофилия (более 5 дней)</VVE_Flying_Required.stages.1.label>
+  <VVE_Flying_Required.stages.2.label>Аэрофилия (более 10 дней)</VVE_Flying_Required.stages.2.label>
+  <VVE_Flying_Required.stages.3.label>Аэрофилия (более 20 дней)</VVE_Flying_Required.stages.3.label>
   <VVE_Sailing_Horrible.stages.0.label>плавание на морском судне</VVE_Sailing_Horrible.stages.0.label>
   <VVE_Sailing_Approved.stages.0.label>плавание на морском судне</VVE_Sailing_Approved.stages.0.label>
   <VVE_Sailing_Required.stages.0.label>зов сирен (больше суток)</VVE_Sailing_Required.stages.0.label>

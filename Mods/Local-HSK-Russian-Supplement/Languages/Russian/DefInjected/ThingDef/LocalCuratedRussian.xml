@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <HMC_Sling.tools.0.label>ремень пращи</HMC_Sling.tools.0.label>
+  <HMC_Sling.tools.0.label>конечность</HMC_Sling.tools.0.label>
   <Feenix.verbs.0.label>Феникс</Feenix.verbs.0.label>
   <Bow_Archotech.verbs.0.label>Архотехнический каркас A-1 «Боу»</Bow_Archotech.verbs.0.label>
   <Apparel_ArmorMarineGrenadier.verbs.0.label>выпустить гранату 30 × 29 мм</Apparel_ArmorMarineGrenadier.verbs.0.label>
@@ -13,7 +13,7 @@
   <SolarWeb-Stratum-FireSprinkler.comps.0.fuelGizmoLabel>Химтопливо</SolarWeb-Stratum-FireSprinkler.comps.0.fuelGizmoLabel>
   <NewHydroponicsBasin.comps.5.fuelGizmoLabel>Вода</NewHydroponicsBasin.comps.5.fuelGizmoLabel>
   <ClutterAlloyHydroponicsBasinVS.comps.4.fuelGizmoLabel>Вода</ClutterAlloyHydroponicsBasinVS.comps.4.fuelGizmoLabel>
-  <FertilizerPump.comps.4.fuelGizmoLabel>Компост</FertilizerPump.comps.4.fuelGizmoLabel>
+  <FertilizerPump.comps.4.fuelGizmoLabel>компост</FertilizerPump.comps.4.fuelGizmoLabel>
   <FertilizerPump.comps.6.fuelGizmoLabel>Вода</FertilizerPump.comps.6.fuelGizmoLabel>
   <WoodFiredGenerator.comps.8.fuelLabel>Вода</WoodFiredGenerator.comps.8.fuelLabel>
   <ChemfuelTank.comps.2.fuelLabel>Топливо</ChemfuelTank.comps.2.fuelLabel>
@@ -33,7 +33,7 @@
   <FireSprinkler.comps.2.useLabel>Включить пожарный разбрызгиватель</FireSprinkler.comps.2.useLabel>
   <Chemfuel.stuffProps.stuffAdjective>топливо</Chemfuel.stuffProps.stuffAdjective>
   <Tallow.stuffProps.stuffAdjective>топливо</Tallow.stuffProps.stuffAdjective>
-  <OxidizedChemfuel.stuffProps.stuffAdjective>окисленного химтоплива</OxidizedChemfuel.stuffProps.stuffAdjective>
+  <OxidizedChemfuel.stuffProps.stuffAdjective>топливо</OxidizedChemfuel.stuffProps.stuffAdjective>
   <Boomalope.comps.4.growthLabel>запас горючего</Boomalope.comps.4.growthLabel>
   <Boomrat.comps.4.growthLabel>запас горючего</Boomrat.comps.4.growthLabel>
   <Muffalo.race.meatLabel>отборное мясо</Muffalo.race.meatLabel>
@@ -53,7 +53,7 @@
   <Bullet_45ACP_AP.projectile.genericLabelOverride>пистолет</Bullet_45ACP_AP.projectile.genericLabelOverride>
   <Bullet_45ACP_HP.projectile.genericLabelOverride>пистолет</Bullet_45ACP_HP.projectile.genericLabelOverride>
   <Bullet_120mmMortarShell_HE_HFuzed.modExtensions.0.genericLabel>миномётный снаряд (воздушный подрыв)</Bullet_120mmMortarShell_HE_HFuzed.modExtensions.0.genericLabel>
-  <Bullet_155mmHowitzerShell_Anti.modExtensions.0.genericLabel>миномётный снаряд (антиматерия)</Bullet_155mmHowitzerShell_Anti.modExtensions.0.genericLabel>
+  <Bullet_155mmHowitzerShell_Anti.modExtensions.0.genericLabel>миномётный снаряд (противотанковый)</Bullet_155mmHowitzerShell_Anti.modExtensions.0.genericLabel>
   <Shell_HighExplosive_HFuzed.modExtensions.0.genericLabel>миномётный снаряд (воздушный подрыв)</Shell_HighExplosive_HFuzed.modExtensions.0.genericLabel>
   <Bullet_81mmMortarShell_Deadlife.modExtensions.0.genericLabel>миномётный снаряд (мёртвопыль)</Bullet_81mmMortarShell_Deadlife.modExtensions.0.genericLabel>
   <Berserk_herb.ingestible.ingestReportStringEat>Употребляет {0}.</Berserk_herb.ingestible.ingestReportStringEat>

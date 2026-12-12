@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <Acid_Burn.labelNounPretty>{0} {lookup: {1}; Case; 1}</Acid_Burn.labelNounPretty>
-  <AntidoteBasic.label>примитивное противоядие</AntidoteBasic.label>
+  <Acid_Burn.labelNounPretty>{0} в {1}</Acid_Burn.labelNounPretty>
+  <AntidoteBasic.label>примитивный антидот</AntidoteBasic.label>
   <AntidoteSafe.label>противоядие</AntidoteSafe.label>
   <Ate_HMC_Chebupek.description>Чебупек, содержащий мясо, кукурузу и пеку.</Ate_HMC_Chebupek.description>
   <Ate_HMC_Yummy.description>удовольствие от вкусной еды</Ate_HMC_Yummy.description>
@@ -18,7 +18,7 @@
   <BurnSecondary.description>Ожог.</BurnSecondary.description>
   <BurnSecondary.label>ожог</BurnSecondary.label>
   <BurnSecondary.labelNoun>ожог</BurnSecondary.labelNoun>
-  <BurnSecondary.labelNounPretty>{0} {lookup: {1}; Case; 1}</BurnSecondary.labelNounPretty>
+  <BurnSecondary.labelNounPretty>{0} в {1}</BurnSecondary.labelNounPretty>
   <ChjAndroidDroidCorruptMemory.stages.extreme.label>крайний</ChjAndroidDroidCorruptMemory.stages.extreme.label>
   <ChjAndroidDroidCorruptMemory.stages.major.label>серьёзный</ChjAndroidDroidCorruptMemory.stages.major.label>
   <ChjAndroidDroidCorruptMemory.stages.severe.label>сильный</ChjAndroidDroidCorruptMemory.stages.severe.label>
@@ -34,7 +34,7 @@
   <DimonSever000_Hypotimia.label>Гипотимия</DimonSever000_Hypotimia.label>
   <Ear.description>Пересаженное биологическое ухо.</Ear.description>
   <Ear.label>ухо</Ear.label>
-  <ElectricShock.labelNounPretty>{0} {lookup: {1}; Case; 1}</ElectricShock.labelNounPretty>
+  <ElectricShock.labelNounPretty>{0} в {1}</ElectricShock.labelNounPretty>
   <Flashbanged.description>Яркая вспышка временно ухудшила зрение и слух.</Flashbanged.description>
   <Flashbanged.label>ослепление вспышкой</Flashbanged.label>
   <Flashbanged.stages.blinded.label>ослепленный</Flashbanged.stages.blinded.label>
@@ -42,7 +42,7 @@
   <Flashbanged.stages.irritated.label>раздраженный</Flashbanged.stages.irritated.label>
   <Foot.description>Пересаженная стопа. Без стоп невозможно даже ходить.</Foot.description>
   <Foot.label>стопа</Foot.label>
-  <GTHand.description>Установленный кибернетический протез кисти. Искусственные мышцы из нановолокон обеспечивают работу кисти.</GTHand.description>
+  <GTHand.description>Мощный имплантат в брюшной полости заменяет человеческий желудок. Улучшает пищеварение и повышает эффективность обмена веществ.</GTHand.description>
   <GTHand.label>кибернетическая бионическая кисть</GTHand.label>
   <GunshotHP_HMC.labelNoun>огнестрельное ранение</GunshotHP_HMC.labelNoun>
   <GunshotHP_HMC.labelNounPretty>{0} в {1}</GunshotHP_HMC.labelNounPretty>
@@ -51,10 +51,10 @@
   <MedicalDrink.description>Концентрированный экстракт лечебного корня с добавлением хмеля. Ужасен на вкус, но укрепляет иммунитет.</MedicalDrink.description>
   <MentalExhaustion.description>Истощение из-за воздействия хаотичных пси-волн. Может вызвать потерю сознания, но в целом безвредно.</MentalExhaustion.description>
   <MentalExhaustion.label>Умственное истощение</MentalExhaustion.label>
-  <MentalExhaustion.stages.extreme.label>крайнее</MentalExhaustion.stages.extreme.label>
-  <MentalExhaustion.stages.medium.label>среднее</MentalExhaustion.stages.medium.label>
-  <MentalExhaustion.stages.minor.label>незначительное</MentalExhaustion.stages.minor.label>
-  <MentalExhaustion.stages.severe.label>сильное</MentalExhaustion.stages.severe.label>
+  <MentalExhaustion.stages.extreme.label>крайний</MentalExhaustion.stages.extreme.label>
+  <MentalExhaustion.stages.medium.label>средний</MentalExhaustion.stages.medium.label>
+  <MentalExhaustion.stages.minor.label>незначительный</MentalExhaustion.stages.minor.label>
+  <MentalExhaustion.stages.severe.label>сильный</MentalExhaustion.stages.severe.label>
   <Neuralizer.description>Ошеломлен мощным, но нелетальным энергетическим импульсом, нарушающим работу нервной системы.</Neuralizer.description>
   <Neuralizer.label>нейрализатор</Neuralizer.label>
   <Neuralizer_weak.description>Удар нелетальным энергетическим импульсом, нарушающим работу нервной системы.</Neuralizer_weak.description>
@@ -78,14 +78,14 @@
   <PsychoHigh.label>под действием психо</PsychoHigh.label>
   <PsychoHigh.labelNoun>эйфория от психо</PsychoHigh.labelNoun>
   <SK_AlcoholHigh_BadQuality.labelNoun>опьянение</SK_AlcoholHigh_BadQuality.labelNoun>
-  <SK_AlcoholHigh_GoodQuality.labelNoun>опьянение</SK_AlcoholHigh_GoodQuality.labelNoun>
+  <SK_AlcoholHigh_GoodQuality.labelNoun>пьянство</SK_AlcoholHigh_GoodQuality.labelNoun>
   <SK_GhoulClaw.description>Коготь, специально разработанный для упырей. С ним они могут быстрее потрошить своих жертв.</SK_GhoulClaw.description>
   <SK_GhoulClaw.label>коготь упыря</SK_GhoulClaw.label>
   <Soporific.labelNoun>накопление снотворного</Soporific.labelNoun>
-  <SynchronisityTolerance.stages.large.label>высокая</SynchronisityTolerance.stages.large.label>
-  <SynchronisityTolerance.stages.massive.label>очень высокая</SynchronisityTolerance.stages.massive.label>
-  <SynchronisityTolerance.stages.small.label>низкая</SynchronisityTolerance.stages.small.label>
-  <TaserStab.description>Колотая рана.</TaserStab.description>
+  <SynchronisityTolerance.stages.large.label>большой</SynchronisityTolerance.stages.large.label>
+  <SynchronisityTolerance.stages.massive.label>массивный</SynchronisityTolerance.stages.massive.label>
+  <SynchronisityTolerance.stages.small.label>маленький</SynchronisityTolerance.stages.small.label>
+  <TaserStab.description>Ножевое ранение.</TaserStab.description>
   <TaserStab.label>прокол</TaserStab.label>
   <TaserStab.labelNoun>колотая рана от электрода электрошокера</TaserStab.labelNoun>
   <TaserStab.labelNounPretty>{0} в {1}</TaserStab.labelNounPretty>
@@ -94,8 +94,8 @@
   <VEF_AcidBurn.description>Кислотный ожог.</VEF_AcidBurn.description>
   <VEF_AcidBurn.label>кислотный ожог</VEF_AcidBurn.label>
   <VEF_AcidBurn.labelNoun>кислотный ожог</VEF_AcidBurn.labelNoun>
-  <VEF_AcidBurn.labelNounPretty>{0} ({1})</VEF_AcidBurn.labelNounPretty>
-  <VEF_ControlledInvisibility.description>Существо скрыто завесой контролируемой невидимости.</VEF_ControlledInvisibility.description>
+  <VEF_AcidBurn.labelNounPretty>{0} в {1}</VEF_AcidBurn.labelNounPretty>
+  <VEF_ControlledInvisibility.description>Существо скрыто завесой управляемой невидимости.</VEF_ControlledInvisibility.description>
   <VEF_ControlledInvisibility.label>невидимость</VEF_ControlledInvisibility.label>
   <VEF_Kamikaze.description>Бум.</VEF_Kamikaze.description>
   <VEF_Kamikaze.label>внезапная детонация</VEF_Kamikaze.label>
@@ -104,7 +104,7 @@
   <VEF_PermanentBurn.description>Постоянный ожоговый шрам, который нельзя лечить.</VEF_PermanentBurn.description>
   <VEF_PermanentBurn.label>постоянный ожог</VEF_PermanentBurn.label>
   <VEF_PermanentBurn.labelNoun>постоянный ожог</VEF_PermanentBurn.labelNoun>
-  <VEF_PermanentBurn.labelNounPretty>{0} ({1})</VEF_PermanentBurn.labelNounPretty>
+  <VEF_PermanentBurn.labelNounPretty>{0} в {1}</VEF_PermanentBurn.labelNounPretty>
   <VEF_StillbornAnimal.description>Это животное умерло из-за неспецифических осложнений во время беременности.</VEF_StillbornAnimal.description>
   <VEF_StillbornAnimal.label>мертворожденное животное</VEF_StillbornAnimal.label>
   <VEF_ToxicBuildup.description>Токсины в крови. Они могут попасть в организм из окружающей среды, при укусах ядовитых животных или при ранении отравленным оружием.

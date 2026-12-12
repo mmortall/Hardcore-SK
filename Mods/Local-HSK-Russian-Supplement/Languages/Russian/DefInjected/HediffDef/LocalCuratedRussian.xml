@@ -13,7 +13,7 @@
   <VenomousScratch.comps.3.permanentLabel>шрам от укуса</VenomousScratch.comps.3.permanentLabel>
   <VenomousArrow.comps.3.permanentLabel>шрам от пореза</VenomousArrow.comps.3.permanentLabel>
   <BurnSecondary.comps.3.permanentLabel>шрам от ожога</BurnSecondary.comps.3.permanentLabel>
-  <Blast.comps.3.permanentLabel>старая взрывная травма</Blast.comps.3.permanentLabel>
+  <Blast.comps.3.permanentLabel>Старая взрывная травма</Blast.comps.3.permanentLabel>
   <Acid_Burn.comps.3.permanentLabel>шрам от кислотного ожога</Acid_Burn.comps.3.permanentLabel>
   <GunshotHP_HMC.comps.3.permanentLabel>старое огнестрельное ранение</GunshotHP_HMC.comps.3.permanentLabel>
   <VEF_PermanentBurn.injuryProps.destroyedLabel>Сгорело</VEF_PermanentBurn.injuryProps.destroyedLabel>
@@ -35,20 +35,20 @@
   <VEF_AcidBuildup.stages.2.label>тяжёлая стадия, получает ожоги</VEF_AcidBuildup.stages.2.label>
   <VEF_AcidBuildup.stages.3.label>серьёзная стадия, получает ожоги</VEF_AcidBuildup.stages.3.label>
   <VEF_LightSustenance.stages.0.label>достаточное освещение</VEF_LightSustenance.stages.0.label>
-  <VEF_LightSustenance.stages.1.label>низкий уровень освещённости</VEF_LightSustenance.stages.1.label>
-  <VEF_LightSustenance.stages.2.label>очень низкий уровень освещённости</VEF_LightSustenance.stages.2.label>
-  <VEF_LightSustenance.stages.3.label>отсутствие солнечного света</VEF_LightSustenance.stages.3.label>
+  <VEF_LightSustenance.stages.1.label>Низкий уровень освещенности</VEF_LightSustenance.stages.1.label>
+  <VEF_LightSustenance.stages.2.label>Очень низкий уровень освещенности</VEF_LightSustenance.stages.2.label>
+  <VEF_LightSustenance.stages.3.label>Отсутствие солнечного света</VEF_LightSustenance.stages.3.label>
   <VEF_LightSustenance.stages.4.label>крайняя нехватка пищи</VEF_LightSustenance.stages.4.label>
-  <VEF_ToxicBuildup.stages.0.label>начальная стадия</VEF_ToxicBuildup.stages.0.label>
-  <VEF_ToxicBuildup.stages.1.label>начальная стадия</VEF_ToxicBuildup.stages.1.label>
-  <VEF_ToxicBuildup.stages.2.label>лёгкая стадия</VEF_ToxicBuildup.stages.2.label>
-  <VEF_ToxicBuildup.stages.3.label>умеренная стадия</VEF_ToxicBuildup.stages.3.label>
-  <VEF_ToxicBuildup.stages.4.label>серьёзная стадия</VEF_ToxicBuildup.stages.4.label>
+  <VEF_ToxicBuildup.stages.0.label>начальный</VEF_ToxicBuildup.stages.0.label>
+  <VEF_ToxicBuildup.stages.1.label>начальный</VEF_ToxicBuildup.stages.1.label>
+  <VEF_ToxicBuildup.stages.2.label>лёгкий</VEF_ToxicBuildup.stages.2.label>
+  <VEF_ToxicBuildup.stages.3.label>умеренный</VEF_ToxicBuildup.stages.3.label>
+  <VEF_ToxicBuildup.stages.4.label>серьезный</VEF_ToxicBuildup.stages.4.label>
   <VEF_ToxicBuildup.stages.5.label>крайняя стадия</VEF_ToxicBuildup.stages.5.label>
-  <VFEP_HypothermicSlowdown.stages.0.label>лёгкая стадия</VFEP_HypothermicSlowdown.stages.0.label>
-  <VFEP_HypothermicSlowdown.stages.1.label>лёгкая стадия</VFEP_HypothermicSlowdown.stages.1.label>
-  <VFEP_HypothermicSlowdown.stages.2.label>умеренная стадия</VFEP_HypothermicSlowdown.stages.2.label>
-  <VFEP_HypothermicSlowdown.stages.3.label>серьёзная стадия</VFEP_HypothermicSlowdown.stages.3.label>
+  <VFEP_HypothermicSlowdown.stages.0.label>лёгкий</VFEP_HypothermicSlowdown.stages.0.label>
+  <VFEP_HypothermicSlowdown.stages.1.label>лёгкий</VFEP_HypothermicSlowdown.stages.1.label>
+  <VFEP_HypothermicSlowdown.stages.2.label>умеренный</VFEP_HypothermicSlowdown.stages.2.label>
+  <VFEP_HypothermicSlowdown.stages.3.label>серьезный</VFEP_HypothermicSlowdown.stages.3.label>
   <VFEP_HypothermicSlowdown.stages.4.label>крайняя стадия</VFEP_HypothermicSlowdown.stages.4.label>
   <VEF_Kamikaze.stages.0.label>скрытая начальная стадия</VEF_Kamikaze.stages.0.label>
   <VEF_Kamikaze.stages.1.label>критическая стадия</VEF_Kamikaze.stages.1.label>

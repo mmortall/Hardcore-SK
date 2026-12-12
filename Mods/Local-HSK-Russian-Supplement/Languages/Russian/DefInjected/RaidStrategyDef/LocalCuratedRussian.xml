@@ -13,8 +13,8 @@
   <ST_CannibalKidnap.arrivalTextEnemy>Они пришли за вашими людьми. Они заберут всех, кто упадёт, и не отступят.</ST_CannibalKidnap.arrivalTextEnemy>
   <SiegeMechanoid.letterLabelEnemy>Осада механоидов</SiegeMechanoid.letterLabelEnemy>
   <InsectoidSwarm.letterLabelEnemy>Рой насекомых</InsectoidSwarm.letterLabelEnemy>
-  <SrLoggingSurprise.letterLabelEnemy>Лесозаготовка</SrLoggingSurprise.letterLabelEnemy>
-  <SrPoachingSurprise.letterLabelEnemy>Браконьерство</SrPoachingSurprise.letterLabelEnemy>
+  <SrLoggingSurprise.letterLabelEnemy>лесозаготовка</SrLoggingSurprise.letterLabelEnemy>
+  <SrPoachingSurprise.letterLabelEnemy>браконьерство</SrPoachingSurprise.letterLabelEnemy>
   <ST_CannibalKidnap.letterLabelEnemy>Налёт каннибалов</ST_CannibalKidnap.letterLabelEnemy>
   <InsectoidSwarm.arrivalTextFriendly>Рой сразу направляется сюда.</InsectoidSwarm.arrivalTextFriendly>
   <ST_CannibalKidnap.arrivalTextFriendly>Они направляются сюда.</ST_CannibalKidnap.arrivalTextFriendly>

@@ -27,7 +27,7 @@
   <OilStorage>Хранилище нефти: {0} / {1}л</OilStorage>
   <WellPressure>Давление скважины: x{0}</WellPressure>
   <OilWellCapacity>Объём скважины: {0} л/день</OilWellCapacity>
-  <TotalOilStorage>Нефть в сети трубопроводов: {0} л ({1})</TotalOilStorage>
+  <TotalOilStorage>Нефти в нефтепроводе: {0} л ({1})</TotalOilStorage>
   <PipedOilPumpCapacity>Мощность трубопровода: {0} л/день</PipedOilPumpCapacity>
 
   <DrillingProgress>Прогресс бурения: {0}</DrillingProgress>

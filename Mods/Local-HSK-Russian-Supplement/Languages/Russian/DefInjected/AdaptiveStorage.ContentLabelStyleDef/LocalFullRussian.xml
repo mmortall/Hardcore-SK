@@ -14,7 +14,7 @@
   <NamesWithCountOrTotalCount.label>Названия с количеством или общее количество</NamesWithCountOrTotalCount.label>
   <None.description>Скрыть все подписи</None.description>
   <None.label>Нет</None.label>
-  <TotalCount.description>Показывать общее количество предметов в хранилище в формате [ количество ]</TotalCount.description>
+  <TotalCount.description>Показывать общее количество предметов в хранилище в формате [ COUNT ]</TotalCount.description>
   <TotalCount.label>Всего</TotalCount.label>
   <Vanilla.description>Показывать количество отдельно на каждом предмете</Vanilla.description>
   <Vanilla.label>Как в основной игре</Vanilla.label>

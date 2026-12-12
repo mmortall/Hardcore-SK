@@ -10,7 +10,7 @@
   <SubCategory_Airconditon.label>Системы охлаждения</SubCategory_Airconditon.label>
   <SubCategory_AmmoContainers.description>Хранит и охраняет оружие и боеприпасы.</SubCategory_AmmoContainers.description>
   <SubCategory_AmmoContainers.label>Арсенал</SubCategory_AmmoContainers.label>
-  <SubCategory_AncientRugs.description>Старинные коврики, чтобы сделать дом теплее.</SubCategory_AncientRugs.description>
+  <SubCategory_AncientRugs.description>Древний коврик, чтобы сделать дом теплее.</SubCategory_AncientRugs.description>
   <SubCategory_AncientRugs.label>Старинные коврики</SubCategory_AncientRugs.label>
   <SubCategory_AnimalFurniture.description>Лежанки и спальные места для животных.</SubCategory_AnimalFurniture.description>
   <SubCategory_AnimalFurniture.label>мебель для животных</SubCategory_AnimalFurniture.label>
@@ -24,7 +24,7 @@
   <SubCategory_AssemblyBench.label>сборочные верстаки</SubCategory_AssemblyBench.label>
   <SubCategory_AtomicCooling.description>Различные устройства охлаждения.</SubCategory_AtomicCooling.description>
   <SubCategory_AtomicCooling.label>системы охлаждения реактора</SubCategory_AtomicCooling.label>
-  <SubCategory_AtomicCraft.description>Оборудование для исследований и производства в ядерной энергетике.</SubCategory_AtomicCraft.description>
+  <SubCategory_AtomicCraft.description>Вы можете построить что угодно без знания и немного серебра.</SubCategory_AtomicCraft.description>
   <SubCategory_AtomicCraft.label>исследования и производство</SubCategory_AtomicCraft.label>
   <SubCategory_AtomicPipes.description>Различные трубы и кабели.</SubCategory_AtomicPipes.description>
   <SubCategory_AtomicPipes.label>трубы и кабели</SubCategory_AtomicPipes.label>
@@ -69,7 +69,7 @@
   <SubCategory_Columns.description>Опоры, придающие прочность и устойчивость крупным постройкам и крышам.</SubCategory_Columns.description>
   <SubCategory_Columns.label>Колонны</SubCategory_Columns.label>
   <SubCategory_ComfortableSeats.description>Стулья, диваны и кушетки для комфортного отдыха.</SubCategory_ComfortableSeats.description>
-  <SubCategory_ComfortableSeats.label>удобные сиденья</SubCategory_ComfortableSeats.label>
+  <SubCategory_ComfortableSeats.label>удобные сидения</SubCategory_ComfortableSeats.label>
   <SubCategory_ConcreteMixers.description>Бетон смешивается из щебня и песка.</SubCategory_ConcreteMixers.description>
   <SubCategory_ConcreteMixers.label>бетоносмесители</SubCategory_ConcreteMixers.label>
   <SubCategory_ConcreteSurface.description>Бетонная наземная плитка.</SubCategory_ConcreteSurface.description>
@@ -98,13 +98,13 @@
   <SubCategory_DoorMats.label>Придверные коврики</SubCategory_DoorMats.label>
   <SubCategory_Doors.description>Простые двери, которые позволяют контролировать доступ между различными частями вашей колонии.</SubCategory_Doors.description>
   <SubCategory_Doors.label>Двери</SubCategory_Doors.label>
-  <SubCategory_DoubleBeds.description>Двуспальная кровать, на которой помещаются два человека.</SubCategory_DoubleBeds.description>
+  <SubCategory_DoubleBeds.description>Двухместная кровать, которая подходит двум людям.</SubCategory_DoubleBeds.description>
   <SubCategory_DoubleBeds.label>двуспальные кровати</SubCategory_DoubleBeds.label>
   <SubCategory_DryingRack.description>Стойка для сушки мяса или листьев.</SubCategory_DryingRack.description>
   <SubCategory_DryingRack.label>сушильные стойки</SubCategory_DryingRack.label>
   <SubCategory_EffectProjectors.description>Если вы постоянно что-то шепчете прямо в головы колонистов, они наверняка будут счастливы.</SubCategory_EffectProjectors.description>
   <SubCategory_EffectProjectors.label>Проекторы эффектов</SubCategory_EffectProjectors.label>
-  <SubCategory_EnergyWeapons.description>Разнообразное передовое оружие.</SubCategory_EnergyWeapons.description>
+  <SubCategory_EnergyWeapons.description>Разнообразное современное оружие.</SubCategory_EnergyWeapons.description>
   <SubCategory_EnergyWeapons.label>передовые вооружения</SubCategory_EnergyWeapons.label>
   <SubCategory_Facilities.description>Особые здания, которые могут быть связаны с другими зданиями для повышения их эффективности.</SubCategory_Facilities.description>
   <SubCategory_Facilities.label>Производственные мощности</SubCategory_Facilities.label>
@@ -145,7 +145,7 @@
   <SubCategory_GravFuelTanks.label>Топливные баки</SubCategory_GravFuelTanks.label>
   <SubCategory_GravShipRoofs.description>Крыши космической эры для гравикораблей и орбитальных станций. Выдерживают космический вакуум.</SubCategory_GravShipRoofs.description>
   <SubCategory_GravShipRoofs.label>Космические крыши</SubCategory_GravShipRoofs.label>
-  <SubCategory_GravStructures.description>Всё начинается со стены. Но не в этот раз.</SubCategory_GravStructures.description>
+  <SubCategory_GravStructures.description>Все начинается со стены, не в этот раз.</SubCategory_GravStructures.description>
   <SubCategory_GravStructures.label>Конструкции гравикорабля</SubCategory_GravStructures.label>
   <SubCategory_GravSystems.description>Не забудьте включить кислород!</SubCategory_GravSystems.description>
   <SubCategory_GravSystems.label>Системы гравикорабля</SubCategory_GravSystems.label>
@@ -204,14 +204,14 @@
   <SubCategory_LoftBeds.description>Простая односпальная кровать.</SubCategory_LoftBeds.description>
   <SubCategory_LoftBeds.label>кровати-чердаки</SubCategory_LoftBeds.label>
   <SubCategory_MFacilities.description>Особые здания, которые могут быть связаны с другими зданиями для повышения их эффективности.</SubCategory_MFacilities.description>
-  <SubCategory_MFacilities.label>Медицинское оборудование</SubCategory_MFacilities.label>
-  <SubCategory_Machineguns.description>Различные типы станковых пулеметов.</SubCategory_Machineguns.description>
+  <SubCategory_MFacilities.label>Медицинские учреждения</SubCategory_MFacilities.label>
+  <SubCategory_Machineguns.description>Различные типы установленных пулеметов.</SubCategory_Machineguns.description>
   <SubCategory_Machineguns.label>пулеметы</SubCategory_Machineguns.label>
   <SubCategory_Machining.description>Верстак для обработки каменных глыб, обломков, щебня и песка.</SubCategory_Machining.description>
   <SubCategory_Machining.label>обработка камня</SubCategory_Machining.label>
   <SubCategory_Marsh.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_Marsh.description>
   <SubCategory_Marsh.label>Болото →</SubCategory_Marsh.label>
-  <SubCategory_MechGestators.description>Создайте новых механоидов с помощью этих устройств!</SubCategory_MechGestators.description>
+  <SubCategory_MechGestators.description>Создайте новые механоиды с помощью этих устройств!</SubCategory_MechGestators.description>
   <SubCategory_MechGestators.label>Гестаторы механоидов</SubCategory_MechGestators.label>
   <SubCategory_MechRechargers.description>Поддерживайте стабильное электропитание с помощью этих устройств!</SubCategory_MechRechargers.description>
   <SubCategory_MechRechargers.label>Зарядные станции для механоидов</SubCategory_MechRechargers.label>
@@ -228,7 +228,7 @@
   <SubCategory_MetalTiles.description>Квадратная металлическая плитка, как на космическом корабле.</SubCategory_MetalTiles.description>
   <SubCategory_MetalTiles.label>металлическая плитка</SubCategory_MetalTiles.label>
   <SubCategory_Mining.description>Приспособления для добычи полезных ископаемых.</SubCategory_Mining.description>
-  <SubCategory_Mining.label>горное дело</SubCategory_Mining.label>
+  <SubCategory_Mining.label>Горное дело</SubCategory_Mining.label>
   <SubCategory_Misc.description>Изменить особые типы поверхности</SubCategory_Misc.description>
   <SubCategory_Misc.label>Прочее</SubCategory_Misc.label>
   <SubCategory_ModernRoofs.description>Более прочные крыши, способные выдерживать сильные удары. Обладают дополнительными функциями.</SubCategory_ModernRoofs.description>
@@ -273,7 +273,7 @@
   <SubCategory_Pools.label>Бассейны</SubCategory_Pools.label>
   <SubCategory_PowerConduit.description>Связка кабелей для передачи электроэнергии.</SubCategory_PowerConduit.description>
   <SubCategory_PowerConduit.label>электропроводы</SubCategory_PowerConduit.label>
-  <SubCategory_PowerSafety.description>Защитите свою электросеть от различных инцидентов.</SubCategory_PowerSafety.description>
+  <SubCategory_PowerSafety.description>Защитите свою сеть от различных инцидентов.</SubCategory_PowerSafety.description>
   <SubCategory_PowerSafety.label>защита электросети</SubCategory_PowerSafety.label>
   <SubCategory_PreciousMetalTiles.description>Плитка из драгоценных металлов. Укладка требует много времени и средств.</SubCategory_PreciousMetalTiles.description>
   <SubCategory_PreciousMetalTiles.label>плитка из драгоценных металлов</SubCategory_PreciousMetalTiles.label>
@@ -315,8 +315,8 @@
   <SubCategory_RoughStone.label>Грубый камень</SubCategory_RoughStone.label>
   <SubCategory_RoundRugs.description>Круглый коврик.</SubCategory_RoundRugs.description>
   <SubCategory_RoundRugs.label>Круглые ковры</SubCategory_RoundRugs.label>
-  <SubCategory_RoyaltyStuff.description>Троны для знатных особ.</SubCategory_RoyaltyStuff.description>
-  <SubCategory_RoyaltyStuff.label>троны</SubCategory_RoyaltyStuff.label>
+  <SubCategory_RoyaltyStuff.description>Престолы для лиц королевской семьи.</SubCategory_RoyaltyStuff.description>
+  <SubCategory_RoyaltyStuff.label>престолы</SubCategory_RoyaltyStuff.label>
   <SubCategory_RunnerRugs.description>Узкая ковровая дорожка для коридора.</SubCategory_RunnerRugs.description>
   <SubCategory_RunnerRugs.label>Ковровые дорожки</SubCategory_RunnerRugs.label>
   <SubCategory_Sand.description>Заменить песок другим покрытием.</SubCategory_Sand.description>
@@ -382,7 +382,7 @@
   <SubCategory_StoneStaggered.description>Каменная плитка с закруглёнными углами, уложенная со смещением.</SubCategory_StoneStaggered.description>
   <SubCategory_StoneStaggered.label>Каменная плитка со смещением</SubCategory_StoneStaggered.label>
   <SubCategory_Stove.description>Плиты для приготовления пищи.</SubCategory_Stove.description>
-  <SubCategory_Stove.label>плиты</SubCategory_Stove.label>
+  <SubCategory_Stove.label>печи</SubCategory_Stove.label>
   <SubCategory_Switchers.description>Включает и отключает питание.</SubCategory_Switchers.description>
   <SubCategory_Switchers.label>выключатели</SubCategory_Switchers.label>
   <SubCategory_TV.description>Колонисту нужно смотреть старые фильмы.</SubCategory_TV.description>
@@ -404,7 +404,7 @@
   <SubCategory_Trade.description>Объекты, используемые для торговли и связи.</SubCategory_Trade.description>
   <SubCategory_Trade.label>Торговля</SubCategory_Trade.label>
   <SubCategory_TrainingFacilities.description>Особые здания, которые могут быть связаны с другими зданиями для повышения их эффективности.</SubCategory_TrainingFacilities.description>
-  <SubCategory_TrainingFacilities.label>Тренировочное оборудование</SubCategory_TrainingFacilities.label>
+  <SubCategory_TrainingFacilities.label>Железнодорожные вокзалы</SubCategory_TrainingFacilities.label>
   <SubCategory_Transportation.description>Организация перевозок между колониями.</SubCategory_Transportation.description>
   <SubCategory_Transportation.label>Транспортировка</SubCategory_Transportation.label>
   <SubCategory_Traps.description>Специальные ловушки для защиты.</SubCategory_Traps.description>
@@ -422,7 +422,7 @@
   <SubCategory_WaterShallow.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_WaterShallow.description>
   <SubCategory_WaterShallow.label>Мелководье →</SubCategory_WaterShallow.label>
   <SubCategory_WaterWells.description>Колодцы открывают доступ к грунтовым водам.</SubCategory_WaterWells.description>
-  <SubCategory_WaterWells.label>Колодцы</SubCategory_WaterWells.label>
+  <SubCategory_WaterWells.label>Водопроводные колодцы</SubCategory_WaterWells.label>
   <SubCategory_Waterheaters.description>Здания для нагрева воды.</SubCategory_Waterheaters.description>
   <SubCategory_Waterheaters.label>Водонагреватели</SubCategory_Waterheaters.label>
   <SubCategory_Watertanks.description>Резервуары для хранения воды.</SubCategory_Watertanks.description>

@@ -179,36 +179,36 @@
 	<!-- Allow pawns' outdoors bars to overflow -->
 	<NBO.Need_Outdoors.OverfEnabled_Tip>Включить переполнение уровня "На открытом воздухе"</NBO.Need_Outdoors.OverfEnabled_Tip>
 	<!-- Outdoors Overflow Multiplier: {0} -->
-	<NBO.Need_Outdoors.OverfPerc>Множитель времени на открытом воздухе: {0}</NBO.Need_Outdoors.OverfPerc>
+	<NBO.Need_Outdoors.OverfPerc>Множитель Переполнения уровня "На открытом воздухе": {0}</NBO.Need_Outdoors.OverfPerc>
 	<!-- The maximum outdoors level a pawn can reach is {0}. -->
-	<NBO.Need_Outdoors.OverfPerc_Tip>Предел времени на открытом воздухе составляет {0} от обычного максимума.</NBO.Need_Outdoors.OverfPerc_Tip>
+	<NBO.Need_Outdoors.OverfPerc_Tip>Максимальный уровень "На открытом воздухе" {0}.</NBO.Need_Outdoors.OverfPerc_Tip>
 
 	<!-- Enable Indoors Level Overflow -->
 	<NBO.Need_Indoors.OverfEnabled>Включить переполнение уровня "В помещении"</NBO.Need_Indoors.OverfEnabled>
 	<!-- Allow pawns' indoors bars to overflow -->
 	<NBO.Need_Indoors.OverfEnabled_Tip>Включить переполнение уровня "В помещении"</NBO.Need_Indoors.OverfEnabled_Tip>
 	<!-- Indoors Overflow Multiplier: {0} -->
-	<NBO.Need_Indoors.OverfPerc>Множитель времени в помещении: {0}</NBO.Need_Indoors.OverfPerc>
+	<NBO.Need_Indoors.OverfPerc>Множитель Переполнения уровня "В помещении": {0}</NBO.Need_Indoors.OverfPerc>
 	<!-- The maximum indoors level a pawn can reach is {0}. -->
-	<NBO.Need_Indoors.OverfPerc_Tip>Предел времени в помещении составляет {0} от обычного максимума.</NBO.Need_Indoors.OverfPerc_Tip>
+	<NBO.Need_Indoors.OverfPerc_Tip>Максимальный уровень "В помещении" {0}.</NBO.Need_Indoors.OverfPerc_Tip>
 
 	<!-- Enable Suppression Level Overflow -->
 	<NBO.Need_Suppression.OverfEnabled>Включить переполнение уровня Подавления</NBO.Need_Suppression.OverfEnabled>
 	<!-- Allow slaves' suppression bars to overflow, though there is no vanilla way to overflow this bar. -->
 	<NBO.Need_Suppression.OverfEnabled_Tip>Разрешить переполнение уровня подавления рабов, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_Suppression.OverfEnabled_Tip>
 	<!-- Suppression Overflow Multiplier: {0} -->
-	<NBO.Need_Suppression.OverfPerc>Множитель подавления: {0}</NBO.Need_Suppression.OverfPerc>
+	<NBO.Need_Suppression.OverfPerc>Множитель Переполнения уровня Подавления: {0}</NBO.Need_Suppression.OverfPerc>
 	<!-- The maximum suppression level a slave can reach is {0}. -->
-	<NBO.Need_Suppression.OverfPerc_Tip>Предел подавления составляет {0} от обычного максимума.</NBO.Need_Suppression.OverfPerc_Tip>
+	<NBO.Need_Suppression.OverfPerc_Tip>Максимальный уровень Подавления {0}.</NBO.Need_Suppression.OverfPerc_Tip>
 
 	<!-- Enable Room Size Level Overflow -->
 	<NBO.Need_RoomSize.OverfEnabled>Включить переполнение уровня размера комнаты</NBO.Need_RoomSize.OverfEnabled>
 	<!-- Allow pawns' room size bars to overflow, though there is no vanilla method to overflow this bar. -->
 	<NBO.Need_RoomSize.OverfEnabled_Tip>Разрешить переполнение баров размера комнаты пешек, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_RoomSize.OverfEnabled_Tip>
 	<!-- Room Size Overflow Multiplier: {0} -->
-	<NBO.Need_RoomSize.OverfPerc>Множитель восприятия простора: {0}</NBO.Need_RoomSize.OverfPerc>
+	<NBO.Need_RoomSize.OverfPerc>Множитель Переполнения уровня размера комнаты: {0}</NBO.Need_RoomSize.OverfPerc>
 	<!-- The maximum room size level a pawn can reach is {0}. -->
-	<NBO.Need_RoomSize.OverfPerc_Tip>Предел восприятия простора составляет {0} от обычного максимума.</NBO.Need_RoomSize.OverfPerc_Tip>
+	<NBO.Need_RoomSize.OverfPerc_Tip>Максимальный уровень размера комнаты, которого может достичь пешка, равен {0}.</NBO.Need_RoomSize.OverfPerc_Tip>
 
 	<!-- Enable Deathrest Level Overflow -->
 	<NBO.Need_Deathrest.OverfEnabled>Включить переполнение уровня покоя смерти(Deathrest)</NBO.Need_Deathrest.OverfEnabled>
@@ -241,27 +241,27 @@
 	<!-- Allow mechanoids' energy bars to overflow -->
 	<NBO.Need_MechEnergy.OverfEnabled_Tip>Включить переполнение уровня Энергии для механоидов'</NBO.Need_MechEnergy.OverfEnabled_Tip>
 	<!-- Mechanoid Energy Overflow Multiplier: {0} -->
-	<NBO.Need_MechEnergy.OverfPerc>Множитель энергии механоида: {0}</NBO.Need_MechEnergy.OverfPerc>
+	<NBO.Need_MechEnergy.OverfPerc>Множитель Переполнения уровня Энергии механоидов: {0}</NBO.Need_MechEnergy.OverfPerc>
 	<!-- The maximum energy level a mechanoid can reach is {0}. -->
-	<NBO.Need_MechEnergy.OverfPerc_Tip>Предел энергии механоида составляет {0} от обычного максимума.</NBO.Need_MechEnergy.OverfPerc_Tip>
+	<NBO.Need_MechEnergy.OverfPerc_Tip>Максимальный уровень энергии, которого может достичь механоид, равен {0}.</NBO.Need_MechEnergy.OverfPerc_Tip>
 
 	<!-- Enable Learning Level Overflow -->
 	<NBO.Need_Learning.OverfEnabled>Включить переполнение уровня Обучения</NBO.Need_Learning.OverfEnabled>
 	<!-- Allow children' learning bars to overflow, though there is no vanilla method to overflow this bar. -->
 	<NBO.Need_Learning.OverfEnabled_Tip>Включить переполнение уровня Обучения для детей, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_Learning.OverfEnabled_Tip>
 	<!-- Learning Overflow Multiplier: {0} -->
-	<NBO.Need_Learning.OverfPerc>Множитель обучения: {0}</NBO.Need_Learning.OverfPerc>
+	<NBO.Need_Learning.OverfPerc>Множитель Переполнения уровня Обучения: {0}</NBO.Need_Learning.OverfPerc>
 	<!-- The maximum learning level a child can reach is {0}. -->
-	<NBO.Need_Learning.OverfPerc_Tip>Предел обучения составляет {0} от обычного максимума.</NBO.Need_Learning.OverfPerc_Tip>
+	<NBO.Need_Learning.OverfPerc_Tip>Максимальный уровень обучения, которого может достичь ребенок, равен {0}.</NBO.Need_Learning.OverfPerc_Tip>
 
 	<!-- Enable Play Level Overflow -->
 	<NBO.Need_Play.OverfEnabled>Включить переполнение уровня Игры</NBO.Need_Play.OverfEnabled>
 	<!-- Allow babies' play bars to overflow, though there is no vanilla method to overflow this bar. -->
 	<NBO.Need_Play.OverfEnabled_Tip>Включить переполнение уровня Игры для младенцев, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_Play.OverfEnabled_Tip>
 	<!-- Play Overflow Multiplier: {0} -->
-	<NBO.Need_Play.OverfPerc>Множитель игры: {0}</NBO.Need_Play.OverfPerc>
+	<NBO.Need_Play.OverfPerc>Множитель Переполнения уровня Игры: {0}</NBO.Need_Play.OverfPerc>
 	<!-- The maximum play level a baby can reach is {0}. -->
-	<NBO.Need_Play.OverfPerc_Tip>Предел игры составляет {0} от обычного максимума.</NBO.Need_Play.OverfPerc_Tip>
+	<NBO.Need_Play.OverfPerc_Tip>Максимальный уровень игры, которого может достичь ребенок, равен {0}.</NBO.Need_Play.OverfPerc_Tip>
 
 	<!-- Show Unrecommended Overflow Settings -->
 	<NBO.ShowHiddenSettings>Показывать не рекомендуемые настройки переполнения</NBO.ShowHiddenSettings>
@@ -291,7 +291,7 @@
 	<!-- Allow pawns' sadism bars to overflow, this need is not complete in the vanilla game so it likely doesn't do anything. -->
 	<NBO.Need_Sadism.OverfEnabled_Tip>Включить переполнение уровня садизма, эта потребность не завершена в ванильной игре, поэтому она, скорее всего, ничего не делает.</NBO.Need_Sadism.OverfEnabled_Tip>
 	<!-- Sadism Overflow Multiplier: {0} -->
-	<NBO.Need_Sadism.OverfPerc>Множитель садизма: {0}</NBO.Need_Sadism.OverfPerc>
+	<NBO.Need_Sadism.OverfPerc>Множитель Переполнения уровня Садизма: {0}</NBO.Need_Sadism.OverfPerc>
 	<!-- The maximum sadism level a pawn can reach is {0}. -->
-	<NBO.Need_Sadism.OverfPerc_Tip>Предел садизма составляет {0} от обычного максимума.</NBO.Need_Sadism.OverfPerc_Tip>
+	<NBO.Need_Sadism.OverfPerc_Tip>Максимальный уровень Садизма, которого может достичь пешка, равен {0}.</NBO.Need_Sadism.OverfPerc_Tip>
 </LanguageData>

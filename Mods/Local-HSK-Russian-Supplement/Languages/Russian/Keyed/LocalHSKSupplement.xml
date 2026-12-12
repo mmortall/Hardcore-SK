@@ -82,12 +82,12 @@
   <HSKTraitGrowth_BodyPuristLostTitle>Утрачена черта «Сторонник естественного тела»</HSKTraitGrowth_BodyPuristLostTitle>
   <HSKTraitGrowth_EnableMoodGrowth>Разрешить привыкание к лишениям и изменение характера</HSKTraitGrowth_EnableMoodGrowth>
   <HSKTraitGrowth_GainedTrait>{0} получает черту «{1}».</HSKTraitGrowth_GainedTrait>
-  <HSKTraitGrowth_HardenedMessage>{0} закаляется после долгих лишений.</HSKTraitGrowth_HardenedMessage>
+  <HSKTraitGrowth_HardenedMessage>Долгие лишения закалили характер {0}.</HSKTraitGrowth_HardenedMessage>
   <HSKTraitGrowth_LostTrait>{0} теряет черту «{1}».</HSKTraitGrowth_LostTrait>
   <HSKTraitGrowth_Summary>Характер меняется под влиянием настроения, пережитых лишений, привычки к каннибализму и адаптации к протезам.</HSKTraitGrowth_Summary>
   <HSKTraitGrowth_Title>Развитие характера в HSK</HSKTraitGrowth_Title>
   <HSKTraitGrowth_TraitChanged>Черта характера изменилась</HSKTraitGrowth_TraitChanged>
-  <HSKTraitGrowth_TranshumanistMessage>{0} теперь с удовольствием пользуется протезами.</HSKTraitGrowth_TranshumanistMessage>
+  <HSKTraitGrowth_TranshumanistMessage>{0} теперь нравится пользоваться протезами.</HSKTraitGrowth_TranshumanistMessage>
   <HSKTraitGrowth_TranshumanistTitle>Новая черта «Трансгуманист»</HSKTraitGrowth_TranshumanistTitle>
   <HSKTraitGrowth_UpdatePassions>Пересчитывать интерес к навыкам с учётом черт характера</HSKTraitGrowth_UpdatePassions>
   <HaulExplicitly.AutoForbiddenAfterHaulExplicitlyDesc>Автоматически запрещать использование предмета после доставки.</HaulExplicitly.AutoForbiddenAfterHaulExplicitlyDesc>

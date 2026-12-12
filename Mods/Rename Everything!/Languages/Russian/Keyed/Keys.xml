@@ -25,12 +25,12 @@
   <RenameEverything.RenameObject>Задать имя</RenameEverything.RenameObject>
   <RenameEverything.RenameGizmo_Description>Задать имя для объекта типа «{0}».</RenameEverything.RenameGizmo_Description>
   <RenameEverything.RecolourLabel>Цвет имени</RenameEverything.RecolourLabel>
-  <RenameEverything.RecolourLabel_Description>Выбрать цвет имени объекта типа «{0}».</RenameEverything.RecolourLabel_Description>
+  <RenameEverything.RecolourLabel_Description>Выбрать цвет имени для {lookup: {0}; Case; 1} на своё усмотрение.</RenameEverything.RecolourLabel_Description>
   <RenameEverything.AllowMerging>Разрешить слияние</RenameEverything.AllowMerging>
   <RenameEverything.AllowMerging_Description>Разрешить слияние объектов с одинаковым типом, но имеющие разные имена или цвета.</RenameEverything.AllowMerging_Description>
   <RenameEverything.DisallowMerging>Нет слияния</RenameEverything.DisallowMerging>
   <RenameEverything.RemoveName>Убрать имя</RenameEverything.RemoveName>
-  <RenameEverything.RemoveName_Description>Убрать имя объекта типа «{0}».</RenameEverything.RemoveName_Description>
+  <RenameEverything.RemoveName_Description>Убрать назначенное имя для {lookup: {0}; Case; 1}.</RenameEverything.RemoveName_Description>
   <RenameEverything.RenameEquipment>Переименовать</RenameEverything.RenameEquipment>
   <RenameEverything.RenameEquipment_Description>Сменить имя экипировки поселенца на своё усмотрение.</RenameEverything.RenameEquipment_Description>
   <RenameEverything.RemoveEquipmentName_Description>Убрать имя экипировки поселенца.</RenameEverything.RemoveEquipmentName_Description>

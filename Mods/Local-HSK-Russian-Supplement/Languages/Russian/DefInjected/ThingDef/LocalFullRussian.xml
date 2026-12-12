@@ -17,7 +17,7 @@
   <Ammo_120mmCannonShell_Grape.description>Большие пушечные снаряды, обычно используемые 120-мм гладкоствольными танковыми пушками.</Ammo_120mmCannonShell_Grape.description>
   <Ammo_120mmCannonShell_Grape.label>120-мм пушечный снаряд (картечь)</Ammo_120mmCannonShell_Grape.label>
   <Ammo_120mmCannonShell_Plasma.description>Большие пушечные снаряды, обычно используемые 120-мм гладкоствольными танковыми пушками.</Ammo_120mmCannonShell_Plasma.description>
-  <Ammo_120mmCannonShell_Plasma.label>120-мм пушечный снаряд (плазма)</Ammo_120mmCannonShell_Plasma.label>
+  <Ammo_120mmCannonShell_Plasma.label>120-мм пушечный снаряд (Плазма)</Ammo_120mmCannonShell_Plasma.label>
   <Ammo_127x55mmAR_API.description>Крупнокалиберный дозвуковой патрон для штурмовых винтовок, предназначенный для стрельбы с глушителем.</Ammo_127x55mmAR_API.description>
   <Ammo_127x55mmAR_API.label>патрон 12.7x55 мм (AP-I)</Ammo_127x55mmAR_API.label>
   <Ammo_127x55mmAR_FMJ.description>Крупнокалиберный дозвуковой патрон для штурмовых винтовок, предназначенный для стрельбы с глушителем.</Ammo_127x55mmAR_FMJ.description>
@@ -33,10 +33,10 @@
   <Ammo_12Gauge_S.description>Чрезвычайно распространённый калибр дробовиков. Применяется практически везде: от охоты и подавления беспорядков до армейского оружия.</Ammo_12Gauge_S.description>
   <Ammo_12Gauge_S.label>патрон 12-го калибра (шрапнель)</Ammo_12Gauge_S.label>
   <Ammo_12Mag_Buck.description>Очень распространённый калибр магнитных дробовиков. Встречается повсюду, от охотничьего оружия до полицейского и армейского снаряжения.</Ammo_12Mag_Buck.description>
-  <Ammo_12Mag_Buck.label>патрон 12-го калибра Mag (картечь)</Ammo_12Mag_Buck.label>
+  <Ammo_12Mag_Buck.label>патрон 12-го калибра «Магнум» (картечь)</Ammo_12Mag_Buck.label>
   <Ammo_12Mag_ElectroSlug.description>Очень распространённый калибр магнитных дробовиков. Встречается повсюду, от охотничьего оружия до полицейского и армейского снаряжения.</Ammo_12Mag_ElectroSlug.description>
-  <Ammo_12Mag_ElectroSlug.label>патрон 12-го калибра Mag (EMP)</Ammo_12Mag_ElectroSlug.label>
-  <Ammo_155mmHowitzerShell_Anti.description>Ультратехнологическая артиллерийская боеголовка, начиненная двумя зернами антиматерии.</Ammo_155mmHowitzerShell_Anti.description>
+  <Ammo_12Mag_ElectroSlug.label>патрон 12-го калибра «Магнум» (EMP)</Ammo_12Mag_ElectroSlug.label>
+  <Ammo_155mmHowitzerShell_Anti.description>Ультратехнологическая артиллерийская боеголовка, упакованная двумя зернами антиматерии.</Ammo_155mmHowitzerShell_Anti.description>
   <Ammo_155mmHowitzerShell_Anti.label>155-мм гаубичный снаряд (Anti)</Ammo_155mmHowitzerShell_Anti.label>
   <Ammo_155mmHowitzerShell_Plasma.description>155 мм (6,1") — стандартный артиллерийский калибр.</Ammo_155mmHowitzerShell_Plasma.description>
   <Ammo_155mmHowitzerShell_Plasma.label>155-мм гаубичный снаряд (плазма)</Ammo_155mmHowitzerShell_Plasma.label>
@@ -63,16 +63,16 @@
   <Ammo_473x33mmCaseless_EMP.description>Безгильзовый патрон: пуля заключена в твёрдый метательный заряд.</Ammo_473x33mmCaseless_EMP.description>
   <Ammo_473x33mmCaseless_EMP.label>бесгильзовый патрон 4,73×33 мм (EMP)</Ammo_473x33mmCaseless_EMP.label>
   <Ammo_556x45mmNATO_HE_HMC.description>Маленькая, высокоскоростная винтовочная пуля, используемая в различных штурмовых винтовках.</Ammo_556x45mmNATO_HE_HMC.description>
-  <Ammo_556x45mmNATO_HE_HMC.label>патрон 5.56x45 мм НАТО (HE)</Ammo_556x45mmNATO_HE_HMC.label>
+  <Ammo_556x45mmNATO_HE_HMC.label>5.56x45mm патрон НАТО (HE)</Ammo_556x45mmNATO_HE_HMC.label>
   <Ammo_66mmThermalBolt_Incendiary.description>Механоидный термоболт средней скорости, предназначенный для стрельбы из миномета.</Ammo_66mmThermalBolt_Incendiary.description>
   <Ammo_66mmThermalBolt_Incendiary.label>66-мм тепловой болт (зажигательный)</Ammo_66mmThermalBolt_Incendiary.label>
   <Ammo_67x29mm_AP.description>Маленький, очень высокоскоростной пулеподобный снаряд, используемый в различных магнитных винтовках.</Ammo_67x29mm_AP.description>
-  <Ammo_67x29mm_AP.label>патрон 6,7×29 мм Mag (AP)</Ammo_67x29mm_AP.label>
+  <Ammo_67x29mm_AP.label>патрон 6,7×29 мм «Магнум» (AP)</Ammo_67x29mm_AP.label>
   <Ammo_67x29mm_EMP.description>Маленький, очень высокоскоростной пулеподобный снаряд, используемый в различных магнитных винтовках.</Ammo_67x29mm_EMP.description>
-  <Ammo_67x29mm_EMP.label>патрон 6,7×29 мм Mag (EMP)</Ammo_67x29mm_EMP.label>
-  <Ammo_700NE_HP.description>Большая пуля калибра .700 Nitro Express. Используется в сверхмощных охотничьих ружьях.</Ammo_700NE_HP.description>
+  <Ammo_67x29mm_EMP.label>патрон 6,7×29 мм «Магнум» (EMP)</Ammo_67x29mm_EMP.label>
+  <Ammo_700NE_HP.description>Пуля Nitro Express калибра 700 кал. Используется с экстремальными охотничьими ружьями.</Ammo_700NE_HP.description>
   <Ammo_700NE_HP.label>патрон .700 Nitro Express (HP)</Ammo_700NE_HP.label>
-  <Ammo_700NE_S.description>Большая пуля калибра .700 Nitro Express. Используется в сверхмощных охотничьих ружьях.</Ammo_700NE_S.description>
+  <Ammo_700NE_S.description>Пуля Nitro Express калибра 700 кал. Используется с экстремальными охотничьими ружьями.</Ammo_700NE_S.description>
   <Ammo_700NE_S.label>патрон .700 Nitro Express (шрапнель)</Ammo_700NE_S.label>
   <Ammo_762x25mmTT_AP.description>Старый пистолетный патрон, используемый в различных пистолетах и пистолетах-пулемётах.</Ammo_762x25mmTT_AP.description>
   <Ammo_762x25mmTT_AP.label>патрон 7.62x25 мм TT (AP)</Ammo_762x25mmTT_AP.label>
@@ -82,24 +82,24 @@
   <Ammo_762x25mmTT_FMJ.label>патрон 7.62x25 мм TT (FMJ)</Ammo_762x25mmTT_FMJ.label>
   <Ammo_762x25mmTT_HP.description>Старый пистолетный патрон, используемый в различных пистолетах и пистолетах-пулемётах.</Ammo_762x25mmTT_HP.description>
   <Ammo_762x25mmTT_HP.label>патрон 7.62x25 мм TT (HP)</Ammo_762x25mmTT_HP.label>
-  <Ammo_80mmRocket_HE.description>Неуправляемая ракета, запускаемая из 80-мм труб.</Ammo_80mmRocket_HE.description>
+  <Ammo_80mmRocket_HE.description>Неуправляемая ракета, запущенная из 80-мм труб.</Ammo_80mmRocket_HE.description>
   <Ammo_80mmRocket_HE.label>80-мм ракета S8 (HE)</Ammo_80mmRocket_HE.label>
-  <Ammo_80mmRocket_HEAT.description>Неуправляемая ракета, запускаемая из 80-мм труб.</Ammo_80mmRocket_HEAT.description>
+  <Ammo_80mmRocket_HEAT.description>Неуправляемая ракета, запущенная из 80-мм труб.</Ammo_80mmRocket_HEAT.description>
   <Ammo_80mmRocket_HEAT.label>80-мм ракета S8 (HEAT)</Ammo_80mmRocket_HEAT.label>
-  <Ammo_80mmRocket_Thermobaric.description>Неуправляемая ракета, запускаемая из 80-мм труб.</Ammo_80mmRocket_Thermobaric.description>
+  <Ammo_80mmRocket_Thermobaric.description>Неуправляемая ракета, запущенная из 80-мм труб.</Ammo_80mmRocket_Thermobaric.description>
   <Ammo_80mmRocket_Thermobaric.label>80-мм ракета S8 (термобарическая)</Ammo_80mmRocket_Thermobaric.label>
   <Ammo_80x256mmFuel_Incendiary.description>Большой топливный контейнер для зажигательных пушек.</Ammo_80x256mmFuel_Incendiary.description>
   <Ammo_80x256mmFuel_Incendiary.label>80x256 мм топливный элемент (зажигательный)</Ammo_80x256mmFuel_Incendiary.label>
   <Ammo_90mmCannonShell_Grape.description>Относительно небольшой пушечный снаряд.</Ammo_90mmCannonShell_Grape.description>
   <Ammo_90mmCannonShell_Grape.label>90-мм пушечный снаряд (картечь)</Ammo_90mmCannonShell_Grape.label>
   <Ammo_90mmCannonShell_Plasma.description>Относительно небольшой пушечный снаряд.</Ammo_90mmCannonShell_Plasma.description>
-  <Ammo_90mmCannonShell_Plasma.label>90-мм пушечный снаряд (плазма)</Ammo_90mmCannonShell_Plasma.label>
+  <Ammo_90mmCannonShell_Plasma.label>90-мм пушечный снаряд (Плазма)</Ammo_90mmCannonShell_Plasma.label>
   <Ammo_9x39mmSoviet_EMP.description>Маленькая дозвуковая винтовочная пуля, используемая в различных специальных винтовках.</Ammo_9x39mmSoviet_EMP.description>
-  <Ammo_9x39mmSoviet_EMP.label>9х39 мм советский патрон (EMP)</Ammo_9x39mmSoviet_EMP.label>
+  <Ammo_9x39mmSoviet_EMP.label>9х39 мм советский патрон (ЭМП)</Ammo_9x39mmSoviet_EMP.label>
   <Ammo_9x39mmSoviet_SH.description>Маленькая дозвуковая винтовочная пуля, используемая в различных специальных винтовках.</Ammo_9x39mmSoviet_SH.description>
   <Ammo_9x39mmSoviet_SH.label>9х39 мм советский патрон (SH)</Ammo_9x39mmSoviet_SH.label>
   <Ammo_BGM71_HEAT.description>Противотанковая ракета, управляемая по проводам и способная точно поражать наземные цели на большой дальности.</Ammo_BGM71_HEAT.description>
-  <Ammo_BGM71_HEAT.label>ракета BGM-71 TOW (HEAT)</Ammo_BGM71_HEAT.label>
+  <Ammo_BGM71_HEAT.label>Ракета BGM-71 TOW (HEAT)</Ammo_BGM71_HEAT.label>
   <Ammo_BlasterBoltZeon.label>импульс бластера Зеона</Ammo_BlasterBoltZeon.label>
   <Ammo_Bolt_EMP.description>Простая стрела с ЭМИ-наконечником.</Ammo_Bolt_EMP.description>
   <Ammo_Bolt_EMP.label>ЭМИ-болт</Ammo_Bolt_EMP.label>
@@ -112,12 +112,12 @@
   <Ammo_CannonBall_Solid_HMC.description>Сравнительно небольшое пушечное ядро.</Ammo_CannonBall_Solid_HMC.description>
   <Ammo_CannonBall_Solid_HMC.label>пушечное ядро (сплошное)</Ammo_CannonBall_Solid_HMC.label>
   <Ammo_ChargedRocket.description>Передовая ракета с заряженной ионной полезной нагрузкой. Боеголовка взрывается в воздухе, выпуская волну смертельного электрошока.</Ammo_ChargedRocket.description>
-  <Ammo_ChargedRocket.label>Ионная ракета (HE-C)</Ammo_ChargedRocket.label>
+  <Ammo_ChargedRocket.label>Заряженная ракета (HE-C)</Ammo_ChargedRocket.label>
   <Ammo_ChargedRocket_BB.description>Усовершенствованная ракета с термобарическим зарядом для разрушения укреплений и построек.</Ammo_ChargedRocket_BB.description>
-  <Ammo_ChargedRocket_BB.label>Противобункерная ракета (BB)</Ammo_ChargedRocket_BB.label>
+  <Ammo_ChargedRocket_BB.label>Заряженная ракета (BB)</Ammo_ChargedRocket_BB.label>
   <Ammo_ChargedRocket_ICP.description>Усовершенствованная ракета с зарядом прометея. При попадании магниевая боеголовка взрывается, разбрасывая во все стороны расплавленный шлак и горящую жидкость.</Ammo_ChargedRocket_ICP.description>
-  <Ammo_ChargedRocket_ICP.label>Зажигательная ракета (ICP)</Ammo_ChargedRocket_ICP.label>
-  <Ammo_GaussCharged.description>Заряженные боеприпасы крупного калибра, используемые в тяжелом оружии.</Ammo_GaussCharged.description>
+  <Ammo_ChargedRocket_ICP.label>Заряженная ракета (ICP)</Ammo_ChargedRocket_ICP.label>
+  <Ammo_GaussCharged.description>Заряженные боеприпасы высокого калибра, используемые в тяжелом оружии.</Ammo_GaussCharged.description>
   <Ammo_GaussCharged.label>заряженный гаусс-патрон</Ammo_GaussCharged.label>
   <Ammo_Nail.description>Заостренный плотничный гвоздь длиной в несколько дюймов, не подходит для боя при использовании с обычными инструментами.</Ammo_Nail.description>
   <Ammo_Nail.label>гвоздь</Ammo_Nail.label>
@@ -129,8 +129,8 @@
   <Animal_Desiri_TemperateTwo.tools.head.label>голова</Animal_Desiri_TemperateTwo.tools.head.label>
   <Animal_Desiri_Urban.tools.head.label>голова</Animal_Desiri_Urban.tools.head.label>
   <AntidoteSafe.label>противоядие</AntidoteSafe.label>
-  <AntidoteSimple.label>примитивное противоядие</AntidoteSimple.label>
-  <AntimatterReactorGrav.description>Магнитные поля отделяют антиматерию от обычного вещества и предотвращают непреднамеренную реакцию. Энергия тепла и света извлекается примерно так же, как при делении ядер в обычном реакторе.\nУменьшенная версия реактора на антиматерии для гравикорабля. Очень хрупкая. Выделяет больше тепла, чем обычная модель.\nМаксимальная мощность — 35 000 Вт.</AntimatterReactorGrav.description>
+  <AntidoteSimple.label>примитивный антидот</AntidoteSimple.label>
+  <AntimatterReactorGrav.description>Магнитные поля отделяют антиматерию от обычного вещества и предотвращают непреднамеренную реакцию. Энергия тепла и света извлекается примерно так же, как при делении ядер в обычном реакторе.\nУменьшенная версия реактора на антиматерии для гравилёта. Очень хрупкая. Выделяет больше тепла, чем обычная модель.\nМаксимальная мощность — 35 000 Вт.</AntimatterReactorGrav.description>
   <AntimatterReactorGrav.label>реактор гравикорабля на антиматерии</AntimatterReactorGrav.label>
   <Apparel_HMC_Mask.description>Универсальный, хотя и не слишком удобный промышленный противогаз с амортизирующей подкладкой из гиперткани. Современные материалы частично компенсируют недостатки обычного противогаза.</Apparel_HMC_Mask.description>
   <Apparel_HMC_Mask.label>Улучшенная маска</Apparel_HMC_Mask.label>
@@ -165,13 +165,13 @@
   <Bullet_110x384mmDoom_Plasma.label>плазменный снаряд для установки «Судный день»</Bullet_110x384mmDoom_Plasma.label>
   <Bullet_110x384mmDoom_Thermobaric.label>снаряд для установки «Судный день»</Bullet_110x384mmDoom_Thermobaric.label>
   <Bullet_120mmCannonShell_Grape.label>120-мм пушечный снаряд (картечь)</Bullet_120mmCannonShell_Grape.label>
-  <Bullet_120mmCannonShell_Plasma.label>120-мм пушечный снаряд (плазма)</Bullet_120mmCannonShell_Plasma.label>
+  <Bullet_120mmCannonShell_Plasma.label>120-мм пушечный снаряд (Плазма)</Bullet_120mmCannonShell_Plasma.label>
   <Bullet_120mmMortarShell_EMP.label>120-мм минометный снаряд (EMP)</Bullet_120mmMortarShell_EMP.label>
   <Bullet_120mmMortarShell_Firefoam.label>120-мм миномётный снаряд (с противопожарной пеной)</Bullet_120mmMortarShell_Firefoam.label>
   <Bullet_120mmMortarShell_HE.label>120-мм минометный снаряд (HE)</Bullet_120mmMortarShell_HE.label>
   <Bullet_120mmMortarShell_HE_HFuzed.label>120-мм миномётный снаряд (воздушный подрыв)</Bullet_120mmMortarShell_HE_HFuzed.label>
   <Bullet_120mmMortarShell_Incendiary.label>120-мм минометный снаряд (зажигательный)</Bullet_120mmMortarShell_Incendiary.label>
-  <Bullet_120mmMortarShell_Smoke.label>120-мм минометный снаряд (дымовой)</Bullet_120mmMortarShell_Smoke.label>
+  <Bullet_120mmMortarShell_Smoke.label>120-мм минометный снаряд (Дым)</Bullet_120mmMortarShell_Smoke.label>
   <Bullet_127x55mmAR_API.label>пуля 12.7 мм (AP-I)</Bullet_127x55mmAR_API.label>
   <Bullet_127x55mmAR_FMJ.label>пуля 12.7 мм (FMJ)</Bullet_127x55mmAR_FMJ.label>
   <Bullet_127x55mmAR_HE.label>пуля 12.7 мм (HE)</Bullet_127x55mmAR_HE.label>
@@ -196,7 +196,7 @@
   <Bullet_303British_HE_SB.label>пуля .303 British (AP-HE)</Bullet_303British_HE_SB.label>
   <Bullet_303British_HP_SB.label>пуля .303 British (HP)</Bullet_303British_HP_SB.label>
   <Bullet_303British_Incendiary_SB.label>пуля .303 British (AP-I)</Bullet_303British_Incendiary_SB.label>
-  <Bullet_303British_Sabot_SB.label>пуля .303 British (Сабот)</Bullet_303British_Sabot_SB.label>
+  <Bullet_303British_Sabot_SB.label>пуля .303 British (Sabot)</Bullet_303British_Sabot_SB.label>
   <Bullet_338LM_AP.label>пуля .338 Lapua Magnum (AP)</Bullet_338LM_AP.label>
   <Bullet_338LM_EMP.label>пуля .338 Lapua Magnum (EMP)</Bullet_338LM_EMP.label>
   <Bullet_338LM_FMJ.label>пуля .338 Lapua Magnum (FMJ)</Bullet_338LM_FMJ.label>
@@ -216,8 +216,8 @@
   <Bullet_556x45mmNATO_Incendiary_SB.label>5,56-мм пуля НАТО (AP-I)</Bullet_556x45mmNATO_Incendiary_SB.label>
   <Bullet_556x45mmNATO_Sabot_SB.label>5,56-мм пуля НАТО (Сабот)</Bullet_556x45mmNATO_Sabot_SB.label>
   <Bullet_66mmThermalBolt_Incendiary.label>66-мм тепловой болт (зажигательный)</Bullet_66mmThermalBolt_Incendiary.label>
-  <Bullet_67x29mm_AP.label>пуля 6,7×29 мм Mag (AP)</Bullet_67x29mm_AP.label>
-  <Bullet_67x29mm_EMP.label>пуля 6,7×29 мм Mag (EMP)</Bullet_67x29mm_EMP.label>
+  <Bullet_67x29mm_AP.label>пуля 6,7×29 мм «Магнум» (AP)</Bullet_67x29mm_AP.label>
+  <Bullet_67x29mm_EMP.label>пуля 6,7×29 мм «Магнум» (EMP)</Bullet_67x29mm_EMP.label>
   <Bullet_700NE_HP.label>пуля .700 Nitro Express (HP)</Bullet_700NE_HP.label>
   <Bullet_700NE_S.label>пуля .700 Nitro Express (шрапнель)</Bullet_700NE_S.label>
   <Bullet_762x25mmTT_AP.label>пуля 7.62x25 мм (AP)</Bullet_762x25mmTT_AP.label>
@@ -245,11 +245,11 @@
   <Bullet_80x256mmFuel_Incendiary.label>80x256 мм топливный снаряд (зажигательный)</Bullet_80x256mmFuel_Incendiary.label>
   <Bullet_90mmCannonShell_Grape.label>90-мм пушечный снаряд (картечь)</Bullet_90mmCannonShell_Grape.label>
   <Bullet_90mmCannonShell_HE_TFuzed.label>90-мм пушечный снаряд (фугасный с таймером)</Bullet_90mmCannonShell_HE_TFuzed.label>
-  <Bullet_90mmCannonShell_Plasma.label>90-мм пушечный снаряд (плазма)</Bullet_90mmCannonShell_Plasma.label>
-  <Bullet_9x39mmSoviet_EMP.label>9-мм советская пуля (EMP)</Bullet_9x39mmSoviet_EMP.label>
+  <Bullet_90mmCannonShell_Plasma.label>90-мм пушечный снаряд (Плазма)</Bullet_90mmCannonShell_Plasma.label>
+  <Bullet_9x39mmSoviet_EMP.label>9-мм советская пуля (ЭМП)</Bullet_9x39mmSoviet_EMP.label>
   <Bullet_9x39mmSoviet_SH.label>9-мм советская пуля (SH)</Bullet_9x39mmSoviet_SH.label>
-  <Bullet_AntiGrainRocket.label>ионная ракета (HE-C)</Bullet_AntiGrainRocket.label>
-  <Bullet_BGM71_HEAT.label>ракета BGM-71 TOW (HEAT)</Bullet_BGM71_HEAT.label>
+  <Bullet_AntiGrainRocket.label>заряженная ракета (HE-C)</Bullet_AntiGrainRocket.label>
+  <Bullet_BGM71_HEAT.label>Ракета BGM-71 TOW (HEAT)</Bullet_BGM71_HEAT.label>
   <Bullet_Badger_MainTurret.label>противопехотный снаряд</Bullet_Badger_MainTurret.label>
   <Bullet_BlasterZeon.label>импульс бластера Зеона</Bullet_BlasterZeon.label>
   <Bullet_Bulldog_MainTurret.label>фугасный снаряд</Bullet_Bulldog_MainTurret.label>
@@ -259,10 +259,10 @@
   <Bullet_CannonBall_Solid_HMC.label>пушечное ядро (сплошное)</Bullet_CannonBall_Solid_HMC.label>
   <Bullet_ChargeMortarShell.label>91-мм импульсный минометный снаряд (HE)</Bullet_ChargeMortarShell.label>
   <Bullet_GaussCharged.label>выстрел зарядом Гаусса</Bullet_GaussCharged.label>
-  <Bullet_IgufSniper_67x29mm_AP.label>Снайперская пуля 6.7x29mm Mag (AP)</Bullet_IgufSniper_67x29mm_AP.label>
-  <Bullet_IgufSniper_67x29mm_EMP.label>Снайперская пуля 6.7x29mm Mag (EMP)</Bullet_IgufSniper_67x29mm_EMP.label>
-  <Bullet_Iguf_67x29mm_AP.label>пуля 6,7×29 мм Mag (AP)</Bullet_Iguf_67x29mm_AP.label>
-  <Bullet_Iguf_67x29mm_EMP.label>пуля 6,7×29 мм Mag (EMP)</Bullet_Iguf_67x29mm_EMP.label>
+  <Bullet_IgufSniper_67x29mm_AP.label>6.7x29mm mag снайперская пуля (AP)</Bullet_IgufSniper_67x29mm_AP.label>
+  <Bullet_IgufSniper_67x29mm_EMP.label>6.7x29mm mag снайперская пуля (EMP)</Bullet_IgufSniper_67x29mm_EMP.label>
+  <Bullet_Iguf_67x29mm_AP.label>пуля 6,7×29 мм «Магнум» (AP)</Bullet_Iguf_67x29mm_AP.label>
+  <Bullet_Iguf_67x29mm_EMP.label>пуля 6,7×29 мм «Магнум» (EMP)</Bullet_Iguf_67x29mm_EMP.label>
   <Bullet_Incinerator_Burst_Bioferrite.label>струя химтоплива с биоферритом</Bullet_Incinerator_Burst_Bioferrite.label>
   <Bullet_Incinerator_Burst_Napalm.label>струя загущённого химтоплива</Bullet_Incinerator_Burst_Napalm.label>
   <Bullet_Incinerator_Burst_Prometheum.label>струя загущённого прометея</Bullet_Incinerator_Burst_Prometheum.label>
@@ -276,9 +276,9 @@
   <Bullet_MoltenSlag.label>расплавленный шлак</Bullet_MoltenSlag.label>
   <Bullet_Nail.label>гвоздь</Bullet_Nail.label>
   <Bullet_Nail_HV.label>гвоздь</Bullet_Nail_HV.label>
-  <Bullet_PrometheumRocket.label>зажигательная ракета (ICP)</Bullet_PrometheumRocket.label>
+  <Bullet_PrometheumRocket.label>заряженная ракета (ICP)</Bullet_PrometheumRocket.label>
   <Bullet_Roadkill_MainTurret.label>фугасный снаряд</Bullet_Roadkill_MainTurret.label>
-  <Bullet_ThermobaricRocket.label>противобункерная ракета (BB)</Bullet_ThermobaricRocket.label>
+  <Bullet_ThermobaricRocket.label>заряженная ракета (BB)</Bullet_ThermobaricRocket.label>
   <Bullet_ThermobaricRocket_ASA.label>термобарический суббоеприпас ракеты</Bullet_ThermobaricRocket_ASA.label>
   <Bullet_ThermobaricRocket_ASB.label>термобарический суббоеприпас ракеты</Bullet_ThermobaricRocket_ASB.label>
   <Bullet_XcomLaser.label>Лазерный луч</Bullet_XcomLaser.label>
@@ -290,7 +290,7 @@
   <BurstLasergun.tools.barrel.label>ствол</BurstLasergun.tools.barrel.label>
   <BurstLasergun.tools.muzzle.label>дуло</BurstLasergun.tools.muzzle.label>
   <BurstLasergun.tools.stock.label>приклад</BurstLasergun.tools.stock.label>
-  <CE_DisruptorFlareSmall.label>ракета-дизраптор</CE_DisruptorFlareSmall.label>
+  <CE_DisruptorFlareSmall.label>сигнальная ракета подавления</CE_DisruptorFlareSmall.label>
   <CE_FlareGun.tools.barrel.label>ствол</CE_FlareGun.tools.barrel.label>
   <CE_Weapon_GrenadeFirefoam.tools.Body.label>Корпус</CE_Weapon_GrenadeFirefoam.tools.Body.label>
   <CE_Weapon_GrenadeFlashbang.tools.Body.label>Корпус</CE_Weapon_GrenadeFlashbang.tools.Body.label>
@@ -332,7 +332,7 @@
   <CONN_EnergyLink.label>энергетическая связь</CONN_EnergyLink.label>
   <CONN_Exoskeleton.description>Бронированный экзоскелет для всего тела. Вживление крайне опасно для пациента, но результат того стоит. Броня срастается с тканями и костями, многократно повышая защиту и стойкость организма. (Имплантат)</CONN_Exoskeleton.description>
   <CONN_Exoskeleton.label>экзоскелетная броня</CONN_Exoskeleton.label>
-  <CONN_FlashLight.description>Фонарик у уха, освещающий путь в темноте. (Имплантат)</CONN_FlashLight.description>
+  <CONN_FlashLight.description>Фонарик у уха, освещающий путь в темноте. (Имплант)</CONN_FlashLight.description>
   <CONN_FlashLight.label>фонарик</CONN_FlashLight.label>
   <CONN_Greenthumb.description>Бионический модуль для фермеров, созданный для ускорения колонизации. Полностью заменяет большой палец руки и поддаётся тонкой настройке. Обучаемый нанокомпьютер с данными о флоре и фауне сканирует всё, что лежит на ладони. При сканировании и загрузке данных ноготь светится зелёным. (Протез)</CONN_Greenthumb.description>
   <CONN_Greenthumb.label>зелёный палец</CONN_Greenthumb.label>
@@ -342,7 +342,7 @@
   <CONN_IndependentEye.label>роботизированный глаз</CONN_IndependentEye.label>
   <CONN_LaserDetection.description>Лазерный сканер у уха обследует окрестности и выводит важные сведения на выдвижной экран перед глазом. Значительно улучшает зрение, а автоматические метки помогают быстрее замечать цели. (Имплантат)</CONN_LaserDetection.description>
   <CONN_LaserDetection.label>лазерный детектор</CONN_LaserDetection.label>
-  <CONN_Lionheart.description>Усовершенствованное искусственное сердце с инъекторами адреналина и адаптивной боевой системой. (Протез)</CONN_Lionheart.description>
+  <CONN_Lionheart.description>Усовершенствованное искусственное сердце с инъекторами адреналина и адаптивной боевой системой. (Замена)</CONN_Lionheart.description>
   <CONN_Lionheart.label>львиное сердце</CONN_Lionheart.label>
   <CONN_Mote_MoteFlashLight.label>Частица</CONN_Mote_MoteFlashLight.label>
   <CONN_Mote_MoteFlashLightRed.label>Частица</CONN_Mote_MoteFlashLightRed.label>
@@ -361,7 +361,7 @@
   <CONN_PowerArms.description>Боевой протез плеча с механической кистью и оружейной платформой на сервоприводах. Многократно увеличивает силу владельца. (Протез)</CONN_PowerArms.description>
   <CONN_PowerArms.label>силовая рука</CONN_PowerArms.label>
   <CONN_Reconditioner.description>Нанороботы изменят клетки мозга и сотрут долговременную память. По сути, они создадут для человека новую жизнь, которую он будет считать настоящей.</CONN_Reconditioner.description>
-  <CONN_Reconditioner.label>инъектор для стирания памяти</CONN_Reconditioner.label>
+  <CONN_Reconditioner.label>ремонтник</CONN_Reconditioner.label>
   <CONN_SensoricEarside.description>Заменяет ухо чувствительным слуховым датчиком с системой захвата целей. Позволяет издалека услышать даже падение иголки. (Протез)</CONN_SensoricEarside.description>
   <CONN_SensoricEarside.label>сенсорная ушная раковина</CONN_SensoricEarside.label>
   <CONN_Shadowrunner.description>Механическое лёгкое очищает вдыхаемый воздух от токсинов и загрязнений. Изначально его создали для работы в зонах биологической опасности. Позднее добавили управляемую систему выпуска дыма, позволяющую владельцу скрыться из виду. (Протез)</CONN_Shadowrunner.description>
@@ -370,7 +370,7 @@
   <CONN_TraitGiver.label>генератор черт характера</CONN_TraitGiver.label>
   <CONN_Zoom.description>Усовершенствованный искусственный глаз. Биогелевая нервная связь, процессор предварительной обработки сигналов, модуль самовосстановления, широкоспектральные датчики и передатчик синаптических импульсов позволяют ему почти во всём превосходить естественный глаз. Экспериментальный нейроинтерфейс позволяет мысленно приближать и отдалять изображение. (Протез)</CONN_Zoom.description>
   <CONN_Zoom.label>оптический зум</CONN_Zoom.label>
-  <Cannon_HMC.description>Пушка с расчётом, способная перебрасывать снаряды через головы противников.</Cannon_HMC.description>
+  <Cannon_HMC.description>Пилотируемая пушка, которая может бросать снаряды над головой противника.</Cannon_HMC.description>
   <Cannon_HMC.label>Пушка</Cannon_HMC.label>
   <Caribou.tools.antlers.label>ветвистые рога</Caribou.tools.antlers.label>
   <CastIronium.description>Чугуний — группа сплавов железа и углерода с содержанием углерода свыше 9000%.</CastIronium.description>
@@ -385,9 +385,9 @@
   <ColossusToad.tools.bite.label>укус</ColossusToad.tools.bite.label>
   <CombatExtended_MechAmmoBeacon.description>При активации этого маяка рядом приземляются капсулы с боеприпасами для механоидов.</CombatExtended_MechAmmoBeacon.description>
   <CombatExtended_MechAmmoBeacon.label>маяк снабжения механоидов</CombatExtended_MechAmmoBeacon.label>
-  <ComponentArchotech_HMC.description>Передовые вычислительные и управляющие энергией механизмы, миниатюризированные и упрочнённые для самых требовательных задач.</ComponentArchotech_HMC.description>
-  <ComponentArchotech_HMC.label>архотехнологический компонент</ComponentArchotech_HMC.label>
-  <CosmicRAD.description>Источник радиации</CosmicRAD.description>
+  <ComponentArchotech_HMC.description>Передовые вычислительные и энергетические механизмы, миниатюризированные и закаленные для самых требовательных приложений.</ComponentArchotech_HMC.description>
+  <ComponentArchotech_HMC.label>археотехнический компонент</ComponentArchotech_HMC.label>
+  <CosmicRAD.description>Щелкунчик</CosmicRAD.description>
   <Cow.tools.horns.label>рога</Cow.tools.horns.label>
   <Crate_Cannon_HMC.description>Комплект для постройки пушки с расчётом, способной перебрасывать снаряды через головы противников.</Crate_Cannon_HMC.description>
   <Crate_Cannon_HMC.label>Ящик с пушками</Crate_Cannon_HMC.label>
@@ -402,7 +402,7 @@
   <EQcounter.description>Счётчик</EQcounter.description>
   <Edritium.description>Эдритий — светящийся розоватый сплав, выплавленный из чистых «ёдрит», «да как так», «это нечестно» и «я же нажал». Невероятно прочен, но легко загорается, взрывоопасен и выделяет много тепла.</Edritium.description>
   <Edritium.label>сплав эдрития</Edritium.label>
-  <EdritiumGenerator.description>Современная электростанция, которая производит электричество. Может быть заправлена только эдритием.</EdritiumGenerator.description>
+  <EdritiumGenerator.description>Современная электростанция, которая производит электричество. Может быть заправлена только Эдритием.</EdritiumGenerator.description>
   <EdritiumGenerator.label>генератор на эдритии</EdritiumGenerator.label>
   <ElephantTusk.tools.handle.label>рукоять</ElephantTusk.tools.handle.label>
   <Elk.tools.antlers.label>ветвистые рога</Elk.tools.antlers.label>
@@ -432,8 +432,8 @@
   <Fragment_Charged_HMC.label>заряженные осколки</Fragment_Charged_HMC.label>
   <Fragment_EMP_HMC.label>ЭМИ-осколки</Fragment_EMP_HMC.label>
   <Fragment_Medium.label>средние осколки</Fragment_Medium.label>
-  <FueledPowerCellGrav.description>Небольшой и не очень эффективный источник энергии для гравикораблей. На современных кораблях обеспечивает прежде всего работу основных систем в чрезвычайных ситуациях. Выделяет немного тепла.\nМаксимальная мощность — 1 000 Вт.</FueledPowerCellGrav.description>
-  <FueledPowerCellGrav.label>топливный силовой элемент</FueledPowerCellGrav.label>
+  <FueledPowerCellGrav.description>Небольшой и не очень эффективный источник энергии для гравилётов. На современных кораблях обеспечивает прежде всего работу основных систем в чрезвычайных ситуациях. Выделяет немного тепла.\nМаксимальная мощность — 1 000 Вт.</FueledPowerCellGrav.description>
+  <FueledPowerCellGrav.label>заправленный силовой элемент</FueledPowerCellGrav.label>
   <Fungicine.description>Набор средневекового лекаря. Содержит целебные грибы, инструменты для наложения швов и вправления костей, диагностические приспособления, перевязочные материалы и различные растворы.</Fungicine.description>
   <Fungicine.label>Фунгицин</Fungicine.label>
   <G11GFLver.description>Оружие древнего мира с любопытной конструкцией и типом боеприпасов. Очень хорошие ёмкость магазина, точность и скорострельность.</G11GFLver.description>
@@ -448,11 +448,11 @@
   <GlassMonitorLarge.label>плоскоэкранный телевизор</GlassMonitorLarge.label>
   <GoldCoin.description>Как бы вы ни относились к Империи, силу её монет трудно отрицать. Их ценность обеспечена серебром и золотом, из которых они сделаны, и множеством имперских товаров. Купить их может даже вежливый варвар, если катафрактарии не обратят его в кучку пепла ещё на подходе к торговому посту.</GoldCoin.description>
   <GoldCoin.label>золотая императорская монета</GoldCoin.label>
-  <GravshipWindow.description>Прочная герметичная прозрачная стена. Удерживает кислород внутри корабля в космическом вакууме. Крепится непосредственно к основанию гравикорабля, поэтому построить её можно только на борту.</GravshipWindow.description>
+  <GravshipWindow.description>Прочная герметичная прозрачная стена. Удерживает кислород внутри корабля в космическом вакууме. Крепится непосредственно к основанию гравилёта, поэтому построить её можно только на борту.</GravshipWindow.description>
   <GravshipWindow.label>иллюминатор</GravshipWindow.label>
   <Gun_6P62_HMC.description>Оружие древнего мира. Экспериментальный крупнокалиберный ручной пулемёт с магазинным питанием под патрон 12,7х108 мм. Предназначен для борьбы с легкобронированными целями, транспортными средствами и низколетящими бегемотами.</Gun_6P62_HMC.description>
   <Gun_6P62_HMC.label>Пулемёт 6П62</Gun_6P62_HMC.label>
-  <Gun_700NE_HMC.description>Древняя охотничья винтовка крупного калибра. Плохая дальность, точность, скорострельность, но очень хорошая мощность.</Gun_700NE_HMC.description>
+  <Gun_700NE_HMC.description>Древняя охотничья винтовка высокого калибра. Плохая дальность, точность, скорострельность, но очень хорошая мощность.</Gun_700NE_HMC.description>
   <Gun_700NE_HMC.label>винтовка .700 Nitro Express</Gun_700NE_HMC.label>
   <Gun_AEK971R.description>Оружие древнего мира с хорошей скорострельностью и точностью.</Gun_AEK971R.description>
   <Gun_AEK971R.label>АЕК-971</Gun_AEK971R.label>
@@ -470,8 +470,8 @@
   <Gun_AK74M_HMC.label>АК74М</Gun_AK74M_HMC.label>
   <Gun_AKS74U.description>АКС-74У (буква «У» означает «укороченный») разработали в конце 1970-х годов на основе автомата АКС-74. АКС-74У предназначался как личное оборонительное оружие для экипажей танков, вертолётов и другой техники, артиллерийских расчётов, а также для сил специальных операций. АКС-74У по габаритам и эффективной дальности сопоставим с обычным пистолетом-пулемётом, при этом сохраняет преимущество автоматных патронов и магазинов. Средний урон и скорострельность, малая дальность, плохая точность.</Gun_AKS74U.description>
   <Gun_AKS74U.label>АКС-74У</Gun_AKS74U.label>
-  <Gun_AN94A.description>Оружие древнего мира с хорошими характеристиками и уникальной скорострельностью.</Gun_AN94A.description>
-  <Gun_AN94A.label>АН-94</Gun_AN94A.label>
+  <Gun_AN94A.description>Оружие древнего мира с хорошей статистикой и скоростью стрельбы.</Gun_AN94A.description>
+  <Gun_AN94A.label>Ан-94</Gun_AN94A.label>
   <Gun_ATR.tools.barrel.label>ствол</Gun_ATR.tools.barrel.label>
   <Gun_ATR.tools.muzzle.label>дуло</Gun_ATR.tools.muzzle.label>
   <Gun_ATR.tools.stock.label>приклад</Gun_ATR.tools.stock.label>
@@ -507,16 +507,16 @@
   <Gun_BoltActionRifle_Unique.tools.muzzle.label>дуло</Gun_BoltActionRifle_Unique.tools.muzzle.label>
   <Gun_CK901_HMC.description>Colt CK-901 представляет собой гибрид AR-AK с прямым отводом газов под патрон 7,62x39 мм. Высокий урон, хорошая скорострельность, средняя дальность и точность.</Gun_CK901_HMC.description>
   <Gun_CK901_HMC.label>Карабин Кольт CK-901</Gun_CK901_HMC.label>
-  <Gun_Cannon_HMC.description>Пушка с расчётом, способная перебрасывать снаряды через головы противников.</Gun_Cannon_HMC.description>
+  <Gun_Cannon_HMC.description>Пилотируемая пушка, которая может бросать снаряды над головой противника.</Gun_Cannon_HMC.description>
   <Gun_Cannon_HMC.label>Пушечное оружие</Gun_Cannon_HMC.label>
   <Gun_ChainShotgun.tools.muzzle.label>дуло</Gun_ChainShotgun.tools.muzzle.label>
   <Gun_ChainShotgun_Unique.tools.muzzle.label>дуло</Gun_ChainShotgun_Unique.tools.muzzle.label>
   <Gun_ChargeRifle.tools.muzzle.label>дуло</Gun_ChargeRifle.tools.muzzle.label>
   <Gun_ChargeRifle_Unique.tools.muzzle.label>дуло</Gun_ChargeRifle_Unique.tools.muzzle.label>
   <Gun_DVL10M1Saboteur.description>Лёгкая модульная тактическая снайперская винтовка спецназа для бесшумной стрельбы.\nКалибр .40 Lobaev Whisper</Gun_DVL10M1Saboteur.description>
-  <Gun_DVL10M1Saboteur.label>Снайперская винтовка DVL-10 M1 «Диверсант»</Gun_DVL10M1Saboteur.label>
+  <Gun_DVL10M1Saboteur.label>DVL-10 M1 «Саботажник» Снайперская винтовка</Gun_DVL10M1Saboteur.label>
   <Gun_DoomsDayLauncher_HMC.description>Мини-артиллерия для создания мини-апокалипсиса. Создана механоидами.</Gun_DoomsDayLauncher_HMC.description>
-  <Gun_DoomsDayLauncher_HMC.label>Установка механоидов «Судный день» — «Бабаха»</Gun_DoomsDayLauncher_HMC.label>
+  <Gun_DoomsDayLauncher_HMC.label>Механизированная установка «Судный день» — «Бабаха»</Gun_DoomsDayLauncher_HMC.label>
   <Gun_Dvustvolka.description>Простая двустволка.</Gun_Dvustvolka.description>
   <Gun_Dvustvolka.label>Двустволка</Gun_Dvustvolka.label>
   <Gun_EnergyGPMG_HMC.description>Энергетический пулемёт на четырёхопорном станке.</Gun_EnergyGPMG_HMC.description>
@@ -556,11 +556,11 @@
   <Gun_LAW.tools.barrel.label>ствол</Gun_LAW.tools.barrel.label>
   <Gun_LWMMG_HMC.description>Легкий средний пулемет</Gun_LWMMG_HMC.description>
   <Gun_LWMMG_HMC.label>единый пулемёт LWMMG .338</Gun_LWMMG_HMC.label>
-  <Gun_LWMMGmounted_HMC.description>Единый пулемёт LWMMG на треноге.</Gun_LWMMGmounted_HMC.description>
+  <Gun_LWMMGmounted_HMC.description>LWMMG GPMG установлен на штативе.</Gun_LWMMGmounted_HMC.description>
   <Gun_LWMMGmounted_HMC.label>единый пулемёт LWMMG</Gun_LWMMGmounted_HMC.label>
   <Gun_M200_HMC.description>Оружие древнего мира. Внушительная дальнобойная винтовка с продольно-скользящим затвором. Хорошая точность и дальность, но низкая скорострельность.\nКалибр — .408 Cheyenne Tactical</Gun_M200_HMC.description>
-  <Gun_M200_HMC.label>Снайперская винтовка M200 «Интервенция»</Gun_M200_HMC.label>
-  <Gun_M24SR.description>Оружие древнего мира. Величественная сверхдальнобойная винтовка с продольно-скользящим затвором. Хорошая точность и дальность стрельбы, но низкая скорострельность.</Gun_M24SR.description>
+  <Gun_M200_HMC.label>M200 «Интервенция» Снайперская винтовка</Gun_M200_HMC.label>
+  <Gun_M24SR.description>Оружие древнего мира. Величественная винтовка с затвором большой дальности. Хорошая точность и дальность стрельбы, но низкая скорострельность.</Gun_M24SR.description>
   <Gun_M24SR.label>Снайперская винтовка M24A3</Gun_M24SR.label>
   <Gun_M37A2_USCM.tools.barrel.label>ствол</Gun_M37A2_USCM.tools.barrel.label>
   <Gun_M37A2_USCM.tools.muzzle.label>дуло</Gun_M37A2_USCM.tools.muzzle.label>
@@ -636,7 +636,7 @@
   <Gun_RPG.tools.barrel.label>ствол</Gun_RPG.tools.barrel.label>
   <Gun_RPK74M_HMC.description>Пулеметная версия АК74М с удлиненным стволом, биподом и четырехрядным магазином с 60 патронами.</Gun_RPK74M_HMC.description>
   <Gun_RPK74M_HMC.label>РПК-74М</Gun_RPK74M_HMC.label>
-  <Gun_RSH12s.description>Револьвер крупного калибра.</Gun_RSH12s.description>
+  <Gun_RSH12s.description>Револьвер высокого калибра.</Gun_RSH12s.description>
   <Gun_RSH12s.label>РШ-12</Gun_RSH12s.label>
   <Gun_RT20_HMC.description>Оружие древнего мира. Крупнокалиберная винтовка с продольно-скользящим затвором. Хорошие повреждения и дальность стрельбы, очень низкая скорострельность.</Gun_RT20_HMC.description>
   <Gun_RT20_HMC.label>крупнокалиберная винтовка RT-20</Gun_RT20_HMC.label>
@@ -646,7 +646,7 @@
   <Gun_Revolver.tools.muzzle.label>дуло</Gun_Revolver.tools.muzzle.label>
   <Gun_Revolver_Unique.tools.muzzle.label>дуло</Gun_Revolver_Unique.tools.muzzle.label>
   <Gun_RocketLance.tools.barrel.label>ствол</Gun_RocketLance.tools.barrel.label>
-  <Gun_SA58_HMC.description>Оружие древнего мира для специалистов по операциям (OSW). Хорошие повреждения, средняя дальность, точность и скорость стрельбы.</Gun_SA58_HMC.description>
+  <Gun_SA58_HMC.description>Оружие специалиста по операциям в древнем мире (OSW). Хорошие повреждения, средняя дальность, точность и скорость стрельбы.</Gun_SA58_HMC.description>
   <Gun_SA58_HMC.label>Винтовка DSA SA58</Gun_SA58_HMC.label>
   <Gun_SCAR_H.tools.barrel.label>ствол</Gun_SCAR_H.tools.barrel.label>
   <Gun_SCAR_H.tools.muzzle.label>дуло</Gun_SCAR_H.tools.muzzle.label>
@@ -654,12 +654,12 @@
   <Gun_SG553Gun.tools.barrel.label>ствол</Gun_SG553Gun.tools.barrel.label>
   <Gun_SG553Gun.tools.muzzle.label>дуло</Gun_SG553Gun.tools.muzzle.label>
   <Gun_SG553Gun.tools.stock.label>приклад</Gun_SG553Gun.tools.stock.label>
-  <Gun_SKS.description>Древний карабин. Вероятно, его вытащили из какого-то подвала. Хорошая дальность, хорошая мощность, низкая скорострельность.</Gun_SKS.description>
+  <Gun_SKS.description>Древний карабин, вероятно, вытащили из подвала где-то. Хорошая дальность, хорошая мощность, низкая скорострельность.</Gun_SKS.description>
   <Gun_SKS.label>SKS</Gun_SKS.label>
   <Gun_SV98SR.description>Оружие древнего мира. Старая, но всё ещё исправная сверхдальнобойная винтовка с продольно-скользящим затвором. Высокая точность и большая дальность сочетаются с низкой скорострельностью.</Gun_SV98SR.description>
   <Gun_SV98SR.label>Снайперская винтовка SV-98</Gun_SV98SR.label>
   <Gun_SVLK14C_HMC.description>Оружие древнего мира. Внушительная дальнобойная винтовка с продольно-скользящим затвором. Хорошая точность и дальность, но низкая скорострельность.\nКалибр — .408 Cheyenne Tactical</Gun_SVLK14C_HMC.description>
-  <Gun_SVLK14C_HMC.label>Снайперская винтовка СВЛК-14С «Сумрак»</Gun_SVLK14C_HMC.label>
+  <Gun_SVLK14C_HMC.label>СВЛК-14С «Сумерки» Снайперская винтовка</Gun_SVLK14C_HMC.label>
   <Gun_Saiga12k.description>Полуавтоматический дробовик. Стреляет очередями, умеренно точен на дистанциях чуть меньше винтовочных и наносит высокий урон.</Gun_Saiga12k.description>
   <Gun_Saiga12k.label>Сайга-12К</Gun_Saiga12k.label>
   <Gun_SawGun.tools.barrel.label>ствол</Gun_SawGun.tools.barrel.label>
@@ -690,13 +690,13 @@
   <Gun_VSSK.description>Крупнокалиберная снайперская винтовка спецназа ВССК «Выхлоп».</Gun_VSSK.description>
   <Gun_VSSK.label>ВССК «Выхлоп»</Gun_VSSK.label>
   <Gun_VTC9_HMC.description>Древний универсальный тактический карабин. Может использовать любые 9-мм боеприпасы. Хорошо подходит для охоты. Из-за особенностей конструкции несовместим со специальными боеприпасами (например, SH или HESH).</Gun_VTC9_HMC.description>
-  <Gun_VTC9_HMC.label>карабин VTC-9m</Gun_VTC9_HMC.label>
+  <Gun_VTC9_HMC.label>VTC-9m карабин</Gun_VTC9_HMC.label>
   <Gun_VersatileCarbine_HMC.description>Древний карабин. Может использовать любые 5-мм боеприпасы. Средняя дальность, мощность и скорострельность.</Gun_VersatileCarbine_HMC.description>
   <Gun_VersatileCarbine_HMC.label>Универсальный 5-мм карабин</Gun_VersatileCarbine_HMC.label>
   <Gun_Vintorez.description>Снайперская винтовка спецназа ВСС «Винторез».</Gun_Vintorez.description>
   <Gun_Vintorez.label>ВСС «Винторез»</Gun_Vintorez.label>
   <Gun_XM25_HMC.description>Система поражения целей за укрытиями (CDTE).</Gun_XM25_HMC.description>
-  <Gun_XM25_HMC.label>XM-25 CDTE</Gun_XM25_HMC.label>
+  <Gun_XM25_HMC.label>ХМ-25 CDTE</Gun_XM25_HMC.label>
   <Gun_lightmechblaster.tools.barrel.label>ствол</Gun_lightmechblaster.tools.barrel.label>
   <Gun_mechheavylaser.tools.barrel.label>ствол</Gun_mechheavylaser.tools.barrel.label>
   <Gun_mechlaser.tools.barrel.label>ствол</Gun_mechlaser.tools.barrel.label>
@@ -706,7 +706,7 @@
   <HMCDoubleSpacerBed.label>кровать космической эры</HMCDoubleSpacerBed.label>
   <HMCSpacerBed.description>Уютный матрас с простынями на металлическом каркасе.</HMCSpacerBed.description>
   <HMCSpacerBed.label>кровать космической эры</HMCSpacerBed.label>
-  <HMC_AVT40gun.description>Оружие древнего мира. Вероятно, его вытащили из какого-то подвала. Хорошая дальность, хорошая мощность, хорошая скорострельность.</HMC_AVT40gun.description>
+  <HMC_AVT40gun.description>Оружие древнего мира, вероятно, вытащили из подвала где-то. Хорошая дальность, хорошая мощность, хорошая скорострельность.</HMC_AVT40gun.description>
   <HMC_AVT40gun.label>АВТ-40</HMC_AVT40gun.label>
   <HMC_Apparel_Tribal_LA.description>Гибкая кожаная броня средней толщины из квадратных лоскутов выделанной шкуры. Её носят под меховым плащом или паркой. Не стесняет движений и достаточно хорошо защищает в небольших стычках.</HMC_Apparel_Tribal_LA.description>
   <HMC_Apparel_Tribal_LA.label>Кожаная броня</HMC_Apparel_Tribal_LA.label>
@@ -718,9 +718,9 @@
   <HMC_Bubble.label>пузырь</HMC_Bubble.label>
   <HMC_CE_Helmet_Bascinet.description>Средневековый шлем, полностью закрывающий голову. Даёт некоторую защиту, но ограничивает обзор и тем самым снижает точность атак.</HMC_CE_Helmet_Bascinet.description>
   <HMC_CE_Helmet_Bascinet.label>Бацинет</HMC_CE_Helmet_Bascinet.label>
-  <HMC_CS_Tribal_Facility.description>Важное место для хранения важных документов о важных экспериментах, необходимых для важных исследований важных технологий. Рядом с племенным исследовательским столом немного ускоряет исследования. Лёгкая прохлада хладокамней усиливает эффект.\n\nЭффект суммируется до 3 раз.</HMC_CS_Tribal_Facility.description>
+  <HMC_CS_Tribal_Facility.description>Важное место для хранения важных документов о важных экспериментах, необходимых для важных исследований важных технологий. Рядом с племенным исследовательским столом немного ускоряет исследования. Лёгкая прохлада холодных камней усиливает эффект.\n\nЭффект суммируется до 3 раз.</HMC_CS_Tribal_Facility.description>
   <HMC_CS_Tribal_Facility.label>племенная прикроватная тумба из хладокамня</HMC_CS_Tribal_Facility.label>
-  <HMC_Chebupek.description>Свежий, сытный жареный чебупек. Пека.</HMC_Chebupek.description>
+  <HMC_Chebupek.description>Свежий, сытный жареный чебупек.</HMC_Chebupek.description>
   <HMC_Chebupek.label>Чебупек</HMC_Chebupek.label>
   <HMC_EggPenguinFertilized.description>Оплодотворённое яйцо пингвина. Если всё пойдёт хорошо, из него вылупится пингвинёнок. Яйцо можно съесть сырым, но лучше приготовить.</HMC_EggPenguinFertilized.description>
   <HMC_EggPenguinFertilized.label>яйцо пингвина (оплод.)</HMC_EggPenguinFertilized.label>
@@ -780,7 +780,7 @@
   <HMC_Gun_ScatterLaser.label>рассеивающий лазер X4</HMC_Gun_ScatterLaser.label>
   <HMC_Gun_Totem.description>Таинственное устройство, стреляющее стрелами во врагов. Им управляет дух ваших предков.</HMC_Gun_Totem.description>
   <HMC_Gun_Totem.label>метательная система тотема</HMC_Gun_Totem.label>
-  <HMC_HighTechNorbal_Axe.description>Очень-очень мощный топор, способный разрезать даже картон из картония. Будущие технологии наделили его шокирующими способностями.</HMC_HighTechNorbal_Axe.description>
+  <HMC_HighTechNorbal_Axe.description>Очень очень мощный топор, способный разрезать даже картон картония. Будущие технологии наделили его шокирующими способностями.</HMC_HighTechNorbal_Axe.description>
   <HMC_HighTechNorbal_Axe.label>силовой топор</HMC_HighTechNorbal_Axe.label>
   <HMC_HighTechNorbal_Bascinet.description>Усовершенствованный бацинет из высокотехнологичных материалов.</HMC_HighTechNorbal_Bascinet.description>
   <HMC_HighTechNorbal_Bascinet.label>Высокотехнологичный бацинет Норбала</HMC_HighTechNorbal_Bascinet.label>
@@ -804,12 +804,12 @@
   <HMC_HighTechNorbal_Topfhelm.label>Силовой топфхельм</HMC_HighTechNorbal_Topfhelm.label>
   <HMC_HighTechNorbal_ZeusHammer.description>Мощный силовой молот, способный одним ударом раздробить череп. Благодаря технологиям будущего поражает ещё и электрическим разрядом.</HMC_HighTechNorbal_ZeusHammer.description>
   <HMC_HighTechNorbal_ZeusHammer.label>силовой молот</HMC_HighTechNorbal_ZeusHammer.label>
-  <HMC_HomunculusClaws.description>Заменяет убирающиеся когти или руки когтями гомункула.</HMC_HomunculusClaws.description>
+  <HMC_HomunculusClaws.description>Заменяет убирающиеся когти или руки гомункулезными.</HMC_HomunculusClaws.description>
   <HMC_HomunculusClaws.label>Когти гомункула</HMC_HomunculusClaws.label>
   <HMC_Iguf_Armour.description>Усовершенствованная полисиловая броня из очень редких высокотехнологичных материалов.</HMC_Iguf_Armour.description>
   <HMC_Iguf_Armour.label>Полисиловая броня I.G.U.F.</HMC_Iguf_Armour.label>
   <HMC_Iguf_Bascinet.description>Усовершенствованный полисиловой бацинет из очень редких высокотехнологичных материалов.</HMC_Iguf_Bascinet.description>
-  <HMC_Iguf_Bascinet.label>Полисиловой бацинет I.G.U.F.</HMC_Iguf_Bascinet.label>
+  <HMC_Iguf_Bascinet.label>Бацинет I.G.U.F. с усилением</HMC_Iguf_Bascinet.label>
   <HMC_Iguf_Helmet.description>Усовершенствованный полисиловой шлем из очень редких высокотехнологичных материалов.</HMC_Iguf_Helmet.description>
   <HMC_Iguf_Helmet.label>Полисиловой шлем I.G.U.F.</HMC_Iguf_Helmet.label>
   <HMC_Iguf_MagMarksmanRifle.description>Оружие предтеч. Исключительно точная марксманская винтовка, пробивающая почти любую броню.\n\nИз-за архотехнологических компонентов воспроизвести её практически невозможно.</HMC_Iguf_MagMarksmanRifle.description>
@@ -821,7 +821,7 @@
   <HMC_Lion.description>Царь зверей — мускулистая кошка с широкой грудью, короткой мордой и роскошной гривой. Благодаря крупным размерам львы отлично проявляют себя в бою, несмотря на дикий нрав.</HMC_Lion.description>
   <HMC_Lion.label>лев</HMC_Lion.label>
   <HMC_MacAndCheese.description>Макароны с сыром... М-м-м!</HMC_MacAndCheese.description>
-  <HMC_MacAndCheese.label>макароны с сыром</HMC_MacAndCheese.label>
+  <HMC_MacAndCheese.label>Макароны с сыром</HMC_MacAndCheese.label>
   <HMC_MacroTurret_Crate.description>Комплект для постройки тяжёлой стационарной автоматической турели. Требуется электричество.</HMC_MacroTurret_Crate.description>
   <HMC_MacroTurret_Crate.label>ящик с макротурелью</HMC_MacroTurret_Crate.label>
   <HMC_MicroTurret_Crate.description>Комплект для постройки лёгкой стационарной автоматической турели. Требуется электричество.</HMC_MicroTurret_Crate.description>
@@ -844,7 +844,7 @@
   <HMC_MinifiedMicroTurretPlasma.label>плазменная сторожевая микротурель</HMC_MinifiedMicroTurretPlasma.label>
   <HMC_MinifiedMicroTurretShotgun.label>дробовая сторожевая микротурель</HMC_MinifiedMicroTurretShotgun.label>
   <HMC_MinifiedMicroTurretSniper.label>снайперская сторожевая микротурель</HMC_MinifiedMicroTurretSniper.label>
-  <HMC_MinifiedTotem.label>тотем предков</HMC_MinifiedTotem.label>
+  <HMC_MinifiedTotem.label>тотем предка</HMC_MinifiedTotem.label>
   <HMC_OneStackChest.description>Очень прочный сундук на одну стопку. Один сундук, чтобы править всеми.</HMC_OneStackChest.description>
   <HMC_OneStackChest.label>сундук на одну стопку</HMC_OneStackChest.label>
   <HMC_Parapet.description>Оборонительная каменная стена высотой по пояс.</HMC_Parapet.description>
@@ -867,7 +867,7 @@
   <HMC_Turret_MacroTurretCannon.label>пушечная сторожевая макротурель</HMC_Turret_MacroTurretCannon.label>
   <HMC_Turret_MacroTurretGrenade.description>Гранатомётная макротурель под управлением ИИ автоматически обстреливает ближайших врагов. Потребляемая мощность — 800 Вт.\nБоеприпасы — 40x46 мм граната.</HMC_Turret_MacroTurretGrenade.description>
   <HMC_Turret_MacroTurretGrenade.label>гранатомётная сторожевая макротурель</HMC_Turret_MacroTurretGrenade.label>
-  <HMC_Turret_MacroTurretMarksman.description>Высокоточная макротурель под управлением ИИ автоматически обстреливает ближайших врагов. Потребляемая мощность — 800 Вт.\nБоеприпасы — 14,5x114 мм.</HMC_Turret_MacroTurretMarksman.description>
+  <HMC_Turret_MacroTurretMarksman.description>Снайперская макротурель под управлением ИИ автоматически обстреливает ближайших врагов. Потребляемая мощность — 800 Вт.\nБоеприпасы — 14,5x114 мм.</HMC_Turret_MacroTurretMarksman.description>
   <HMC_Turret_MacroTurretMarksman.label>высокоточная сторожевая макротурель</HMC_Turret_MacroTurretMarksman.label>
   <HMC_Turret_MacroTurretPlasma.description>Плазменная макротурель под управлением ИИ автоматически обстреливает ближайших врагов. Потребляемая мощность — 1100 Вт.\nБоеприпасы — импульсный плазменный заряд.</HMC_Turret_MacroTurretPlasma.description>
   <HMC_Turret_MacroTurretPlasma.label>плазменная сторожевая макротурель</HMC_Turret_MacroTurretPlasma.label>
@@ -877,7 +877,7 @@
   <HMC_Turret_MacroTurretShotgun.label>дробовая сторожевая макротурель</HMC_Turret_MacroTurretShotgun.label>
   <HMC_Turret_MicroTurret.description>Микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 350 Вт.\nБоеприпасы — любые пистолетные патроны.</HMC_Turret_MicroTurret.description>
   <HMC_Turret_MicroTurret.label>сторожевая микротурель</HMC_Turret_MicroTurret.label>
-  <HMC_Turret_MicroTurretAMR.description>Улучшенная крупнокалиберная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 600 Вт.\nБоеприпасы — .408 CT, .50 BMG, 12,7x108 мм.</HMC_Turret_MicroTurretAMR.description>
+  <HMC_Turret_MicroTurretAMR.description>Улучшенная крупнокалиберная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 600 Вт.\nБоеприпасы — .408 CT, .50 BMG, 12.7x108mm.</HMC_Turret_MicroTurretAMR.description>
   <HMC_Turret_MicroTurretAMR.label>крупнокалиберная сторожевая микротурель</HMC_Turret_MicroTurretAMR.label>
   <HMC_Turret_MicroTurretAdvanced.description>Улучшенная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 600 Вт.\nБоеприпасы — .338 Lapua Magnum.</HMC_Turret_MicroTurretAdvanced.description>
   <HMC_Turret_MicroTurretAdvanced.label>высокоточная сторожевая микротурель</HMC_Turret_MicroTurretAdvanced.label>
@@ -887,7 +887,7 @@
   <HMC_Turret_MicroTurretCharged.label>импульсная сторожевая микротурель</HMC_Turret_MicroTurretCharged.label>
   <HMC_Turret_MicroTurretGrenade.description>Гранатомётная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 425 Вт.\nБоеприпасы — 25x40 мм граната.</HMC_Turret_MicroTurretGrenade.description>
   <HMC_Turret_MicroTurretGrenade.label>гранатомётная сторожевая микротурель</HMC_Turret_MicroTurretGrenade.label>
-  <HMC_Turret_MicroTurretGrenadeAdvanced.description>Улучшенная гранатомётная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 600 Вт.\nБоеприпасы — граната 30x29 мм.</HMC_Turret_MicroTurretGrenadeAdvanced.description>
+  <HMC_Turret_MicroTurretGrenadeAdvanced.description>Улучшенная гранатомётная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 600 Вт.\nБоеприпасы — граната 30х29 мм.</HMC_Turret_MicroTurretGrenadeAdvanced.description>
   <HMC_Turret_MicroTurretGrenadeAdvanced.label>улучшенная гранатомётная сторожевая микротурель</HMC_Turret_MicroTurretGrenadeAdvanced.label>
   <HMC_Turret_MicroTurretMagnetic.description>Магнитная микротурель под управлением ИИ автоматически обстреливает ближайших врагов. Её легко переносить. Потребляемая мощность — 675 Вт.</HMC_Turret_MicroTurretMagnetic.description>
   <HMC_Turret_MicroTurretMagnetic.label>магнитная сторожевая микротурель</HMC_Turret_MicroTurretMagnetic.label>
@@ -902,7 +902,7 @@
   <HMC_beaver.description>Обычный бобр.</HMC_beaver.description>
   <HMC_beaver.label>бобр</HMC_beaver.label>
   <HMC_fequila.description>Крепкий напиток из агавы и фекалий. На бутылке изображена, судя по всему, обнажённая и изрядно захмелевшая женщина-кошка. Одна орассанка открыла этот напиток и быстро довела рецепт до совершенства. Он стал очень популярен на Орассии и оброс множеством легенд.</HMC_fequila.description>
-  <HMC_fequila.label>фекила</HMC_fequila.label>
+  <HMC_fequila.label>Фекила</HMC_fequila.label>
   <HMH_Fragment_CatapultLarge.label>большие каменные осколки</HMH_Fragment_CatapultLarge.label>
   <HMH_Fragment_CatapultSmall.label>маленькие каменные осколки</HMH_Fragment_CatapultSmall.label>
   <HeavyLasergun.tools.barrel.label>ствол</HeavyLasergun.tools.barrel.label>
@@ -911,10 +911,10 @@
   <HighVoltageHidden.description>Скрытый высоковольтный кабель для передачи энергии от турбин к трансформаторам. Можно прокладывать под стенами и другими постройками.</HighVoltageHidden.description>
   <HighVoltageHidden.label>высоковольтный кабель (скрытый)</HighVoltageHidden.label>
   <Hippo.tools.bite.label>укус</Hippo.tools.bite.label>
-  <Hiveguardsman.description>Охранник улья — генетически модифицированный гигантский инсектоид размером с медведя, созданный для тяжёлой работы и сражений. Толстый хитиновый панцирь надёжно защищает его, а длинные клинки способны растерзать врага.</Hiveguardsman.description>
+  <Hiveguardsman.description>Страж улья — генетически модифицированный гигантский инсектоид размером с медведя, созданный для тяжёлой работы и сражений. Толстый хитиновый панцирь надёжно защищает его, а длинные клинки способны растерзать врага.</Hiveguardsman.description>
   <Hiveguardsman.label>охранник улья</Hiveguardsman.label>
   <Horse_Wooly.tools.head.label>голова</Horse_Wooly.tools.head.label>
-  <Ibex.tools.antlers.label>рога</Ibex.tools.antlers.label>
+  <Ibex.tools.antlers.label>ветвистые рога</Ibex.tools.antlers.label>
   <IceVortex.label>ледяной вихрь</IceVortex.label>
   <IgufFirmware.description>Небольшое устройство посылает электрические импульсы в мозг, немного повышая ясность сознания и подвижность.</IgufFirmware.description>
   <IgufFirmware.label>Прошивка I.G.U.F.</IgufFirmware.label>
@@ -925,7 +925,7 @@
   <KCSG_PowerConduit.description>Подземная связка кабелей для передачи электроэнергии.</KCSG_PowerConduit.description>
   <KCSG_PowerConduit.label>электрокабель</KCSG_PowerConduit.label>
   <Kartonium.description>Картоний — непрочный серо-коричневый волокнистый материал. Сделан буквально из дерьма и палок. Благодаря древесному углю превосходит по всем параметрам и дерьмо, и палки. Природное происхождение делает его отличным выбором для садоводов, но поселенцы ему всё равно не доверяют. Годится и как низкосортное топливо.</Kartonium.description>
-  <Kartonium.label>картоний</Kartonium.label>
+  <Kartonium.label>Картоний</Kartonium.label>
   <L85A2rifle.description>Оружие древнего мира с хорошими характеристиками и точным огнём. Переделано племенем индустриальных норбалов под патрон .303 British.</L85A2rifle.description>
   <LCcounter.description>Счётчик</LCcounter.description>
   <LCcounter.label>неустановленная грязь</LCcounter.label>
@@ -1015,7 +1015,7 @@
   <Mote_ShieldEmitterBurst.label>Частица</Mote_ShieldEmitterBurst.label>
   <Mote_Smoke_CannonSmall.label>дым</Mote_Smoke_CannonSmall.label>
   <Mote_Smoketrail.label>Частица</Mote_Smoketrail.label>
-  <NFRAD.description>Источник радиации</NFRAD.description>
+  <NFRAD.description>Щелкунчик</NFRAD.description>
   <NFcounter.description>Счётчик</NFcounter.description>
   <NSV_Crate_HMC.description>Комплект для постройки стационарной турели с оператором и пулемётом НСВ «Утёс» 12,7×108 мм.</NSV_Crate_HMC.description>
   <NSV_Crate_HMC.label>Ящик с пулемётом НСВ «Утёс» 12,7×108 мм</NSV_Crate_HMC.label>
@@ -1025,16 +1025,16 @@
   <Norbal_Scorpion.tools.limb.label>плечо</Norbal_Scorpion.tools.limb.label>
   <Norbal_Scorpion.tools.nock.label>зарубка для тетивы</Norbal_Scorpion.tools.nock.label>
   <Norbhammar.tools.Body.label>Корпус</Norbhammar.tools.Body.label>
-  <OZ14G.description>Короткая штурмовая винтовка ОЦ-14.</OZ14G.description>
-  <OZ14G.label>ОЦ-14 «Гроза-4»</OZ14G.label>
+  <OZ14G.description>Короткая штурмовая винтовка ОЗ-14.</OZ14G.description>
+  <OZ14G.label>Оз-14 Гроза-4</OZ14G.label>
   <Opticweave.description>Ткань с необычными оптическими свойствами. Давно исчезнувшие цивилизации меняли с её помощью траектории небесных тел. Позволяет усилить некоторые особые свойства высокотехнологичной одежды. Не горит.</Opticweave.description>
-  <Opticweave.label>оптоволокно</Opticweave.label>
+  <Opticweave.label>Оптоволокно</Opticweave.label>
   <OxidizedChemfuel.description>Летучее жидкое химическое топливо с окислителем для использования на орбите. Применяется для заправки ракет. Требует крайне осторожного обращения.</OxidizedChemfuel.description>
   <OxidizedChemfuel.label>окисленное химтопливо</OxidizedChemfuel.label>
   <PCcounter.description>Счётчик</PCcounter.description>
   <PCcounter.label>неустановленная грязь</PCcounter.label>
   <PandaBear.tools.head.label>голова</PandaBear.tools.head.label>
-  <PlaPlasteel.description>Высокотехнологичный строительный материал. Эта разновидность пластали уступает оригиналу в прочности, зато заметно дешевле и лучше подходит для стандартизации и массового производства. Особенности технологии, риск получить универсальный сплав и старые кузнечные традиции требуют вести выплавку в кузнице.</PlaPlasteel.description>
+  <PlaPlasteel.description>Высокотехнологичный строительный материал. Эта разновидность пластали уступает оригиналу в прочности, зато заметно дешевле и лучше подходит для стандартизации и массового производства. Особенности технологии, риск получить другой сплав и старые кузнечные традиции требуют вести выплавку в кузнице.</PlaPlasteel.description>
   <PlaPlasteel.label>сплав пластали</PlaPlasteel.label>
   <PoisonGland.label>ядовитая железа</PoisonGland.label>
   <Porcupine.tools.bite.label>укус</Porcupine.tools.bite.label>
@@ -1059,7 +1059,7 @@
   <RF_Gun_Deringer.tools.grip.label>рукоять</RF_Gun_Deringer.tools.grip.label>
   <RF_Gun_Deringer.tools.muzzle.label>дуло</RF_Gun_Deringer.tools.muzzle.label>
   <RF_Gun_EP.description>Эргономичный пистолет необычной формы, далёкой от прямоугольной. Хорошая точность и слабая отдача, но небольшой урон и чуть меньшая дальность.</RF_Gun_EP.description>
-  <RF_Gun_EP.label>энергетический пистолет R1 Pricker</RF_Gun_EP.label>
+  <RF_Gun_EP.label>R1 Pricker - энергетический пистолет</RF_Gun_EP.label>
   <RF_Gun_Galil.tools.barrel.label>ствол</RF_Gun_Galil.tools.barrel.label>
   <RF_Gun_GreaseGun.tools.barrel.label>ствол</RF_Gun_GreaseGun.tools.barrel.label>
   <RF_Gun_GreaseGun.tools.muzzle.label>дуло</RF_Gun_GreaseGun.tools.muzzle.label>
@@ -1095,18 +1095,18 @@
   <RF_Gun_XMeight.tools.stock.label>приклад</RF_Gun_XMeight.tools.stock.label>
   <RK_Gun_PP19Bizon.description>Лёгкий пистолет-пулемёт. Стреляет слабыми патронами быстрыми очередями по пять выстрелов на пистолетной дистанции.</RK_Gun_PP19Bizon.description>
   <RK_Gun_PP19Bizon.label>ПП-19 «Бизон-2-07»</RK_Gun_PP19Bizon.label>
-  <RK_Gun_SVCH.description>Старинная снайперская винтовка ограниченной серии. Отличная дальность, исключительная точность, очень высокий урон и очень низкая скорострельность.</RK_Gun_SVCH.description>
+  <RK_Gun_SVCH.description>Ограниченное издание старых снайперских винтовок. Отличная дальность, исключительная точность, очень высокий урон и очень низкая скорострельность.</RK_Gun_SVCH.description>
   <RK_Gun_SVCH.label>Снайперская винтовка SVCH</RK_Gun_SVCH.label>
   <RK_Gun_SVD.description>Древняя военная снайперская винтовка. Полуавтоматическая. Большая дальность, высокая точность и мощность.</RK_Gun_SVD.description>
   <RK_Gun_SVD.label>Снайперская винтовка SVD</RK_Gun_SVD.label>
   <RK_Tailteeth_Leather.description>Толстая шкура хвостозуба надёжно защищает его от подобных ему хищников. Крупные роговые чешуйки плотно прилегают друг к другу и имеют приятный матово-зелёный оттенок.</RK_Tailteeth_Leather.description>
   <RK_Tailteeth_Leather.label>кожа хвостозуба</RK_Tailteeth_Leather.label>
   <RaceBallLightning.label>шаровая молния</RaceBallLightning.label>
-  <RimatomicsPlusPlus_ABOS.description>Модуль улучшения для «Карателя» из Rimatomics.\n\nУсовершенствованная система наведения ствола (ABOS) координирует работу гидравлических приводов у основания ствола «Карателя». Она позволяет точно задавать угол наклона даже в крайних положениях.\n\n&lt;color=#E5E54C&gt;Эффекты после установки:&lt;/color&gt;\n- Прямая видимость больше не требуется\n- Величина импульса +20%</RimatomicsPlusPlus_ABOS.description>
+  <RimatomicsPlusPlus_ABOS.description>Модуль улучшения для «Карателя» из Rimatomics.\n\nУсовершенствованная система наведения ствола (ABOS) координирует работу гидравлических приводов у основания ствола «Карателя». Она позволяет точно задавать угол наклона даже в крайних положениях.\n\n&lt;color=#E5E54C&gt;Эффекты после установки&lt;/color&gt;\n- Прямая видимость больше не требуется\n- Величина импульса +20%</RimatomicsPlusPlus_ABOS.description>
   <RimatomicsPlusPlus_ABOS.label>ABOS</RimatomicsPlusPlus_ABOS.label>
   <RimatomicsPlusPlus_DummyThing.description>Из-за ошибки Rimatomics (#66) исследование нельзя завершить, если его последний этап не открывает рецепт и соответствующий предмет.\n\nЭтот служебный предмет временно добавлен модом Rimatomics++ для обхода ошибки. В обычной игре он не должен появляться.</RimatomicsPlusPlus_DummyThing.description>
   <RimatomicsPlusPlus_DummyThing.label>объект-заглушка</RimatomicsPlusPlus_DummyThing.label>
-  <RimatomicsPlusPlus_EEPA.description>Модуль улучшения для «Карателя» из Rimatomics.\n\nЭлектромагнитные ускорители снарядов (EEPA) создают мощное магнитное поле, дополнительно разгоняющее снаряд при выстреле. Это заметно повышает скорость полёта на больших дистанциях.\n\n&lt;color=#E5E54C&gt;Эффекты после установки:&lt;/color&gt;\n- Скорость полёта на карте мира x500%\n- Снимается ограничение дальности\n- Величина импульса при выполнении огневой задачи +25%</RimatomicsPlusPlus_EEPA.description>
+  <RimatomicsPlusPlus_EEPA.description>Модуль улучшения для «Карателя» из Rimatomics.\n\nЭлектромагнитные ускорители снарядов (EEPA) создают мощное магнитное поле, дополнительно разгоняющее снаряд при выстреле. Это заметно повышает скорость полёта на больших дистанциях.\n\n&lt;color=#E5E54C&gt;Эффекты после установки&lt;/color&gt;\n- Скорость полёта на карте мира x500%\n- Снимается ограничение дальности\n- Величина импульса при выполнении огневой задачи +25%</RimatomicsPlusPlus_EEPA.description>
   <RimatomicsPlusPlus_EEPA.label>EEPA</RimatomicsPlusPlus_EEPA.label>
   <RimatomicsPlusPlus_PPHC.description>Импульсный гиперконденсатор RA-P4 хранит огромный запас энергии в компактном блоке суперконденсаторов. Совместимое энергетическое оружие Rimatomics может израсходовать весь заряд за один импульс.</RimatomicsPlusPlus_PPHC.description>
   <RimatomicsPlusPlus_PPHC.label>PPHC</RimatomicsPlusPlus_PPHC.label>
@@ -1116,9 +1116,9 @@
   <Rocket_Scytheman_MainTurret.label>роевая ракета</Rocket_Scytheman_MainTurret.label>
   <SCcounter.description>Счётчик</SCcounter.description>
   <SCcounter.label>неустановленная грязь</SCcounter.label>
-  <SHAK12ASH.description>Оружие древнего мира. Крупнокалиберная штурмовая винтовка АШ-12, созданная племенем индустриальных норбалов.</SHAK12ASH.description>
-  <SHAK12ASH.label>АШ-12</SHAK12ASH.label>
-  <SK_GhoulClaw.description>Биоферритовый коготь, специально разработанный для упырей. Делает их когти ещё острее.\n\nПротез причиняет такую боль, что выдержать её могут только упыри.</SK_GhoulClaw.description>
+  <SHAK12ASH.description>Оружие древнего мира. Крупнокалиберная штурмовая винтовка Аш-12, созданная племенем индустриальных норбалов.</SHAK12ASH.description>
+  <SHAK12ASH.label>Эш-12</SHAK12ASH.label>
+  <SK_GhoulClaw.description>Биоферритовый коготь, специально разработанный для гулей. Делает их когти ещё острее.\n\nПротез причиняет такую боль, что выдержать её могут только гули.</SK_GhoulClaw.description>
   <SK_GhoulClaw.label>коготь упыря</SK_GhoulClaw.label>
   <SandTornado.label>песчаный торнадо</SandTornado.label>
   <Sarcasmium.description>Сарказмий — прочный бледно-зелёный сплав. Его получают, насыщая эдритий чистой энергией натурального древесного угля. Характеристики при этом ухудшаются, зато структура сплава позволяет контролировать горение или полностью его прекратить. Служит топливом для сарказмиевых генераторов.</Sarcasmium.description>
@@ -1269,21 +1269,21 @@
   <Shell_120mmMortar_Incendiary.description>Миномётный снаряд с низкой начальной скоростью.</Shell_120mmMortar_Incendiary.description>
   <Shell_120mmMortar_Incendiary.label>120-мм минометный снаряд (зажигательный)</Shell_120mmMortar_Incendiary.label>
   <Shell_120mmMortar_Smoke.description>Миномётный снаряд с низкой начальной скоростью.</Shell_120mmMortar_Smoke.description>
-  <Shell_120mmMortar_Smoke.label>120-мм минометный снаряд (дымовой)</Shell_120mmMortar_Smoke.label>
+  <Shell_120mmMortar_Smoke.label>120-мм минометный снаряд (Дым)</Shell_120mmMortar_Smoke.label>
   <Shell_HighExplosive_HFuzed.description>Миномётный снаряд с низкой начальной скоростью.</Shell_HighExplosive_HFuzed.description>
   <Shell_HighExplosive_HFuzed.label>81-мм миномётный снаряд (воздушный подрыв)</Shell_HighExplosive_HFuzed.label>
   <SilverCoin.description>Как бы вы ни относились к Империи, силу её монет трудно отрицать. Их ценность обеспечена серебром и золотом, из которых они сделаны, и множеством имперских товаров. Купить их может даже вежливый варвар, если катафрактарии не обратят его в кучку пепла ещё на подходе к торговому посту.</SilverCoin.description>
   <SilverCoin.label>серебряная императорская монета</SilverCoin.label>
   <SilverGlowstoneLamp.description>Красивая лампа со светокамнем наверху отражает свет ещё дюжины таких камней. При хорошем освещении люди передвигаются и работают с полной скоростью. Не потребляет энергии.</SilverGlowstoneLamp.description>
   <SilverGlowstoneLamp.label>лампа из светокамня с серебряным отражателем</SilverGlowstoneLamp.label>
-  <SkynetAgent.description>Гибрид, или T-H, — человек, превращённый в кибернетический организм. Его скелет заменили копией из гиперсплава, сохранив мозг, внутренние органы, глаза и, что любопытно, даже дёсны и зубы, хотя последние могли оказаться протезами. Новое тело стало сильнее, быстрее и выносливее и позволило пережить даже собственную смерть.\n\nОсновные особенности:\n -Слабая броня\n -Низкая прочность\n +Средняя регенерация\n --Не восстанавливает утраченные конечности\n +Может менять внешность\n --Не может преобразовывать руки в ближнем бою\n +Общается с поселенцами\n ++Доступно много видов работ\n -Может перегреться.</SkynetAgent.description>
+  <SkynetAgent.description>Гибрид, или T-H, — человек, превращённый в кибернетический организм. Его скелет заменили копией из гиперсплава, сохранив мозг, внутренние органы, глаза и, что любопытно, даже дёсны и зубы, хотя последние могли оказаться протезами. Новое тело стало сильнее, быстрее и выносливее и позволило пережить даже собственную смерть.\n\nОсновные особенности\n -Слабая броня\n -Низкая прочность\n +Средняя регенерация\n --Не восстанавливает утраченные конечности\n +Может менять внешность\n --Не может преобразовывать руки в ближнем бою\n +Общается с поселенцами\n ++Доступно много видов работ\n -Может перегреться.</SkynetAgent.description>
   <SkynetAgent.label>Терминатор Т-гибрид</SkynetAgent.label>
   <SkynetAgent.tools.head.label>голова</SkynetAgent.tools.head.label>
   <SkynetCovert.description>Обычный человек. Генная инженерия и естественный отбор в условиях других планет почти не изменили этот тип людей.</SkynetCovert.description>
   <SkynetCovert.label>Человек</SkynetCovert.label>
-  <SkynetInfiltrator.description>Терминатор — наполовину человек, наполовину машина, созданная для проникновения в тыл врага. Под живыми человеческими тканями скрывается боевой каркас из гиперсплава под управлением микропроцессора. Мощная сеть гидравлических сервоприводов придаёт эндоскелету сверхчеловеческую силу.\n\nОсновные особенности:\n ++Отличная броня\n ++Очень высокая прочность\n --Нет регенерации\n --Не восстанавливает утраченные конечности\n -Не меняет внешность\n --Не может преобразовывать руки в ближнем бою\n -Не общается с поселенцами\n --Мало доступных видов работ\n +Не перегревается.</SkynetInfiltrator.description>
+  <SkynetInfiltrator.description>Терминатор — наполовину человек, наполовину машина, созданная для проникновения в тыл врага. Под живыми человеческими тканями скрывается боевой каркас из гиперсплава под управлением микропроцессора. Мощная сеть гидравлических сервоприводов придаёт эндоскелету сверхчеловеческую силу.\n\nОсновные особенности\n ++Отличная броня\n ++Очень высокая прочность\n --Нет регенерации\n --Не восстанавливает утраченные конечности\n -Не меняет внешность\n --Не может преобразовывать руки в ближнем бою\n -Не общается с поселенцами\n --Мало доступных видов работ\n +Не перегревается.</SkynetInfiltrator.description>
   <SkynetInfiltrator.label>Прототип Терминатора T800</SkynetInfiltrator.label>
-  <SkynetPrototypeTX.description>Модель T-X, также известная как Терминатрикс, сочетает черты T-800 и T-1000. Прочный эндоскелет размером с человека покрыт жидким металлом из нанороботов — «миметическим полисплавом». Он меняет форму, цвет и температуру, позволяя имитировать живых существ и восстанавливать повреждения.\n\nОсновные особенности:\n +Средняя броня\n ++Высокая прочность\n ++Быстрая регенерация\n ++Восстанавливает утраченные части тела, кроме ядра реактора и мозга\n +Может менять внешность\n ++Может преобразовывать руки в ближнем бою\n -Не общается с поселенцами\n --Мало доступных видов работ\n +Не перегревается.</SkynetPrototypeTX.description>
+  <SkynetPrototypeTX.description>Модель T-X, также известная как Терминатрикс, сочетает черты T-800 и T-1000. Прочный эндоскелет размером с человека покрыт жидким металлом из нанороботов — «миметическим полисплавом». Он меняет форму, цвет и температуру, позволяя имитировать живых существ и восстанавливать повреждения.\n\nОсновные особенности\n +Средняя броня\n ++Высокая прочность\n ++Быстрая регенерация\n ++Восстанавливает утраченные части тела, кроме ядра реактора и мозга\n +Может менять внешность\n ++Может преобразовывать руки в ближнем бою\n -Не общается с поселенцами\n --Мало доступных видов работ\n +Не перегревается.</SkynetPrototypeTX.description>
   <SkynetPrototypeTX.label>Прототип Терминатора T-X</SkynetPrototypeTX.label>
   <Sling.tools.limb.label>плечо</Sling.tools.limb.label>
   <Sling.tools.nock.label>зарубка для тетивы</Sling.tools.nock.label>
@@ -1296,8 +1296,8 @@
   <SoyMilk.label>соевое молоко</SoyMilk.label>
   <SpacerWaterRecoverySystem.description>Компактный высокоэффективный узел для переработки, который восстанавливает и повторно использует воду из душевых кабин и раковин.</SpacerWaterRecoverySystem.description>
   <SpacerWaterRecoverySystem.label>система рекуперации воды</SpacerWaterRecoverySystem.label>
-  <Spas12_HMC.description>Согласно древним легендам, эта модификация автоматического дробовика была сделана племенем индустриальных норбалов во время их оружейного соревнования, в котором главной целью было сделать дробовик с максимальной скорострельностью… даже ценой чудовищной отдачи.\nБоеприпасы — 12-й калибр.</Spas12_HMC.description>
-  <Spas12_HMC.label>Дробовик Sps-14</Spas12_HMC.label>
+  <Spas12_HMC.description>Согласно древним легендам, эта модификация автоматического дробовика была сделана племенем Индустриальных Норбалов во время их оружейного соревнования, в котором главной целью было сделать дробовик с максимальной скорострельностью… даже ценой чудовищной отдачи.\nКалибр — 12-й</Spas12_HMC.description>
+  <Spas12_HMC.label>Сп-14 Дробовик</Spas12_HMC.label>
   <Strong_leader_HMC.description>Эта потрясающая статуя сильного лидера и жесткого менеджера станет отличным мотиватором для любой колонии.</Strong_leader_HMC.description>
   <Strong_leader_HMC.label>статуя сильного лидера</Strong_leader_HMC.label>
   <TTcounter.description>Счётчик</TTcounter.description>
@@ -1306,7 +1306,7 @@
   <ThrumboHorn.tools.handle.label>рукоять</ThrumboHorn.tools.handle.label>
   <TimedDetonatorRadio.description>Передовой радиодетонатор позволяет преобразовать любую взрывчатку в бомбу замедленного действия с дистанционным управлением. Для активации и обезвреживания присутствие персонажа не требуется.</TimedDetonatorRadio.description>
   <TimedDetonatorRadio.label>радиодетонатор</TimedDetonatorRadio.label>
-  <TimedDetonatorSimple.description>Простой механический детонатор позволяет преобразовать любую взрывчатку в бомбу замедленного действия. Для активации и обезвреживания требуется присутствие персонажа.</TimedDetonatorSimple.description>
+  <TimedDetonatorSimple.description>Простой механический детонатор позволяет преобразовать любую взрывчатку в бомбу замедленного действия. Требуется пешка, чтобы вооружить или обезвредить бомбу.</TimedDetonatorSimple.description>
   <TimedDetonatorSimple.label>простой детонатор</TimedDetonatorSimple.label>
   <ToiletSpacer.description>Вакуумный туалет. Работает без воды и выбрасывает все отходы в космос через порты сброса сточных вод.</ToiletSpacer.description>
   <ToiletSpacer.label>вакуумный туалет</ToiletSpacer.label>
@@ -1389,7 +1389,7 @@
   <WaterTankSmall.description>Хранит воду для подключённой сантехники. Если вода загрязнится, её необходимо слить. Вместимость: 2000.</WaterTankSmall.description>
   <WaterTankSmall.label>резервуар для воды</WaterTankSmall.label>
   <Watermelon_seeds.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Watermelon_seeds.description>
-  <Watermelon_seeds.label>семена арбуза</Watermelon_seeds.label>
+  <Watermelon_seeds.label>Семена арбуза</Watermelon_seeds.label>
   <Weapon_GrenadeChargedFrag.tools.Body.label>Корпус</Weapon_GrenadeChargedFrag.tools.Body.label>
   <Weapon_GrenadeEMP.tools.Body.label>Корпус</Weapon_GrenadeEMP.tools.Body.label>
   <Weapon_GrenadeEdritThor.description>Высокотехнологичные заряженные осколочные гранаты корпорации норбалов. Благодаря новой форме их удобнее перевозить. Квадратно, практично, хорошо.</Weapon_GrenadeEdritThor.description>

@@ -111,7 +111,7 @@
   <CookMealSurvivalBulk.ingredients.1.filter.customSummary>вегетарианские ингредиенты</CookMealSurvivalBulk.ingredients.1.filter.customSummary>
   <CookScrambledEggs.ingredients.0.filter.customSummary>белок</CookScrambledEggs.ingredients.0.filter.customSummary>
   <CookScrambledEggsBulk.ingredients.0.filter.customSummary>белок</CookScrambledEggsBulk.ingredients.0.filter.customSummary>
-  <CurePoisonArrow.label>Вылечить отравление от стрелы</CurePoisonArrow.label>
+  <CurePoisonArrow.label>Лечить отравление стрелой</CurePoisonArrow.label>
   <CurePoisonBite.label>Вылечить отравление от укуса</CurePoisonBite.label>
   <CurePoisonScratch.label>Вылечить отравление от царапины</CurePoisonScratch.label>
   <EnterBasicAntidote.label>Удалить яд</EnterBasicAntidote.label>
@@ -149,15 +149,15 @@
   <MakeAmmo_BGM71_HEAT.description>Изготовить ракету BGM-71 TOW.</MakeAmmo_BGM71_HEAT.description>
   <MakeAmmo_BGM71_HEAT.jobString>Создание ракеты BGM-71 TOW.</MakeAmmo_BGM71_HEAT.jobString>
   <MakeAmmo_BGM71_HEAT.label>изготовить ракету BGM-71 TOW</MakeAmmo_BGM71_HEAT.label>
-  <MakeAmmo_ChargedRocket.description>Изготовить одну ракету. Тип — ионная ракета.</MakeAmmo_ChargedRocket.description>
-  <MakeAmmo_ChargedRocket.jobString>Изготовление ионной ракеты.</MakeAmmo_ChargedRocket.jobString>
-  <MakeAmmo_ChargedRocket.label>изготовить ионную ракету (HE-C) x1</MakeAmmo_ChargedRocket.label>
-  <MakeAmmo_ChargedRocket_BB.description>Изготовить одну ракету. Тип — противобункерная ракета.</MakeAmmo_ChargedRocket_BB.description>
-  <MakeAmmo_ChargedRocket_BB.jobString>Изготовление противобункерной ракеты.</MakeAmmo_ChargedRocket_BB.jobString>
-  <MakeAmmo_ChargedRocket_BB.label>изготовить противобункерную ракету (BB) x1</MakeAmmo_ChargedRocket_BB.label>
-  <MakeAmmo_ChargedRocket_ICP.description>Изготовить одну ракету. Тип — зажигательная ракета с прометеем.</MakeAmmo_ChargedRocket_ICP.description>
-  <MakeAmmo_ChargedRocket_ICP.jobString>Изготовление зажигательной ракеты.</MakeAmmo_ChargedRocket_ICP.jobString>
-  <MakeAmmo_ChargedRocket_ICP.label>изготовить зажигательную ракету (ICP) x1</MakeAmmo_ChargedRocket_ICP.label>
+  <MakeAmmo_ChargedRocket.description>Изготовить одну фугасную заряженную ракету.</MakeAmmo_ChargedRocket.description>
+  <MakeAmmo_ChargedRocket.jobString>Изготовление заряженной ракеты.</MakeAmmo_ChargedRocket.jobString>
+  <MakeAmmo_ChargedRocket.label>изготовить заряженную ракету (HE-C) x1</MakeAmmo_ChargedRocket.label>
+  <MakeAmmo_ChargedRocket_BB.description>Изготовить одну противобункерную заряженную ракету.</MakeAmmo_ChargedRocket_BB.description>
+  <MakeAmmo_ChargedRocket_BB.jobString>Изготовление заряженной ракеты.</MakeAmmo_ChargedRocket_BB.jobString>
+  <MakeAmmo_ChargedRocket_BB.label>изготовить заряженную ракету (BB) x1</MakeAmmo_ChargedRocket_BB.label>
+  <MakeAmmo_ChargedRocket_ICP.description>Изготовить одну зажигательную заряженную ракету с прометеем.</MakeAmmo_ChargedRocket_ICP.description>
+  <MakeAmmo_ChargedRocket_ICP.jobString>Изготовление заряженной ракеты.</MakeAmmo_ChargedRocket_ICP.jobString>
+  <MakeAmmo_ChargedRocket_ICP.label>изготовить заряженную ракету (ICP) x1</MakeAmmo_ChargedRocket_ICP.label>
   <MakeAmmo_Nail.description>Изготовить 500 стальных гвоздей.</MakeAmmo_Nail.description>
   <MakeAmmo_Nail.jobString>Изготовление гвоздей.</MakeAmmo_Nail.jobString>
   <MakeAmmo_Nail.label>изготовить гвозди x500</MakeAmmo_Nail.label>
@@ -165,7 +165,7 @@
   <MakeAmmo_NerveSpikerBolt.jobString>Изготовление нейротоксичных шипов.</MakeAmmo_NerveSpikerBolt.jobString>
   <MakeAmmo_NerveSpikerBolt.label>изготовить нейротоксичные шипы x50</MakeAmmo_NerveSpikerBolt.label>
   <MakeAntidoteSafe.label>Сделать противоядие</MakeAntidoteSafe.label>
-  <MakeAntidoteSimple.label>Сделать примитивное противоядие</MakeAntidoteSimple.label>
+  <MakeAntidoteSimple.label>Сделать простое противоядие</MakeAntidoteSimple.label>
   <MakeChemfuel.ingredients.0.filter.customSummary>сырье</MakeChemfuel.ingredients.0.filter.customSummary>
   <MakeDetonator_Radio.description>Сделайте радиодетонатор с дистанционным управлением.</MakeDetonator_Radio.description>
   <MakeDetonator_Radio.jobString>Изготовление радиодетонатора.</MakeDetonator_Radio.jobString>
@@ -177,20 +177,20 @@
   <MakeOxidizedChemfuel.jobString>Изготовление окисленного химтоплива.</MakeOxidizedChemfuel.jobString>
   <MakeOxidizedChemfuel.label>Изготовить окисленное химтопливо</MakeOxidizedChemfuel.label>
   <MakeShell_120mmMortar_EMP.description>Изготовить 2 120-мм минометных снаряда (EMP).</MakeShell_120mmMortar_EMP.description>
-  <MakeShell_120mmMortar_EMP.jobString>Изготовление минометных снарядов 120 мм (EMP).</MakeShell_120mmMortar_EMP.jobString>
-  <MakeShell_120mmMortar_EMP.label>изготовить 120-мм (EMP) минометные снаряды x2</MakeShell_120mmMortar_EMP.label>
+  <MakeShell_120mmMortar_EMP.jobString>Изготовление минометных снарядов 120 мм (ЭМП).</MakeShell_120mmMortar_EMP.jobString>
+  <MakeShell_120mmMortar_EMP.label>120-мм (EMP) минометные снаряды x2</MakeShell_120mmMortar_EMP.label>
   <MakeShell_120mmMortar_Firefoam.description>Изготовить 2 миномётных снаряда калибра 120 мм с противопожарной пеной.</MakeShell_120mmMortar_Firefoam.description>
   <MakeShell_120mmMortar_Firefoam.jobString>Изготовление 120-мм миномётных снарядов с противопожарной пеной.</MakeShell_120mmMortar_Firefoam.jobString>
   <MakeShell_120mmMortar_Firefoam.label>изготовить 120-мм миномётные снаряды с противопожарной пеной x2</MakeShell_120mmMortar_Firefoam.label>
   <MakeShell_120mmMortar_HE.description>Изготовить 2 120-мм минометных снаряда (HE).</MakeShell_120mmMortar_HE.description>
   <MakeShell_120mmMortar_HE.jobString>Изготовление 120-мм минометных снарядов (HE).</MakeShell_120mmMortar_HE.jobString>
-  <MakeShell_120mmMortar_HE.label>изготовить 120-мм (HE) минометные снаряды x2</MakeShell_120mmMortar_HE.label>
+  <MakeShell_120mmMortar_HE.label>120-мм (HE) минометные снаряды x2</MakeShell_120mmMortar_HE.label>
   <MakeShell_120mmMortar_HE_HFuzed.description>Изготовить 2 миномётных снаряда калибра 120 мм с воздушным подрывом.</MakeShell_120mmMortar_HE_HFuzed.description>
   <MakeShell_120mmMortar_HE_HFuzed.jobString>Изготовление 120-мм миномётных снарядов с воздушным подрывом.</MakeShell_120mmMortar_HE_HFuzed.jobString>
   <MakeShell_120mmMortar_HE_HFuzed.label>изготовить 120-мм миномётные снаряды с воздушным подрывом x2</MakeShell_120mmMortar_HE_HFuzed.label>
   <MakeShell_120mmMortar_Incendiary.description>Изготовить 2 120-мм (зажигательных) минометных снаряда.</MakeShell_120mmMortar_Incendiary.description>
   <MakeShell_120mmMortar_Incendiary.jobString>Изготовление 120-мм (зажигательных) минометных снарядов.</MakeShell_120mmMortar_Incendiary.jobString>
-  <MakeShell_120mmMortar_Incendiary.label>изготовить 120-мм (зажигательные) минометные снаряды x2</MakeShell_120mmMortar_Incendiary.label>
+  <MakeShell_120mmMortar_Incendiary.label>120-мм (зажигательные) минометные снаряды x2</MakeShell_120mmMortar_Incendiary.label>
   <MakeShell_120mmMortar_Smoke.description>Изготовить 2 дымовых миномётных снаряда калибра 120 мм.</MakeShell_120mmMortar_Smoke.description>
   <MakeShell_120mmMortar_Smoke.jobString>Изготовление 120-мм дымовых миномётных снарядов.</MakeShell_120mmMortar_Smoke.jobString>
   <MakeShell_120mmMortar_Smoke.label>изготовить 120-мм дымовые миномётные снаряды x2</MakeShell_120mmMortar_Smoke.label>
