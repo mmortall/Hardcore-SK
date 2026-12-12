@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RimWorldRoot Condition="'$(RimWorldRoot)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(RimWorldRoot)\Assembly-CSharp.dll;$(RimWorldRoot)\UnityStubs.dll;$(RimWorldRoot)\Mods\Harmony\Assemblies\0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>

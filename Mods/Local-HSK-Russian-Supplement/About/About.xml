@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ModMetaData>
+  <name>Локальное дополнение русского перевода HSK</name>
+  <author>Local</author>
+  <packageId>local.hsk.russian.supplement</packageId>
+  <description>Дополнительные русские строки интерфейса для активных модов Hardcore SK.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>zeracronius.dynamictradeinterface</li>
+    <li>dra.stylechangeanytime</li>
+    <li>likeafox.haulexplicitly</li>
+    <li>mlie.enemyselfpreservation</li>
+    <li>ninagoblin.nooneleftbehind</li>
+    <li>mehni.pickupandhaul</li>
+    <li>jaxe.bubbles</li>
+    <li>owlchemist.toggleablereadouts</li>
+    <li>nonnonstop.resizefiltertab</li>
+    <li>nonnonstop.resizearchitectinfo</li>
+    <li>nonnonstop.resizecharacterinfo</li>
+    <li>syrus.hmschoice</li>
+    <li>battlemage64.peoplecanchange</li>
+  </loadAfter>
+</ModMetaData>

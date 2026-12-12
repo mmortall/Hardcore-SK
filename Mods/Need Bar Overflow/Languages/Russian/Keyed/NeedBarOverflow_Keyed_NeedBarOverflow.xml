@@ -29,13 +29,13 @@
 	<!-- Allow pawns' food bars to overflow. -->
 	<NBO.Need_Food.OverfEnabled_Tip>Позвольте панелям насыщения пешек переполниться. В этом суть мода, поэтому вы, вероятно, захотите включить это.</NBO.Need_Food.OverfEnabled_Tip>
 	<!-- Food Overflow Multiplier: {0} -->
-	<NBO.Need_Food.OverfPerc>Перенасыщение %:</NBO.Need_Food.OverfPerc>
+	<NBO.Need_Food.OverfPerc>Множитель сытости: {0}</NBO.Need_Food.OverfPerc>
 	<!-- A pawn can reach max {0} food. The higher resulting value of this and the Food Overflow Bonus will apply. -->
-	<NBO.Need_Food.OverfPerc_Tip>Дополнительный процент сытости, который может удерживать пешка\nЕсли пешка может нормально съесть 1,1 единицы питания, то при 200% они могут съесть 3,3 единицы питания.\nВ зависимости от фактического размера пищевой панели, будет применяться более высокое результирующее значение этого и единиц переполнения пищи.</NBO.Need_Food.OverfPerc_Tip>
+	<NBO.Need_Food.OverfPerc_Tip>Предел сытости составляет {0} от обычного максимума. Применяется тот способ, который даёт больший предел: множитель сытости или дополнительный запас.</NBO.Need_Food.OverfPerc_Tip>
 	<!-- Food Overflow Bonus: {0} -->
-	<NBO.Need_Food.OverflowBonus>Перенасыщение значение:</NBO.Need_Food.OverflowBonus>
+	<NBO.Need_Food.OverflowBonus>Дополнительный запас сытости: {0}</NBO.Need_Food.OverflowBonus>
 	<!-- A pawn can consume {0} extra units of food. The higher resulting value of this and the Food Overflow Multiplier will apply.\n -->
-	<NBO.Need_Food.OverflowBonus_Tip>Сколько дополнительных единиц питания может взять пешка\nЕсли пешка обычно может съесть 1,1 единицы питания, то при 2 они могут съесть 3,1 единицы питания.\nВ зависимости от фактического размера пищевой панели будет применяться более высокое результирующее значение этого параметра и % переполнения пищи.</NBO.Need_Food.OverflowBonus_Tip>
+	<NBO.Need_Food.OverflowBonus_Tip>Поселенец может набрать ещё {0} ед. сытости. Применяется тот способ, который даёт больший предел: дополнительный запас или множитель сытости.</NBO.Need_Food.OverflowBonus_Tip>
 	<!-- Disallow Eating Above {0} Full -->
 	<NBO.Need_Food.DisableEating>Запретить прием пищи выше {0}</NBO.Need_Food.DisableEating>
 	<!-- If a pawn's food level is above {0}, the player cannot order the pawn to consume any more food. The pawn can still use drugs of 0 nutrition, and pawns under mental break can still eat in a food binge. -->
@@ -100,9 +100,9 @@
 	<!-- Allow pawns' sleep bars to overflow -->
 	<NBO.Need_Rest.OverfEnabled_Tip>Включить Переполнение Уровня Отдыха</NBO.Need_Rest.OverfEnabled_Tip>
 	<!-- Sleep Overflow Multiplier: {0} -->
-	<NBO.Need_Rest.OverfPerc>Переполнение Уровня Отдыха:</NBO.Need_Rest.OverfPerc>
+	<NBO.Need_Rest.OverfPerc>Множитель отдыха: {0}</NBO.Need_Rest.OverfPerc>
 	<!-- The maximum sleep level a pawn can reach is {0}. -->
-	<NBO.Need_Rest.OverfPerc_Tip>Процент переполнения для потребности в отдыхе\nесли установлено значение 100%, уровень отдыха может достигать 200%</NBO.Need_Rest.OverfPerc_Tip>
+	<NBO.Need_Rest.OverfPerc_Tip>Предел отдыха составляет {0} от обычного максимума.</NBO.Need_Rest.OverfPerc_Tip>
 	<!-- Lose Sleep Level Faster When Fully Rested: {0} Effect -->
 	<NBO.Need_Rest.FastDrain>При Переполненном отдыхе уровень сна снижается быстрее: {0}</NBO.Need_Rest.FastDrain>
 	<!-- When a pawn's sleep level is above 100%, their sleep level will drop ({0} × Overflow Amount) faster when awake. The higher the sleep level and this setting is, the faster sleep level falls. -->
@@ -117,9 +117,9 @@
 	<!-- Allow pawns' recreation bars to overflow -->
 	<NBO.Need_Joy.OverfEnabled_Tip>Включить Переполнение Уровня Развлечений</NBO.Need_Joy.OverfEnabled_Tip>
 	<!-- Recreation Overflow Multiplier: {0} -->
-	<NBO.Need_Joy.OverfPerc>Переполнение Уровня Развлечений:</NBO.Need_Joy.OverfPerc>
+	<NBO.Need_Joy.OverfPerc>Множитель развлечений: {0}</NBO.Need_Joy.OverfPerc>
 	<!-- The maximum recreation level a pawn can reach is {0}. -->
-	<NBO.Need_Joy.OverfPerc_Tip>Процент переполнения для потребностей в развлечениях\nесли установлено значение 100%, уровень развлечений может достигать 200%</NBO.Need_Joy.OverfPerc_Tip>
+	<NBO.Need_Joy.OverfPerc_Tip>Предел развлечений составляет {0} от обычного максимума.</NBO.Need_Joy.OverfPerc_Tip>
 	<!-- Lose Recreation Faster When Overjoyed: {0} Effect -->
 	<NBO.Need_Joy.FastDrain>Быстрее теряешь развлечение, когда уровень развлечение Переполнен: {0}</NBO.Need_Joy.FastDrain>
 	<!-- When a pawn's recreation level is above 100%, their recreation level will drop ({0} × Overflow Amount) faster. The higher the recreation level and this setting is, the faster recreation level falls. -->
@@ -134,99 +134,99 @@
 	<!-- Allow pawns' mood bars to overflow -->
 	<NBO.Need_Mood.OverfEnabled_Tip>Включить Переполнение Уровня Настроения</NBO.Need_Mood.OverfEnabled_Tip>
 	<!-- Mood Overflow Multiplier: {0} -->
-	<NBO.Need_Mood.OverfPerc>Переполнение Уровня Настроения:</NBO.Need_Mood.OverfPerc>
+	<NBO.Need_Mood.OverfPerc>Множитель настроения: {0}</NBO.Need_Mood.OverfPerc>
 	<!-- The maximum mood a pawn can reach is {0}. -->
-	<NBO.Need_Mood.OverfPerc_Tip>Процент переполнения для уровня настроения\nесли установить значение 100%, уровень настроения может достигать 200%</NBO.Need_Mood.OverfPerc_Tip>
+	<NBO.Need_Mood.OverfPerc_Tip>Предел настроения составляет {0} от обычного максимума.</NBO.Need_Mood.OverfPerc_Tip>
 
 	<!-- Enable Beauty Level Overflow -->
 	<NBO.Need_Beauty.OverfEnabled>Включить Переполнение Уровня Красоты</NBO.Need_Beauty.OverfEnabled>
 	<!-- Allow pawns' beauty bars to overflow -->
 	<NBO.Need_Beauty.OverfEnabled_Tip>Включить Переполнение Уровня Красоты</NBO.Need_Beauty.OverfEnabled_Tip>
 	<!-- Beauty Level Overflow Multiplier: {0} -->
-	<NBO.Need_Beauty.OverfPerc>Переполнение Уровня Красоты:</NBO.Need_Beauty.OverfPerc>
+	<NBO.Need_Beauty.OverfPerc>Множитель восприятия красоты: {0}</NBO.Need_Beauty.OverfPerc>
 	<!-- The maximum beauty level a pawn can reach is {0}. -->
-	<NBO.Need_Beauty.OverfPerc_Tip>Процент переполнения для потребностей в красоте\nесли установлено значение 100%, уровень красоты может достигать 200%</NBO.Need_Beauty.OverfPerc_Tip>
+	<NBO.Need_Beauty.OverfPerc_Tip>Предел восприятия красоты составляет {0} от обычного максимума.</NBO.Need_Beauty.OverfPerc_Tip>
 
 	<!-- Enable Comfort Level Overflow -->
 	<NBO.Need_Comfort.OverfEnabled>Включить Переполнение Уровня Комфорта</NBO.Need_Comfort.OverfEnabled>
 	<!-- Allow pawns' comfort bars to overflow -->
 	<NBO.Need_Comfort.OverfEnabled_Tip>Включить Переполнение Уровня Комфорта</NBO.Need_Comfort.OverfEnabled_Tip>
 	<!-- Comfort Level Overflow Multiplier: {0} -->
-	<NBO.Need_Comfort.OverfPerc>Переполнение Уровня Комфорта:</NBO.Need_Comfort.OverfPerc>
+	<NBO.Need_Comfort.OverfPerc>Множитель комфорта: {0}</NBO.Need_Comfort.OverfPerc>
 	<!-- The maximum comfort level a pawn can reach is {0}. -->
-	<NBO.Need_Comfort.OverfPerc_Tip>Процент переполнения для потребностей в комфорте\nесли установлено значение 100%, уровень комфорта может достигать 200%</NBO.Need_Comfort.OverfPerc_Tip>
+	<NBO.Need_Comfort.OverfPerc_Tip>Предел комфорта составляет {0} от обычного максимума.</NBO.Need_Comfort.OverfPerc_Tip>
 
 	<!-- Enable Chemical(Addiction) Level Overflow -->
 	<NBO.Need_Chemical.OverfEnabled>Включить Переполнение Уровня Химии</NBO.Need_Chemical.OverfEnabled>
 	<!-- Allow pawns' chemical bars to overflow, this kind of need usually require some special category of drugs and are often caused by an addiction. -->
 	<NBO.Need_Chemical.OverfEnabled_Tip>Включить Переполнение Уровня Химии</NBO.Need_Chemical.OverfEnabled_Tip>
 	<!-- Chemical(Addiction) Level Overflow Multiplier: {0} -->
-	<NBO.Need_Chemical.OverfPerc>Переполнение Уровня Химии:</NBO.Need_Chemical.OverfPerc>
+	<NBO.Need_Chemical.OverfPerc>Множитель удовлетворения зависимости: {0}</NBO.Need_Chemical.OverfPerc>
 	<!-- The maximum chemical level a pawn can reach is {0}. -->
-	<NBO.Need_Chemical.OverfPerc_Tip>Процент переполнения для потребностей в химии\nесли установлено значение 100%, уровень химии может достигать 200%</NBO.Need_Chemical.OverfPerc_Tip>
+	<NBO.Need_Chemical.OverfPerc_Tip>Предел удовлетворения зависимости составляет {0} от обычного максимума.</NBO.Need_Chemical.OverfPerc_Tip>
 
 	<!-- Enable Chemical(Traits) Level Overflow -->
 	<NBO.Need_Chemical_Any.OverfEnabled>Включить Переполнение Уровня Химии (Особенности)</NBO.Need_Chemical_Any.OverfEnabled>
 	<!-- Allow pawns' chemical bars to overflow, this kind of need usually does not distinguish drugs and are often caused by pawns' traits. -->
 	<NBO.Need_Chemical_Any.OverfEnabled_Tip>Включить переполнение уровня химии , такого рода потребность обычно не различает наркотики и часто вызвана особенностями пешек.</NBO.Need_Chemical_Any.OverfEnabled_Tip>
 	<!-- Chemical(Traits) Level Overflow Multiplier: {0} -->
-	<NBO.Need_Chemical_Any.OverfPerc>Множитель Переполнения Уровня Химии (Особенности): {0}</NBO.Need_Chemical_Any.OverfPerc>
+	<NBO.Need_Chemical_Any.OverfPerc>Множитель потребности в психоактивных веществах: {0}</NBO.Need_Chemical_Any.OverfPerc>
 	<!-- The maximum chemical level a pawn can reach is {0}. -->
-	<NBO.Need_Chemical_Any.OverfPerc_Tip>Максимальный Уровня Химии {0}.</NBO.Need_Chemical_Any.OverfPerc_Tip>
+	<NBO.Need_Chemical_Any.OverfPerc_Tip>Предел потребности в психоактивных веществах составляет {0} от обычного максимума.</NBO.Need_Chemical_Any.OverfPerc_Tip>
 
 	<!-- Enable Outdoors Level Overflow -->
 	<NBO.Need_Outdoors.OverfEnabled>Включить переполнение уровня "На открытом воздухе"</NBO.Need_Outdoors.OverfEnabled>
 	<!-- Allow pawns' outdoors bars to overflow -->
 	<NBO.Need_Outdoors.OverfEnabled_Tip>Включить переполнение уровня "На открытом воздухе"</NBO.Need_Outdoors.OverfEnabled_Tip>
 	<!-- Outdoors Overflow Multiplier: {0} -->
-	<NBO.Need_Outdoors.OverfPerc>Множитель Переполнения уровня "На открытом воздухе": {0}</NBO.Need_Outdoors.OverfPerc>
+	<NBO.Need_Outdoors.OverfPerc>Множитель времени на открытом воздухе: {0}</NBO.Need_Outdoors.OverfPerc>
 	<!-- The maximum outdoors level a pawn can reach is {0}. -->
-	<NBO.Need_Outdoors.OverfPerc_Tip>Максимальный уровень "На открытом воздухе" {0}.</NBO.Need_Outdoors.OverfPerc_Tip>
+	<NBO.Need_Outdoors.OverfPerc_Tip>Предел времени на открытом воздухе составляет {0} от обычного максимума.</NBO.Need_Outdoors.OverfPerc_Tip>
 
 	<!-- Enable Indoors Level Overflow -->
 	<NBO.Need_Indoors.OverfEnabled>Включить переполнение уровня "В помещении"</NBO.Need_Indoors.OverfEnabled>
 	<!-- Allow pawns' indoors bars to overflow -->
 	<NBO.Need_Indoors.OverfEnabled_Tip>Включить переполнение уровня "В помещении"</NBO.Need_Indoors.OverfEnabled_Tip>
 	<!-- Indoors Overflow Multiplier: {0} -->
-	<NBO.Need_Indoors.OverfPerc>Множитель Переполнения уровня "В помещении": {0}</NBO.Need_Indoors.OverfPerc>
+	<NBO.Need_Indoors.OverfPerc>Множитель времени в помещении: {0}</NBO.Need_Indoors.OverfPerc>
 	<!-- The maximum indoors level a pawn can reach is {0}. -->
-	<NBO.Need_Indoors.OverfPerc_Tip>Максимальный уровень "В помещении" {0}.</NBO.Need_Indoors.OverfPerc_Tip>
+	<NBO.Need_Indoors.OverfPerc_Tip>Предел времени в помещении составляет {0} от обычного максимума.</NBO.Need_Indoors.OverfPerc_Tip>
 
 	<!-- Enable Suppression Level Overflow -->
 	<NBO.Need_Suppression.OverfEnabled>Включить переполнение уровня Подавления</NBO.Need_Suppression.OverfEnabled>
 	<!-- Allow slaves' suppression bars to overflow, though there is no vanilla way to overflow this bar. -->
 	<NBO.Need_Suppression.OverfEnabled_Tip>Разрешить переполнение уровня подавления рабов, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_Suppression.OverfEnabled_Tip>
 	<!-- Suppression Overflow Multiplier: {0} -->
-	<NBO.Need_Suppression.OverfPerc>Множитель Переполнения уровня Подавления: {0}</NBO.Need_Suppression.OverfPerc>
+	<NBO.Need_Suppression.OverfPerc>Множитель подавления: {0}</NBO.Need_Suppression.OverfPerc>
 	<!-- The maximum suppression level a slave can reach is {0}. -->
-	<NBO.Need_Suppression.OverfPerc_Tip>Максимальный уровень Подавления {0}.</NBO.Need_Suppression.OverfPerc_Tip>
+	<NBO.Need_Suppression.OverfPerc_Tip>Предел подавления составляет {0} от обычного максимума.</NBO.Need_Suppression.OverfPerc_Tip>
 
 	<!-- Enable Room Size Level Overflow -->
 	<NBO.Need_RoomSize.OverfEnabled>Включить переполнение уровня размера комнаты</NBO.Need_RoomSize.OverfEnabled>
 	<!-- Allow pawns' room size bars to overflow, though there is no vanilla method to overflow this bar. -->
 	<NBO.Need_RoomSize.OverfEnabled_Tip>Разрешить переполнение баров размера комнаты пешек, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_RoomSize.OverfEnabled_Tip>
 	<!-- Room Size Overflow Multiplier: {0} -->
-	<NBO.Need_RoomSize.OverfPerc>Множитель Переполнения уровня размера комнаты: {0}</NBO.Need_RoomSize.OverfPerc>
+	<NBO.Need_RoomSize.OverfPerc>Множитель восприятия простора: {0}</NBO.Need_RoomSize.OverfPerc>
 	<!-- The maximum room size level a pawn can reach is {0}. -->
-	<NBO.Need_RoomSize.OverfPerc_Tip>Максимальный уровень размера комнаты, которого может достичь пешка, равен {0}.</NBO.Need_RoomSize.OverfPerc_Tip>
+	<NBO.Need_RoomSize.OverfPerc_Tip>Предел восприятия простора составляет {0} от обычного максимума.</NBO.Need_RoomSize.OverfPerc_Tip>
 
 	<!-- Enable Deathrest Level Overflow -->
 	<NBO.Need_Deathrest.OverfEnabled>Включить переполнение уровня покоя смерти(Deathrest)</NBO.Need_Deathrest.OverfEnabled>
 	<!-- Allow pawns' deathrest bars to overflow -->
 	<NBO.Need_Deathrest.OverfEnabled_Tip>Включить переполнение уровня покоя смерти(Deathrest)</NBO.Need_Deathrest.OverfEnabled_Tip>
 	<!-- Deathrest Overflow Multiplier: {0} -->
-	<NBO.Need_Deathrest.OverfPerc>Множитель Переполнения уровня покоя смерти(Deathrest): {0}</NBO.Need_Deathrest.OverfPerc>
+	<NBO.Need_Deathrest.OverfPerc>Множитель торпора: {0}</NBO.Need_Deathrest.OverfPerc>
 	<!-- The maximum deathrest level a pawn can reach is {0}. -->
-	<NBO.Need_Deathrest.OverfPerc_Tip>Максимальный уровень покоя смерти(Deathrest), которого может достичь пешка, равен {0}.</NBO.Need_Deathrest.OverfPerc_Tip>
+	<NBO.Need_Deathrest.OverfPerc_Tip>Предел торпора составляет {0} от обычного максимума.</NBO.Need_Deathrest.OverfPerc_Tip>
 
 	<!-- Enable Kill Satiety Level Overflow -->
 	<NBO.Need_KillThirst.OverfEnabled>Включить переполнение уровня Насыщения убийством</NBO.Need_KillThirst.OverfEnabled>
 	<!-- Allow pawns' kill satiety bars to overflow -->
 	<NBO.Need_KillThirst.OverfEnabled_Tip>Включить переполнение уровня Насыщения убийством</NBO.Need_KillThirst.OverfEnabled_Tip>
 	<!-- Kill Satiety Overflow Multiplier: {0} -->
-	<NBO.Need_KillThirst.OverfPerc>Множитель Переполнения уровня Насыщения убийством: {0}</NBO.Need_KillThirst.OverfPerc>
+	<NBO.Need_KillThirst.OverfPerc>Множитель жажды крови: {0}</NBO.Need_KillThirst.OverfPerc>
 	<!-- The maximum kill satiety a pawn can reach is {0}. -->
-	<NBO.Need_KillThirst.OverfPerc_Tip>Максимальный уровень насыщения убийством, которого может достичь пешка, равен {0}</NBO.Need_KillThirst.OverfPerc_Tip>
+	<NBO.Need_KillThirst.OverfPerc_Tip>Предел жажды крови составляет {0} от обычного максимума.</NBO.Need_KillThirst.OverfPerc_Tip>
 	<!-- Kill Satiety Drain Faster When Overflowing: {0} Effect -->
 	<NBO.Need_KillThirst.FastDrain>Насыщения убийством снижается быстрее, когда Переполнен: {0}</NBO.Need_KillThirst.FastDrain>
 	<!-- When a pawn's kill satiety is above 100%, their kill satiety will drop ({0} × Overflow Amount) faster. The higher the kill satiety and this setting is, the faster it falls. -->
@@ -241,27 +241,27 @@
 	<!-- Allow mechanoids' energy bars to overflow -->
 	<NBO.Need_MechEnergy.OverfEnabled_Tip>Включить переполнение уровня Энергии для механоидов'</NBO.Need_MechEnergy.OverfEnabled_Tip>
 	<!-- Mechanoid Energy Overflow Multiplier: {0} -->
-	<NBO.Need_MechEnergy.OverfPerc>Множитель Переполнения уровня Энергии механоидов: {0}</NBO.Need_MechEnergy.OverfPerc>
+	<NBO.Need_MechEnergy.OverfPerc>Множитель энергии механоида: {0}</NBO.Need_MechEnergy.OverfPerc>
 	<!-- The maximum energy level a mechanoid can reach is {0}. -->
-	<NBO.Need_MechEnergy.OverfPerc_Tip>Максимальный уровень энергии, которого может достичь механоид, равен {0}.</NBO.Need_MechEnergy.OverfPerc_Tip>
+	<NBO.Need_MechEnergy.OverfPerc_Tip>Предел энергии механоида составляет {0} от обычного максимума.</NBO.Need_MechEnergy.OverfPerc_Tip>
 
 	<!-- Enable Learning Level Overflow -->
 	<NBO.Need_Learning.OverfEnabled>Включить переполнение уровня Обучения</NBO.Need_Learning.OverfEnabled>
 	<!-- Allow children' learning bars to overflow, though there is no vanilla method to overflow this bar. -->
 	<NBO.Need_Learning.OverfEnabled_Tip>Включить переполнение уровня Обучения для детей, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_Learning.OverfEnabled_Tip>
 	<!-- Learning Overflow Multiplier: {0} -->
-	<NBO.Need_Learning.OverfPerc>Множитель Переполнения уровня Обучения: {0}</NBO.Need_Learning.OverfPerc>
+	<NBO.Need_Learning.OverfPerc>Множитель обучения: {0}</NBO.Need_Learning.OverfPerc>
 	<!-- The maximum learning level a child can reach is {0}. -->
-	<NBO.Need_Learning.OverfPerc_Tip>Максимальный уровень обучения, которого может достичь ребенок, равен {0}.</NBO.Need_Learning.OverfPerc_Tip>
+	<NBO.Need_Learning.OverfPerc_Tip>Предел обучения составляет {0} от обычного максимума.</NBO.Need_Learning.OverfPerc_Tip>
 
 	<!-- Enable Play Level Overflow -->
 	<NBO.Need_Play.OverfEnabled>Включить переполнение уровня Игры</NBO.Need_Play.OverfEnabled>
 	<!-- Allow babies' play bars to overflow, though there is no vanilla method to overflow this bar. -->
 	<NBO.Need_Play.OverfEnabled_Tip>Включить переполнение уровня Игры для младенцев, хотя нет никакого ванильного способа переполнить этот уровень.</NBO.Need_Play.OverfEnabled_Tip>
 	<!-- Play Overflow Multiplier: {0} -->
-	<NBO.Need_Play.OverfPerc>Множитель Переполнения уровня Игры: {0}</NBO.Need_Play.OverfPerc>
+	<NBO.Need_Play.OverfPerc>Множитель игры: {0}</NBO.Need_Play.OverfPerc>
 	<!-- The maximum play level a baby can reach is {0}. -->
-	<NBO.Need_Play.OverfPerc_Tip>Максимальный уровень игры, которого может достичь ребенок, равен {0}.</NBO.Need_Play.OverfPerc_Tip>
+	<NBO.Need_Play.OverfPerc_Tip>Предел игры составляет {0} от обычного максимума.</NBO.Need_Play.OverfPerc_Tip>
 
 	<!-- Show Unrecommended Overflow Settings -->
 	<NBO.ShowHiddenSettings>Показывать не рекомендуемые настройки переполнения</NBO.ShowHiddenSettings>
@@ -282,16 +282,16 @@
 	<!-- Allow pawns' authority bars to overflow, though this is just a dummy need so it likely doesn't do anything. -->
 	<NBO.Need_Authority.OverfEnabled_Tip>Включить переполнение уровня Власти(authority), хотя это всего лишь фиктивная потребность, так что, скорее всего, она ничего не делает.</NBO.Need_Authority.OverfEnabled_Tip>
 	<!-- Authority Overflow Multiplier: {0} -->
-	<NBO.Need_Authority.OverfPerc>Множитель Переполнения уровня Власти(authority): {0}</NBO.Need_Authority.OverfPerc>
+	<NBO.Need_Authority.OverfPerc>Множитель авторитета: {0}</NBO.Need_Authority.OverfPerc>
 	<!-- The maximum authority level a pawn can reach is {0}. -->
-	<NBO.Need_Authority.OverfPerc_Tip>Максимальный уровень Власти(authority), которого может достичь пешка, равен {0}.</NBO.Need_Authority.OverfPerc_Tip>
+	<NBO.Need_Authority.OverfPerc_Tip>Предел авторитета составляет {0} от обычного максимума.</NBO.Need_Authority.OverfPerc_Tip>
 
 	<!-- Enable Sadism Level Overflow -->
 	<NBO.Need_Sadism.OverfEnabled>Включить переполнение уровня Садизма</NBO.Need_Sadism.OverfEnabled>
 	<!-- Allow pawns' sadism bars to overflow, this need is not complete in the vanilla game so it likely doesn't do anything. -->
 	<NBO.Need_Sadism.OverfEnabled_Tip>Включить переполнение уровня садизма, эта потребность не завершена в ванильной игре, поэтому она, скорее всего, ничего не делает.</NBO.Need_Sadism.OverfEnabled_Tip>
 	<!-- Sadism Overflow Multiplier: {0} -->
-	<NBO.Need_Sadism.OverfPerc>Множитель Переполнения уровня Садизма: {0}</NBO.Need_Sadism.OverfPerc>
+	<NBO.Need_Sadism.OverfPerc>Множитель садизма: {0}</NBO.Need_Sadism.OverfPerc>
 	<!-- The maximum sadism level a pawn can reach is {0}. -->
-	<NBO.Need_Sadism.OverfPerc_Tip>Максимальный уровень Садизма, которого может достичь пешка, равен {0}.</NBO.Need_Sadism.OverfPerc_Tip>
+	<NBO.Need_Sadism.OverfPerc_Tip>Предел садизма составляет {0} от обычного максимума.</NBO.Need_Sadism.OverfPerc_Tip>
 </LanguageData>

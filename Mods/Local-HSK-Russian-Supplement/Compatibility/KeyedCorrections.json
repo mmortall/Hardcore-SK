@@ -1,0 +1,236 @@
+[
+  {
+    "Key": "CaptureLower",
+    "Previous": "захватить {lookup: {1_labelShort}; Case; 3}",
+    "Russian": "захватить «{0_label}»",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "LandInExistingMap",
+    "Previous": "Увеличить масштаб и указать место посадки",
+    "Russian": "Увеличить масштаб и выбрать место посадки ({0})",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "MessagePlantDiedOfBlight",
+    "Previous": "{0} {0_gender ? погиб : погибла : погибло} из-за болезни.",
+    "Russian": "Растение «{1_label}» погибло из-за болезни.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "PawnsAreInfertile",
+    "Previous": "{PAWN_nameDef} и {PAWN2_nameDef} не фертильны.",
+    "Russian": "{PAWN1_nameDef} и {PAWN2_nameDef} бесплодны.",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+  },
+  {
+    "Key": "PawnsAreTooYoung",
+    "Previous": "{PAWN_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+    "Russian": "{PAWN1_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+  },
+  {
+    "Key": "LetterLabelShamblerAnimalsArrived",
+    "Previous": "Шамблеры-{0}",
+    "Russian": "Шамблеры ({ANIMALKIND_label})",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "LetterShamblerAnimalsArrived",
+    "Previous": "Осторожно: {0}! К вам ковыляет группа из гниющих трупов. Какая-то нечеловеческая сила оживила эти тела и приказала им убивать.\n\nТеперь они будут бродить в этой области. Если они увидят человека, то нападут, если же нет, то уйдут через несколько дней.\n\nЗахватив и изучив кого-нибудь из них, вы можете получить знания об аномалии.",
+    "Russian": "К вам приближается группа шамблеров ({ANIMALKIND_label}). Какая-то нечеловеческая сила оживила эти гниющие тела и заставила их убивать.\n\nОни будут бродить по окрестностям и нападут на любого человека, которого увидят. Если они никого не встретят, то уйдут через несколько дней.\n\nЕсли поймать одного из них, его можно изучить и получить знания об аномалии.",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "MessageTransmutedStuff",
+    "Previous": "{PAWN_nameDef} запускает трансмутацию. {ORIGINAL_labelShortIndef} — теперь {TRANSMUTED_labelShortIndef}.",
+    "Russian": "{PAWN_nameDef} запускает трансмутацию. Исходный материал — {1}. Результат — «{TRANSMUTED_label}».",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageTransmutedStuffPlural",
+    "Previous": "{PAWN_nameDef} запускает трансмутацию. {ORIGINAL_labelPluralIndef} — теперь {TRANSMUTED_labelPluralIndef}.",
+    "Russian": "{PAWN_nameDef} запускает трансмутацию. Исходные материалы — {1}. Результат — «{TRANSMUTED_label}».",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "LetterSpeechCancelled",
+    "Previous": "Речь была прервана раньше, чем на середине, и не возымела никакого эффекта.",
+    "Russian": "Выступление прервалось до середины и не дало эффекта. Выступающий — {0}.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "MessageTransmutedItem",
+    "Previous": "{PAWN_nameDef} запускает трансмутацию. {ORIGINAL} — теперь {TRANSMUTED}.",
+    "Russian": "{PAWN_nameDef} запускает трансмутацию. Исходные предметы — {ORIGINAL}. Результат — {TRANSMUTED}.",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageBillValidationPawnUnavailable",
+    "Previous": "{0} больше не может работать над задачей «{1}». Ограничение снято.",
+    "Russian": "{0} больше не может выполнять задание «{1}» на рабочем месте «{2}». Ограничение снято.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeZoneDeleted",
+    "Previous": "Невозможно посчитать число предметов, указанное для задачи «{0}», поскольку область {2} была удалена.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из склада «{2}» в задании «{0}». Этот склад удалён.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeZoneUnavailable",
+    "Previous": "Невозможно посчитать число предметов, указанное для задачи «{0}», поскольку {2} вне досягаемости.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из склада «{2}» в задании «{0}». Этот склад недоступен.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeBuildingDeleted",
+    "Previous": "Невозможно посчитать число предметов в удалённом хранилище {2}.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из хранилища «{2}» в задании «{0}». Это хранилище удалено.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeStorageGroupDeleted",
+    "Previous": "Невозможно посчитать число предметов в удалённой группе хранилищ {2}.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из группы хранилищ «{2}» в задании «{0}». Эта группа удалена.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageCorpseEscaped",
+    "Previous": "Труп, который выглядит как {PAWN_nameDef}, каким-то образом вырвался из заточения.",
+    "Russian": "Труп, похожий на {PAWN_nameDef}, каким-то образом выбрался из хранилища «{CONTAINER_label}».",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageMechanitorDisconnectedFromMech",
+    "Previous": "{0_nameDef} {0_gender ? отключён : отключена} от {lookup: {1_kindBase}; Case; 1}.",
+    "Russian": "{0_nameDef} {0_gender ? отключён : отключена} от механоида «{1_nameDef}».",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "CaptureCreeper",
+    "Previous": "Пусть {SPEAKER_nameDef} возьмёт чужака в плен",
+    "Russian": "Пусть {SPEAKER_nameDef} возьмёт в плен цель «{PAWN_nameDef}»",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "CreatureWildness",
+    "Previous": "Дикость",
+    "Russian": "Дикость вида «{0}»",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "CreatureTrainability",
+    "Previous": "Способность к обучению",
+    "Russian": "Обучаемость вида «{0}»",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageNeedRoyalTitleToCallWithShip",
+    "Previous": "Вызывающй должен обладать титулом {lookup: {0_label}; Case; 1} или выше.",
+    "Russian": "Вызывающий должен обладать титулом {lookup: {0_label}; Case; 1} или выше.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageInsectTameDesignated",
+    "Previous": "Только поселенцы с чертой «любимец насекомых» может приручить {lookup: {INSECT_indefinite}; Case; 3}.",
+    "Russian": "Только поселенцы с чертой «любимец насекомых» могут приручить {lookup: {INSECT_indefinite}; Case; 3}.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "RoyalFavorOn",
+    "Previous": "Вы предпочли выбрать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+    "Russian": "Вы согласились получать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/MainTabs.xml"
+  },
+  {
+    "Key": "IsReservedBy",
+    "Previous": "{0} уже использует {lookup: {1}; Case; 3}.",
+    "Russian": "Цель «{0}» уже зарезервирована ({1}).",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "CannotUseReason",
+    "Previous": "Невозможно использовать {lookup: {0}; Case; 3}",
+    "Russian": "Использование недоступно ({0})",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "LoadIntoCaravanSome",
+    "Previous": "Взять {lookup: {1_label}; Case; 3} в дорогу...",
+    "Russian": "Взять {lookup: {1_labelShort}; Case; 3} в дорогу...",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "LoadIntoCaravanCount",
+    "Previous": "Взять {lookup: {1_label}; Case; 3} ({{0}} шт) в дорогу",
+    "Russian": "Взять {lookup: {1_labelShort}; Case; 3} ({{0}} шт.) в дорогу",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "EnterBuilding",
+    "Previous": "Войти в {lookup: {0}; Case; 3}",
+    "Russian": "Войти в {lookup: {0_labelShort}; Case; 3}",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "FertilizeThing",
+    "Previous": "Оплодотворить {lookup: {0}; Case; 3}",
+    "Russian": "Оплодотворить {lookup: {0_label}; Case; 3}",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "ForceTargetToEquipApparel",
+    "Previous": "Вооружить {lookup: {1_label}; Case; 4}...",
+    "Russian": "Экипировать {lookup: {1_labelShort}; Case; 4}...",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "ReturnAllPermits_Desc",
+    "Previous": "Вернуть все привилегии, полученные ранее у этой фракции. Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nЭто потребует {BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}, а также сбросит стоимость для всех привилегий, находящихся в статусе ожидания.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "Russian": "Вернуть все привилегии, полученные ранее у этой фракции. Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nК базовой цене ({BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}) добавляется стоимость досрочного восстановления всех недоступных привилегий.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/ITabs.xml"
+  },
+  {
+    "Key": "ReturnAllPermits_Confirm",
+    "Previous": "Вернуть все привилегии, полученные ранее у фракции {FACTION_name}? Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nЭто потребует {BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}, а также сбросит стоимость для всех привилегий, находящихся в статусе ожидания.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "Russian": "Вернуть все привилегии, полученные ранее у фракции {FACTION_name}? Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nК базовой цене ({BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}) добавляется стоимость досрочного восстановления всех недоступных привилегий.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/ITabs.xml"
+  },
+  {
+    "Key": "IdeoBuildingMissingDesc",
+    "Previous": "{IDEO_name} требует наличия {lookup: {0}; Case; 1} в вашем поселении, если {2} или выше.\n\n{0} — это вид {lookup: {BASEBUILDING_label}; Case; 1}.{BUILDINGINFO}\n\nЭто требование актуально, только если {IDEO_name} — основная идеолигия вашей фракции, или у вас есть хотя бы {MINBELIEVERS} её последователей.{4}.\n\nЕсли требования не будут соблюдены, эти последователи будут недовольны:\n{3}",
+    "Russian": "{IDEO_name} требует наличия {lookup: {0}; Case; 1} в вашем поселении, если {2} или выше.\n\n{0} — это вид {lookup: {BASEBUILDING_label}; Case; 1}.{BUILDINGINFO}\n\nЭто требование актуально, только если {IDEO_name} — основная идеолигия вашей фракции, или у вас есть хотя бы {MINBELIEVERS} её последователей.{4}\n\nЕсли требования не будут соблюдены, эти последователи будут недовольны:\n{3}",
+    "ArchiveSuffix": "Ideology\\Languages\\Russian (Русский).tar/Keyed/Alerts.xml"
+  },
+  {
+    "Key": "LetterTitleInheritance_AsReplacement",
+    "Previous": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1}, должен перейти к {HEIR_nameFull}, замещая {HEIR_possessive} титул {lookup: {REPLACEDTITLE}; Case; 1} в ходе церемонии присвоения титула.",
+    "Russian": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1} должен перейти к {HEIR_nameFull}, замещая {HEIR_possessive} титул {lookup: {REPLACEDTITLE}; Case; 1} в ходе церемонии присвоения титула.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "LetterTitleInheritance_NoEffectHigherTitle",
+    "Previous": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1}, должен был перейти к {HEIR_nameFull}, но {HEIR_pronoun} уже обладает более высоким титулом {lookup: {HIGHERTITLE}; Case; 1}.",
+    "Russian": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1} должен был перейти к {HEIR_nameFull}, но {HEIR_pronoun} уже обладает более высоким титулом {lookup: {HIGHERTITLE}; Case; 1}.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "PsylinkTooLowForGainAbility",
+    "Previous": "{PAWN_labelShort} не обладает пси-связью достаточного уровня чтобы применять «{lookup: {ABILITY}; Case; 3}».\n\nВы уверены, что хотите изучить её?",
+    "Russian": "{PAWN_labelShort} не обладает пси-связью достаточного уровня, чтобы применять «{lookup: {ABILITY}; Case; 3}».\n\nВы уверены, что хотите изучить её?",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+  },
+  {
+    "Key": "AllColonistsWithSkillHaveDisabledConstructingTip",
+    "Previous": "Ни один из ваших {lookup: {0}; Case; 1}, владеющих этим навыком, не назначен {1}.",
+    "Russian": "Ни один из ваших {lookup: {0}; Case; 1}, владеющих этим навыком, не назначен на работу «{1}».",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Designators.xml"
+  },
+  {
+    "Key": "CommandCallRoyalAidFavorOption",
+    "Previous": "{0_numCase ? Остался : Осталось : Осталось} {0_numCase ? день : дня : дней}, будет стоить {1} ед. {lookup: {FACTION_royalFavorLabel}; Case; 1}",
+    "Russian": "Осталось {0_numCase ? день : дня : дней}, будет стоить {1} ед. {lookup: {FACTION_royalFavorLabel}; Case; 1}",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/GameplayCommands.xml"
+  }
+]
