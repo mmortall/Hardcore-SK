@@ -176,3 +176,5 @@ The addon XML contains 9,324 English-to-Russian entries including 18 Wooden tran
 ## Addon validation on d3e6faa251
 
 Validation results for the standalone package are recorded in ADDON-VALIDATION.md. The test uses original Alpha files and enables the addon in a copied Russian profile. The installed game profile and existing saves are not used for gameplay validation.
+
+[Download the ready-to-install addon ZIP](downloads/HSK-Russian-Addon.zip). [SHA-256 checksum](downloads/HSK-Russian-Addon.zip.sha256). The source revision is recorded in build-manifest.json inside the archive.
